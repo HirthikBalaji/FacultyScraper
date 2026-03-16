@@ -1,0 +1,191 @@
+══════════════════════════════════════════════════════════════════════
+  DR. MARAN PONNAMBALAM
+══════════════════════════════════════════════════════════════════════
+  Assistant Professor (Sr. Gr.), Department of Electronics and Communication Engineering, School of Engineering, Chennai
+
+  Email      : P_maran@ch.amrita.edu
+  Profile    : https://www.amrita.edu/faculty/dr-maran-ponnambalam/
+  Photo      : https://webfiles.amrita.edu/2024/08/maran-p.jpg
+
+  Qualification     : B.Tech., M.E., Ph.D
+  Research Interests: Design of RF circuits, Chaotic circuits, Image encryption algorithms, Implementation of Image encryption algorithms and chaotic circuits in FPGA
+
+
+──────────────────────────────────────────────────────────────────────
+  BIOGRAPHY
+──────────────────────────────────────────────────────────────────────
+Bio Dr. Maran Ponnambalam is an Assistant Professor (Sr. Gr.) in the Department of Electronics and Communication Engineering, School of Engineering, Amrita Vishwa Vidyapeetham, Chennai campus. P. Maran is a committed Assistant Professor with vast expertise in VLSI design and mixed signal circuits. He is presently employed at Amrita School of Engineering in Chennai. Prior to this, he has also worked in similar positions at the Bangalore campus and RMK College of Engineering & Technology. Maran obtained a Ph.D. degree from Anna University, specializing in the study of phase displacement in ring voltage-controlled oscillators (VCOs) and ways to reduce harmonics in radio frequency (RF) mixers. He has made significant research contributions through the publication of multiple articles in academic journals and presentations at conferences. His work has focused on fields such as VCO-based ADCs, sigma-delta ADC design, and micro-strip filters. Maran possesses expertise in programming languages such as C, as well as hardware languages like VHDL and Verilog HDL. He possesses expertise in many simulation software and has completed industry training, which has improved his practical comprehension of VLSI circuits. Maran is dedicated to both instructing and conducting research, with the goal of making substantial contributions to the field of electronics and communication engineering.
+
+
+──────────────────────────────────────────────────────────────────────
+  QUALIFICATIONS
+──────────────────────────────────────────────────────────────────────
+Academic Qualification
+Ph.D.
+Faculty:
+Faculty of Information and Communication Engineering (Full-time)
+Thesis title: Phase displacement study in ring VCOs and harmonic suppression technique in RF mixers Institution: SSN College of Engineering/ Anna University
+, Chennai, Tamilnadu, India
+Viva Voce date: 18
+th
+April 2018
+Master of Engineering
+Specialization:
+VLSI Desifn
+Institution: SSN College of Engineering/ Anna University
+, Chennai, Tamilnadu, India.
+Year of passing:
+2013
+Score: 8.13
+CGPA, First Class
+Bachelor of Technology
+Specialization:
+Electronics and Communication Engineering
+Institution:
+St. Peter’s Engineering College/ Anna University, Chennai
+Year of passing:
+2011
+Score: 78
+%, First Class with Distinction
+Higher Secondary
+Board:
+Tamilnadu State Board
+Specialization:
+Maths, Physics, Chemistry and Biology
+Institution:
+Vijayantha Higher Secondary School
+Year of passing:
+2007
+Score:
+87.5% (1050/1200)
+High School
+Board:
+CBSE
+Institution:
+Vijayantha Senior Secondary School
+Year of passing:
+2005
+Score:
+79.7% (397/500)
+
+
+──────────────────────────────────────────────────────────────────────
+  EXPERIENCE
+──────────────────────────────────────────────────────────────────────
+Academic Experience
+Assistant Professor (Sr. Gr.)
+Department of Electronics and Communication Engineering, Amrita School of Engineering – Chennai, Amrita Vishwa Vidyapeetham, Chennai – 601103 Tamilnadu, India
+05.07.21
+Present
+­Assistant Professor (Sr. Gr.)
+Department of Electronics and Communication Engineering, Amrita School of Engineering – Bangalore, Amrita Vishwa Vidyapeetham, Bangalore– 560035 Karnataka, India
+13.06.18
+1.07.21
+­Assistant Professor
+Department of Electronics and Communication Engineering, RMK College of Engineering and technology, Puduvoyal,Thiruvallur, Tamil Nadu 601206
+05.06.2017
+21.04.2018
+Junior Research Fellow
+SSN College of Engineering , Chennai,Kalavakkam, Tamil Nadu 603110
+1.01.2014
+31.01.2017
+Research Assistant
+SSN College of Engineering , Chennai,Kalavakkam, Tamil Nadu 603110
+21.7.2013
+31.12.2013
+
+
+──────────────────────────────────────────────────────────────────────
+  JOURNAL ARTICLES  (13 total)
+──────────────────────────────────────────────────────────────────────
+
+  [1] A modified Astable multi-vibrator-driven 3D chaotic circuit with Dual LC band stop filters
+      Citation  : Maran Ponnambalam, Mathivanan Ponnambalam, A modified Astable multi-vibrator-driven 3D chaotic circuit with Dual LC band stop filters, Physica Scripta(2024), 99,6
+      Publisher : Physica Scripta
+      URL       : https://www.amrita.edu/publication/a-modified-astable-multi-vibrator-driven-3d-chaotic-circuit-with-dual-lc-band-stop-filters/
+
+  [2] Color image encryption based on novel kolam scrambling and modified 2D logistic cascade map (2D LCM)
+      Citation  : P Mathivanan, P Maran, Color image encryption based on novel kolam scrambling and modified 2D logistic cascade map (2D LCM), The Journal of Supercomputing, 1-32
+      Publisher : The Journal of Supercomputing
+      URL       : https://www.amrita.edu/publication/color-image-encryption-based-on-novel-kolam-scrambling-and-modified-2d-logistic-cascade-map-2d-lcm/
+
+  [3] Color Image Encryption Scheme Using Customized Map
+      Citation  : Mathivanan, P.,&Maran, P. A, "Color Image Encryption Scheme Using Customized Map", Imaging Science Journal, Published on March 2023
+      Publisher : Taylor & Francis
+      URL       : https://www.amrita.edu/publication/color-image-encryption-scheme-using-customized-map/
+
+  [4] A two stage cascode LNA using modified derivative superposition technique in 0.13μm HBT with an IIP3 of 2 dBm and NF of 4.8 dB for IEEE 802.11ad standard
+      Citation  : Pournamy S, Maran Ponnambalam, “A two stage cascode LNA using modified derivative superposition technique in 0.13μm HBT with an IIP3 of 2 dBm and NF of 4.8 dB for IEEE 802.11ad standard”, Integration, The VLSI Journal (2022)
+      Publisher : Integration
+      URL       : https://www.amrita.edu/publication/a-two-stage-cascode-lna-using-modified-derivative-superposition-technique-in-0-13%ce%bcm-hbt-with-an-iip3-of-2-dbm-and-nf-of-4-8-db-for-ieee-802-11ad-standard/
+
+  [5] Variable Gain Wide Band LNA in 0.13 µm Si Ge HBT with Stepped Impedance Microstrip Open Circuited Stubs for Minimum Transmission Phase Variation for WiGig Phased Array Receivers
+      Citation  : Pournamy S, Maran Ponnambalam ,”Variable Gain Wide Band LNA in 0.13 µm Si Ge HBT with Stepped Impedance Microstrip Open Circuited Stubs for Minimum Transmission Phase Variation for WiGig Phased Array Receivers”. Springer, Journal of Computational Electronics
+      Publisher : Springer
+      URL       : https://www.amrita.edu/publication/variable-gain-wide-band-lna-in-0-13-%c2%b5m-si-ge-hbt-with-stepped-impedance-microstrip-open-circuited-stubs-for-minimum-transmission-phase-variation-for-wigig-phased-array-receivers/
+
+  [6] Study and Analysis of the cascoded LNA with and without using inductive degeneration at the common gate for WLAN applications
+      Citation  : K. Shrivastav and P. Maran, "Study and Analysis of the cascoded LNA with and without using inductive degeneration at the common gate for WLAN applications," 2019 3rd International Conference on Electronics, Materials Engineering & Nano-Technology (IEMENTech), Kolkata, India, 2019, pp. 1-6.
+      URL       : https://www.amrita.edu/publication/study-and-analysis-of-the-cascoded-lna-with-and-without-using-inductive-degeneration-at-the-common-gate-for-wlan-applications/
+
+  [7] Achieving high linearity and conversion gain in double balanced mixer with cascoded RF and LO stage
+      Citation  : Maran Ponnambalam, Premanand Venkatesh Chandrhigh-frequencyamani. "Achieving high linearity and conversion gain in double balanced mixer with cascoded RF and LO stage". Analog integrated circuits and Signal Processing (2021). https://doi.org/10.1007/s10470-020-01759-x
+      Publisher : Analog integrated circuits and Signal Processing
+      URL       : https://www.amrita.edu/publication/achieving-high-linearity-and-conversion-gain-in-double-balanced-mixer-with-cascoded-rf-and-lo-stage/
+
+  [8] A linear high frequency gm boosting wideband LNA in 130nm SiGe HBT with minimum NF of 4.3 dB for WiGig application
+      Citation  : Pournamy S, Navin Kumar, Maran Ponnambalam, A linear high frequency gm boosting wideband LNA in 130nm SiGe HBT with minimum NF of 4.3 dB for WiGig application International Journal of Electronics and Communication, doi.org/10.1142/S0218126622500013
+      Publisher : International Journal of Electronics and Communication
+      URL       : https://www.amrita.edu/publication/a-linear-high-frequency-gm-boosting-wideband-lna-in-130nm-sige-hbt-with-minimum-nf-of-4-3-db-for-wigig-application/
+
+  [9] Wideband inter-digitated hairpin resonating BPF with multiple CSRRs as DGS for harmonic suppression
+      Citation  : Maran Ponnambalam, Premanand Venkatesh Chandramani "Wideband inter-digitated hairpin resonating BPF with multiple CSRRs as DGS for harmonic suppression", Analog integrated circuits and Signal Processing, (2018). https://doi.org/10.1007/s10470-018-1301-7
+      Publisher : Analog integrated circuits and Signal Processing
+      URL       : https://www.amrita.edu/publication/wideband-inter-digitated-hairpin-resonating-bpf-with-multiple-csrrs-as-dgs-for-harmonic-suppression/
+
+  [10] Comparison of tunability and phase noise associated with injection locked three staged single and differential ended VCOs in 90nm CMOS
+      Citation  : Cite this Research Publication :
+      URL       : https://www.amrita.edu/publication/comparison-of-tunability-and-phase-noise-associated-with-injection-locked-three-staged-single-and-differential-ended-vcos-in-90nm-cmos/
+
+  [11] Improving HRR and linearity in 3P-8P HRM using mixer with modified transconductance stage
+      Citation  : Maran Ponnambalam, Mythily Kanaga, Premanand V. Chandramani, “Improving HRR and linearity in 3P-8P HRM using mixer with modified transconductance stage” Analog integrated circuits and signal processing. February 2017, DOI: 10.1007/s10470-017-0947-x.
+      Publisher : Analog integrated circuits and signal processing
+      URL       : https://www.amrita.edu/publication/improving-hrr-and-linearity-in-3p-8p-hrm-using-mixer-with-modified-transconductance-stage/
+
+  [12] Phase displacement study in MOSFET based ring VCOs due to heavy-ion irradiation using 3D-TCAD and circuit simulation
+      Citation  : P. Maran, N. Vinodhkumar, R. Srinivasan, and Premanand Venkatesh Chandramani, “Phase displacement study in MOSFET based ring VCOs due to heavy-ion irradiation using 3D-TCAD and circuit simulation”, Microelectronics Reliability, vol. 65, pp. 27 - 34, 2016.
+      Publisher : Microelectronics Reliability
+      URL       : https://www.amrita.edu/publication/phase-displacement-study-in-mosfet-based-ring-vcos-due-to-heavy-ion-irradiation-using-3d-tcad-and-circuit-simulation/
+
+  [13] Design of Control Circuit for Torsion Bar Testing Machine
+      Citation  : P. Maran, Madhankumar, E., and Mathivanan, P., “Design of Control Circuit for Torsion Bar Testing Machine”, in International Conference & Workshop on Recent Trends in Technology, 2012.
+      Publisher : International Conference  Workshop on Recent Trends in Technology
+      URL       : https://www.amrita.edu/publication/design-of-control-circuit-for-torsion-bar-testing-machine/
+
+──────────────────────────────────────────────────────────────────────
+  CONFERENCE PROCEEDINGS  (1 total)
+──────────────────────────────────────────────────────────────────────
+
+  [1] Design and analysis of a narrowband hairpin shaped bandpass filter
+      Citation  : M. Nivethitha, Maran Ponnambalam, Premanand V. Chandramani, “design and analysis of a narrowband hairpin shaped bandpass filter”  International Conference on innovations in information embedded and communication systems, ICIIECS- 2017.
+      URL       : https://www.amrita.edu/publication/design-and-analysis-of-a-narrowband-hairpin-shaped-bandpass-filter/
+
+──────────────────────────────────────────────────────────────────────
+  TEXT BOOKS AUTHORED
+──────────────────────────────────────────────────────────────────────
+Memberships of Professional Bodies
+IEI professional body Associate Member.
+
+
+──────────────────────────────────────────────────────────────────────
+  ACHIEVEMENTS & AWARDS
+──────────────────────────────────────────────────────────────────────
+Other Achievements
+Serving as 1 research scholar of Anna University.
+Guiding a parttime scholar in Amrita Chennai.
+Serving as Reviewer in Cogent Engineering Journal.
+One full time PhD scholar has been graduated under my guidance
+
+
+
+══════════════════════════════════════════════════════════════════════

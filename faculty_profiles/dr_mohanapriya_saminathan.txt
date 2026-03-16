@@ -1,0 +1,292 @@
+══════════════════════════════════════════════════════════════════════
+  DR.  MOHANAPRIYA SAMINATHAN
+══════════════════════════════════════════════════════════════════════
+  Assistant Professor
+
+  Email      : s_mohanapriya@ch.amrita.edu
+  Profile    : https://www.amrita.edu/faculty/mohanapriya-saminathan/
+  Photo      : https://webfiles.amrita.edu/2025/01/mohanapriya_saminathan.jpg
+
+  Qualification     : M.Sc., M.Phil., Ph.D.
+
+
+──────────────────────────────────────────────────────────────────────
+  BIOGRAPHY
+──────────────────────────────────────────────────────────────────────
+Bio Dr. Mohanapriya Saminathan currently serves as an Assistant Professor of Mathematics in the Department of Science & Humanities, Amrita School of Engineering, Amrita Vishwa Vidyapeetham, Vengal, Chennai. Her current research interests include advanced control strategy and creating effective computational models for solving actual engineering issues using the advanced techniques in robust control theory. To be more specific, some of the most significant contributions of her work include the creation of control synthesis for reliable stabilization and optimization of different industrial systems, which can be modeled as dynamical systems. Unique robust control designs are created, specifically for offshore steel jacket platforms, power systems, DC motors, networked control systems, flight control systems, boiler turbine systems, offshore wind turbines, and active vehicle lateral dynamical systems.
+
+
+──────────────────────────────────────────────────────────────────────
+  QUALIFICATIONS
+──────────────────────────────────────────────────────────────────────
+Qualifications
+Post-Doctoral Research (2023-2024)
+Subject: Computational Mathematics
+Advisor: Prof. E.A. Gopalakrishnan, Principal, Amrita School of Computing, Amrita Vishwa Vidyapeetham, Bengaluru,
+Ph.D. (2015 – 2020)
+Subject: Applied Mathematics
+Advisor: S. Marshal Anthoni, Associate Professor in Mathematics, Department of Science and Humanities, Anna University Regional Campus, Coimbatore, Tamil Nadu.
+Title of thesis: Studies On Tracking Control and Disturbance Attenuation for Dynamical Systems
+University: Anna University, Chennai-600025, Tamil Nadu,
+M. Phil. (2009 – 2010)
+Subject: Neural networks and stability analysis
+Advisor: Prof. P. Balasubramaniam, Department of Mathematics, Gandhigram Rural Institute, Deemed University, Dindigul.
+Title of thesis: Robust Exponential Filter Design For Neutral Stochastic Uncertain Systems with Time-Varying Delay and Markovian Jumping Parameters
+M. Sc. (2007 – 2009)
+Subject: Mathematics
+Project Advisor: Prof. K. Balachandran, Department of Mathematics, Bharathiar University, Coimbatore.
+Project Title: spaces
+PG Diploma (2007 – 2009)
+PG Diploma in Mathematical Software.
+B. Sc. (2004 – 2007)
+Subject: Mathematics
+R.G Government Arts College for Women, Tiruppur (Affiliated to Bharathiar University).
+
+
+──────────────────────────────────────────────────────────────────────
+  EXPERIENCE
+──────────────────────────────────────────────────────────────────────
+Experience
+Sl.
+No.
+Name of Institution
+Position
+Date
+(From
+–
+To)
+Experience
+in years
+1
+SSK college of Engineering & Technology, Coimbatore-641 105.
+Lecturer
+02.06.2010
+-06.05.2011
+0.11
+2
+Park college of Technology, Coimbatore-641 659.
+Lecturer
+01.06.2011
+-31.05.2012
+1.00
+3
+Karpagam Academy of Higher Education, Coimbatore-641 021.
+Assistant Professor
+01.12.2021
+-01.12.2023
+2.00
+4
+Amrita Vishwa Vidyapeetham, Bengaluru-560 035.
+Post Doc Fellow
+12.12.2023
+-13.12.2024
+1.00
+
+
+──────────────────────────────────────────────────────────────────────
+  JOURNAL ARTICLES  (33 total)
+──────────────────────────────────────────────────────────────────────
+
+  [1] Design of Extended dissipative-Based Composite Anti-Disturbance Reliable Tracking Control for Stochastic Takagi–Sugeno Fuzzy Systems
+      Citation  : Priyanka, S., R. Sakthivel, S. Mohanapriya, and Guangtao Ran. "Design of extended dissipative-based composite anti-disturbance reliable tracking control for stochastic Takagi–Sugeno fuzzy systems." International Journal of General Systems (2024): 1-27.
+      Publisher : Taylor & Francis
+      URL       : https://www.amrita.edu/publication/design-of-extended-dissipative-based-composite-anti-disturbance-reliable-tracking-control-for-stochastic-takagi-sugeno-fuzzy-systems/
+
+  [2] Anti-disturbance reliable memory feedback tracking control for unmanned aerial vehicle systems
+      Citation  : Priyanka, S., Sakthivel, R., Birundha Devi, N., & Mohanapriya, S. (2024). Anti-disturbance reliable memory feedback tracking control for unmanned aerial vehicle systems. International Journal of General Systems, 1–19. https://doi.org/10.1080/03081079.2024.2427250
+      Publisher : Taylor & Francis
+      URL       : https://www.amrita.edu/publication/anti-disturbance-reliable-memory-feedback-tracking-control-for-unmanned-aerial-vehicle-systems/
+
+  [3] Synchronisation of complex nonlinear dynamical networks with coupling delays via dual hybrid-triggered control design
+      Citation  : Devi, N. Birundha, R. Sakthivel, S. Mohanapriya, and M. Vijayakumar. "Synchronisation of complex nonlinear dynamical networks with coupling delays via dual hybrid-triggered control design." International Journal of Systems Science (2024): 1-19.
+      Publisher : Taylor & Francis
+      URL       : https://www.amrita.edu/publication/synchronisation-of-complex-nonlinear-dynamical-networks-with-coupling-delays-via-dual-hybrid-triggered-control-design/
+
+  [4] Modified Smith predictor-based robust tracking control design for fractional-order singular semi-Markovian jump systems
+      Citation  : Vanitha, R., T. Satheesh, S. Mohanapriya, C. Antony Crispin Sweety, and R. Sakthivel. "Modified Smith predictor-based robust tracking control design for fractional-order singular semi-Markovian jump systems." Journal of the Franklin Institute 362, no. 1 (2025): 107382.
+      Publisher : Pergamon
+      URL       : https://www.amrita.edu/publication/modified-smith-predictor-based-robust-tracking-control-design-for-fractional-order-singular-semi-markovian-jump-systems/
+
+  [5] Robust Modified Repetitive Tracking Control Design for Singular Markovian Jump Fuzzy Systems With Probabilistic Input Delay
+      Citation  : Mohanapriya, S., R. Sakthivel, O. M. Kwon, and S. Anusuya. "Robust Modified Repetitive Tracking Control Design for Singular Markovian Jump Fuzzy Systems With Probabilistic Input Delay." International Journal of Adaptive Control and Signal Processing (2025).
+      Publisher : John Wiley & Sons, Inc
+      URL       : https://www.amrita.edu/publication/robust-modified-repetitive-tracking-control-design-for-singular-markovian-jump-fuzzy-systems-with-probabilistic-input-delay/
+
+  [6] Quantized Proportional-Integral Tracking Control for Two-Stage Chemical Reactor Systems
+      Citation  : Sakthivel, R., S. Priyanka, N. Shobana, and S. Mohanapriya. "Quantized Proportional-Integral Tracking Control for Two-Stage Chemical Reactor Systems." Journal of Computational and Nonlinear Dynamics 19, no. 5 (2024).
+      Publisher : American Society of Mechanical Engineers Digital Collection
+      URL       : https://www.amrita.edu/publication/quantized-proportional-integral-tracking-control-for-two-stage-chemical-reactor-systems/
+
+  [7] Modified equivalent input disturbance estimator-based active disturbance rejection for fractional-order T-S fuzzy stochastic systems
+      Citation  : Mohanapriya, S., C. Antony Crispin Sweety, T. Satheesh, R. Sakthivel, and O. M. Kwon. "Modified equivalent input disturbance estimator-based active disturbance rejection for fractional-order TS fuzzy stochastic systems." Chaos, Solitons & Fractals 182 (2024): 114840.
+      Publisher : Pergamon
+      URL       : https://www.amrita.edu/publication/modified-equivalent-input-disturbance-estimator-based-active-disturbance-rejection-for-fractional-order-t-s-fuzzy-stochastic-systems/
+
+  [8] Anti-windup scheme-based control for fractional-order systems subject to actuator and sensor saturation
+      Citation  : Sakthivel, R., S. Sweetha, Saminathan Mohanapriya, and C. Antony Crispin Sweety. "Anti-windup scheme-based control for fractional-order systems subject to actuator and sensor saturation." International Journal of General Systems 53, no. 4 (2024): 485-508.
+      Publisher : Taylor & Francis
+      URL       : https://www.amrita.edu/publication/anti-windup-scheme-based-control-for-fractional-order-systems-subject-to-actuator-and-sensor-saturation/
+
+  [9] Disturbance attenuation for neutral descriptor semi-Markovian jump systems with saturation nonlinearity and time delays
+      Citation  : Mohanapriya, Saminathan, Sangmoon Lee, Charles Selvaraj Antony Crispin Sweety, and Rathinasamy Sakthivel. "Disturbance attenuation for neutral descriptor semi‐Markovian jump systems with saturation nonlinearity and time delays." Asian Journal of Control (2024).
+      Publisher : Chinese Automatic Control Society and John Wiley & Sons Australia
+      URL       : https://www.amrita.edu/publication/disturbance-attenuation-for-neutral-descriptor-semi-markovian-jump-systems-with-saturation-nonlinearity-and-time-delays/
+
+  [10] Active Disturbance Reduction Scheme for Descriptor Semi-Markovian Jump Systems with Nonlinear Uncertainties
+      Citation  : Mohanapriya, S., and S. Harshavarthini. "Active disturbance reduction scheme for descriptor semi-Markovian jump systems with nonlinear uncertainties." The European Physical Journal Special Topics (2024): 1-13.
+      Publisher : Springer
+      URL       : https://www.amrita.edu/publication/active-disturbance-reduction-scheme-for-descriptor-semi-markovian-jump-systems-with-nonlinear-uncertainties/
+
+  [11] Hybrid-Triggered Proportional–Integral Tracking Control for Fuzzy Model Based Networked Control Systems Against Disturbance and Actuator Fault
+      Citation  : Shobana, N., R. Sakthivel, S. Mohanapriya, and O. M. Kwon. "Hybrid-triggered Proportional–Integral tracking control for fuzzy model based networked control systems against disturbance and actuator fault." Engineering Applications of Artificial Intelligence 136 (2024): 108900.
+      Publisher : Pergamon
+      URL       : https://www.amrita.edu/publication/hybrid-triggered-proportional-integral-tracking-control-for-fuzzy-model-based-networked-control-systems-against-disturbance-and-actuator-fault/
+
+  [12] Design of robust tracking and disturbance attenuation control for stochastic control systems
+      Citation  : Mohanapriya, S., R. Sakthivel, and Dhafer J. Almakhles. "Design of robust tracking and disturbance attenuation control for stochastic control systems." ISA transactions 129 (2022): 110-120.
+      Publisher : Elsevier
+      URL       : https://www.amrita.edu/publication/design-of-robust-tracking-and-disturbance-attenuation-control-for-stochastic-control-systems/
+
+  [13] Disturbance rejection and robust tracking control design for turbofan systems
+      Citation  : Sakthivel, R., S. Priyanka, O. M. Kwon, S. Mohanapriya, and M. J. Park. "Disturbance rejection and robust tracking control design for turbofan systems." Applied Mathematical Modelling 113 (2023): 1-12.
+      Publisher : Elsevier
+      URL       : https://www.amrita.edu/publication/disturbance-rejection-and-robust-tracking-control-design-for-turbofan-systems/
+
+  [14] Tracking control and disturbance rejection for nonlinear switched control systems with saturation effects
+      Citation  : Sakthivel, Rathinasamy, Sargunan Priyanka, Oh‐Min Kwon, and Saminathan Mohanapriya. "Tracking control and disturbance rejection for nonlinear switched control systems with saturation effects." International Journal of Robust and Nonlinear Control 33, no. 1 (2023): 623-640.
+      URL       : https://www.amrita.edu/publication/tracking-control-and-disturbance-rejection-for-nonlinear-switched-control-systems-with-saturation-effects/
+
+  [15] Disturbance rejection based tracking control design for fuzzy switched systems with time-varying delays and disturbances
+      Citation  : Sakthivel, Rathinasamy, Shanmugam Harshavarthini, Saminathan Mohanapriya, and Ohmin Kwon. "Disturbance rejection based tracking control design for fuzzy switched systems with time‐varying delays and disturbances." International Journal of Robust and Nonlinear Control 33, no. 2 (2023): 1184-1202.
+      Publisher : wiley
+      URL       : https://www.amrita.edu/publication/disturbance-rejection-based-tracking-control-design-for-fuzzy-switched-systems-with-time-varying-delays-and-disturbances/
+
+  [16] Repetitive control design for switched neutral systems with input time-delay
+      Citation  : Saminathan, Mohanapriya, Rathinasamy Sakthivel, Hamid Reza Karimi, and Velusamy Parthasarathy. "Repetitive control design for switched neutral systems with input time‐delay." International Journal of Adaptive Control and Signal Processing 37, no. 6 (2023): 1320-1337.
+      Publisher : Wiley
+      URL       : https://www.amrita.edu/publication/repetitive-control-design-for-switched-neutral-systems-with-input-time-delay/
+
+  [17] Disturbance attenuation for neutral Markovian jump systems with multiple delays
+      Citation  : Mohanapriya, S., C. Antony Crispin Sweety, R. Sakthivel, and V. Parthasarathy. "Disturbance attenuation for neutral Markovian jump systems with multiple delays." Chaos, Solitons & Fractals 176 (2023): 114140.
+      Publisher : Pergamon
+      URL       : https://www.amrita.edu/publication/disturbance-attenuation-for-neutral-markovian-jump-systems-with-multiple-delays/
+
+  [18] Observer and fault reconstruction-based control design for interval type-2 fuzzy systems
+      Citation  : Anusuya, S., R. Sakthivel, Saminathan Mohanapriya, and Oh-Min Kwon. "Observer and fault reconstruction-based control design for interval type-2 fuzzy systems." Communications in Nonlinear Science and Numerical Simulation 127 (2023): 107558.
+      Publisher : Elsevier
+      URL       : https://www.amrita.edu/publication/observer-and-fault-reconstruction-based-control-design-for-interval-type-2-fuzzy-systems/
+
+  [19] Composite fault reconstruction and fault-tolerant control design for cyber-physical systems: An interval type-2 fuzzy approach
+      Citation  : Sakthivel, R., S. Anusuya, O. M. Kwon, and S. Mohanapriya. "Composite fault reconstruction and fault-tolerant control design for cyber-physical systems: An interval type-2 fuzzy approach." ISA transactions 143 (2023): 38-49.
+      Publisher : Elsevier
+      URL       : https://www.amrita.edu/publication/composite-fault-reconstruction-and-fault-tolerant-control-design-for-cyber-physical-systems-an-interval-type-2-fuzzy-approach/
+
+  [20] Anti-disturbance Observer-based Proportional-retarded Control Design for Polytopic Uncertain Fractional-order Systems
+      Citation  : Sakthivel, R., S. Sweetha, Saminathan Mohanapriya, and Oh-Min Kwon. "Anti-disturbance observer-based proportional-retarded control design for polytopic uncertain fractional-order systems." International Journal of Systems Science 54, no. 16 (2023): 3098-3111.
+      Publisher : Taylor & Francis
+      URL       : https://www.amrita.edu/publication/anti-disturbance-observer-based-proportional-retarded-control-design-for-polytopic-uncertain-fractional-order-systems/
+
+  [21] Tracking and disturbance attenuation control for stochastic switched systems with input delay
+      Citation  : Mohanapriya, Saminathan, Charles Selvaraj Antony Crispin Sweety, Rathinasamy Sakthivel, and Dhafer Jaber Almakhles. "Tracking and disturbance attenuation control for stochastic switched systems with input delay." IET Control Theory & Applications 14, no. 18 (2020): 2847-2856.
+      URL       : https://www.amrita.edu/publication/tracking-and-disturbance-attenuation-control-for-stochastic-switched-systems-with-input-delay/
+
+  [22] Anti-disturbance resilient tracking control for semi-Markov jumping systems
+      Citation  : Priyanka, Sargunan, Rathinasamy Sakthivel, Ohmin Kwon, and Saminathan Mohanapriya. "Anti‐disturbance resilient tracking control for semi‐Markov jumping systems." International Journal of Robust and Nonlinear Control 32, no. 8 (2022): 4554-4573.
+      URL       : https://www.amrita.edu/publication/anti-disturbance-resilient-tracking-control-for-semi-markov-jumping-systems/
+
+  [23] Non-fragile control design and state estimation for vehicle dynamics subject to input delay and actuator faults
+      Citation  : Sakthivel, Rathinasamy, Saminathan Mohanapriya, Boomipalagan Kaviarasan, Yong Ren, and Selvaraj Marshal Anthoni. "Non‐fragile control design and state estimation for vehicle dynamics subject to input delay and actuator faults." IET Control Theory & Applications 14, no. 1 (2020): 134-144.
+      Publisher : The Institution of Engineering and Technology
+      URL       : https://www.amrita.edu/publication/non-fragile-control-design-and-state-estimation-for-vehicle-dynamics-subject-to-input-delay-and-actuator-faults/
+
+  [24] Dynamic output nonfragile reliable control for nonlinear fractional-order glucose–insulin system
+      Citation  : Sakthivel, Rathinasamy, Hari Hara Subramanian Divya, Saminathan Mohanapriya, and Yong Ren. "Dynamic output nonfragile reliable control for nonlinear fractional-order glucose–insulin system." Nonlinear Analysis: Modelling and Control 25, no. 2 (2020): 245-256.
+      URL       : https://www.amrita.edu/publication/dynamic-output-nonfragile-reliable-control-for-nonlinear-fractional-order-glucose-insulin-system/
+
+  [25] Repetitive control design for vehicle lateral dynamics with state-delay
+      Citation  : Mohanapriya, Saminathan, Rathinasamy Sakthivel, and Dhafer J. Almakhles. "Repetitive control design for vehicle lateral dynamics with state‐delay." IET Control Theory & Applications 14, no. 12 (2020): 1619-1627.
+      URL       : https://www.amrita.edu/publication/repetitive-control-design-for-vehicle-lateral-dynamics-with-state-delay/
+
+  [26] Disturbance rejection in fuzzy systems based on two dimensional modified repetitive-control
+      Citation  : Sweety, C. Antony Crispin, S. Mohanapriya, O. M. Kwon, and R. Sakthivel. "Disturbance rejection in fuzzy systems based on two dimensional modified repetitive-control." ISA transactions 106 (2020): 97-108.
+      Publisher : Elsevier
+      URL       : https://www.amrita.edu/publication/disturbance-rejection-in-fuzzy-systems-based-on-two-dimensional-modified-repetitive-control/
+
+  [27] Disturbance Rejection for Singular Markovian Jump Systems With Time-Varying Delay and nonlinear uncertainties
+      Citation  : Mohanapriya, S., R. Sakthivel, O. M. Kwon, and S. Marshal Anthoni. "Disturbance rejection for singular Markovian jump systems with time-varying delay and nonlinear uncertainties." Nonlinear Analysis: Hybrid Systems 33 (2019): 130-142.
+      Publisher : Elsevier
+      URL       : https://www.amrita.edu/publication/disturbance-rejection-for-singular-markovian-jump-systems-with-time-varying-delay-and-nonlinear-uncertainties/
+
+  [28] Robust Tracking and Disturbance Rejection Performance for Vehicle Dynamics
+      Citation  : Sakthivel, R., Saminathan Mohanapriya, and Dhafer J. Almakhles. "Robust tracking and disturbance rejection performance for vehicle dynamics." IEEE Access 7 (2019): 118598-118607.
+      Publisher : IEEE
+      URL       : https://www.amrita.edu/publication/robust-tracking-and-disturbance-rejection-performance-for-vehicle-dynamics/
+
+  [29] Estimation and Disturbance Rejection Performance for Fractional order Fuzzy Systems
+      Citation  : Sakthivel, R., K. Raajananthini, O. M. Kwon, and S. Mohanapriya. "Estimation and disturbance rejection performance for fractional order fuzzy systems." ISA transactions 92 (2019): 65-74.
+      Publisher : Elsevier
+      URL       : https://www.amrita.edu/publication/estimation-and-disturbance-rejection-performance-for-fractional-order-fuzzy-systems/
+
+  [30] Output Tracking Control for Fractional-Order Positive Switched Systems With Input Time Delay
+      Citation  : Sakthivel, Rathinasamy, Saminathan Mohanapriya, Choon Ki Ahn, and Hamid Reza Karimi. "Output tracking control for fractional-order positive switched systems with input time delay." IEEE Transactions on Circuits and Systems II: Express Briefs 66, no. 6 (2018): 1013-1017.
+      Publisher : IEEE
+      URL       : https://www.amrita.edu/publication/output-tracking-control-for-fractional-order-positive-switched-systems-with-input-time-delay/
+
+  [31] State estimation and dissipative-based control design for vehicle lateral dynamics with probabilistic faults
+      Citation  : R. Sakthivel, S. Mohanapriya, C.K. Ahn, P. Selvaraj, State estimation and dissipative-based control design for vehicle lateral dynamics with probabilistic faults, IEEE Transactions on Industrial Electronics, 65 (9), 7193-7201, Sep. 2018. (IF: 7.7) ISSN: 0278-0046.
+      Publisher : IEEE
+      URL       : https://www.amrita.edu/publication/state-estimation-and-dissipative-based-control-design-for-vehicle-lateral-dynamics-with-probabilistic-faults/
+
+  [32] State tracking and active disturbance rejection in non-linear stochastic systems
+      Citation  : Mohanapriya, S., and S. Marshal Anthoni. "State tracking and active disturbance rejection in non-linear stochastic systems."
+      URL       : https://www.amrita.edu/publication/state-tracking-and-active-disturbance-rejection-in-non-linear-stochastic-systems/
+
+  [33] A Robust Repetitive-Control Design for a Class of Uncertain Stochastic Dynamical Systems
+      Citation  : Sakthivel, Rathinasamy, Saminathan Mohanapriya, Hamid Reza Karimi, and Palanisamy Selvaraj. "A robust repetitive-control design for a class of uncertain stochastic dynamical systems." IEEE Transactions on Circuits and Systems II: Express Briefs 64, no. 4 (2016): 427-431.
+      Publisher : IEEE
+      URL       : https://www.amrita.edu/publication/a-robust-repetitive-control-design-for-a-class-of-uncertain-stochastic-dynamical-systems/
+
+──────────────────────────────────────────────────────────────────────
+  TEXT BOOKS AUTHORED
+──────────────────────────────────────────────────────────────────────
+Conferences/Workshop
+Participated in “National Workshop on softcomputing and Mathematical Modelling” organized by the Department of Mathematics, Gandhigram Rural Institute-Deemed University, Gandhigram, Dindigul during February 15-20, 2010.
+Presented a paper entitled “An observer based robust repetitive control design for a class of s- tochastic dynamical  systems”  in  International  conference  on  nonlinear dynamical systems (ICNDS 2016) 24 & 26, March 2016 jointly organized by the Department of Mathematics, Bharathiar University, Coimbatore – 641 046 and Department of Mathematics, Anna University Regional Campus, Coimbatore-641046.
+Participated in “National Conference on Computational Biology” organized by the Computational Biology Division, DRDO-BU CLS, Bharathiar University, Coimbatore – 641 046 in June 2016.
+Presented a paper entitled “An observer based state tracking control design for stochastic dynamical systems” in International conference on Differential Equations and Applica- tions (ICDEA 2017) 15 & 16, March 2017 jointly organized by the Department of Mathematics and Department of Applied Mathematics, Bharathiar University, Coimbatore – 641 046.
+Presented a paper entitled “State estimator based modified repetitive control design for stochastic systems” in 4
+th
+National Conference on Advances in Differential Equations and Applications (NCADEA-2017) 23 & 24, March 2017 organized by the Department of Mathematics, Periyar University, Salem 636 011.
+Participated in “National Conference on Computational Biology” organized by the Computational Biology Division, DRDO-BU CLS, Bharathiar University, Coimbatore – 641 046 in September
+Presented a paper entitled “Observer based tracking control for uncertain stochastic systems” in “National Conference on Recent Trends in Applied Mathematics” (NCRTAM 2018) 22 & 23, March 2018 organized by the Department of Mathematics, Bharathiar University, Coimbatore – 641 046.
+Presented a paper entitled “Output tracking control for uncertain fractional order stochastic sys- tems via fractional modified repetitive control” in National conference on Computational Biology and Differential Equations (NCCTDE-2018) 21, April 2018 jointly organized by the Department of Mathematics, Anna University Regional Campus, Coimbatore-641046 and DRDO-BU CLS, Bharathiar University Campus, Coimbatore – 641046.
+Presented a paper entitled “State tracking and active disturbance rejection in non-linear stochastic systems” in “International Conference on Future Technologies in Engineering, Science & Human- ities (ICFTESH 2019) on 22
+nd
+Feb 2019 jointly organized by the Seventh Sense Research Group Chennai Division and Sri Guru Institute of Technology, Coimbatore.
+Presented a paper entitled “Robust state tracking and disturbance attenuation for F-18 aircraft model”, in IEEE 5
+th
+International Conference on Science Technology Engineering & Mathematics (ICONSTEM-2019) on 14
+th
+& 15
+th
+March 2019, Jeppiaar Engineering College, Chennai.
+Presented a paper entitled “Input-delay compensation for fractional order switched systems”, in “International Conference on Indian Society of Industrial and Applied Mathematics (IC-ISIAM 2019)” on December 5-7, 2019 organized by the Department of Appiled Mathematics, Bharathiar University, Coimbatore – 641 046.
+Presented a paper entitled “Tracking control for fractional order systems”, International Con- ference on Mathematical Modelling and Scientific Computing (ICMMSC-2020) organized by the Department of Mathematics, Gandhigram Rural Institute-Deemed University, Gandhigram, Dindigul during February 19-21, 2020.
+
+
+──────────────────────────────────────────────────────────────────────
+  ACHIEVEMENTS & AWARDS
+──────────────────────────────────────────────────────────────────────
+Miscellaneous
+LIST OF PROJECTS IMPLEMENTED
+A major research project was sanctioned by Women Scientists Scheme-A (WOS-A), Department of Science & Technology (DST), New Delhi, India.
+DST File No.: SR/WOS-A/PM-91/2016 Dated 22/08/2017
+Title of the Project: EID based repetitive control design for fuzzy dynamical systems  Duration : 01.09.2017–31.08.2020 (36 months)
+Amount: Rs. 17,65,000/-
+ACADEMIC AFFILIATION:
+Life member – Indian Society of Industrial and Applied Mathematics.
+Life member – Indian Society for Technical Education
+
+
+
+══════════════════════════════════════════════════════════════════════

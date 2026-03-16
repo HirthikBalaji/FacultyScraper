@@ -1,0 +1,212 @@
+══════════════════════════════════════════════════════════════════════
+  DR. SUTHIR SRIRAM
+══════════════════════════════════════════════════════════════════════
+  Assistant Professor (SG), Department of Computer Science and Engineering, School of Computing, Amrita Vishwa Vidyapeetham, Chennai
+
+  Email      : s_suthir@ch.amrita.edu
+  Profile    : https://www.amrita.edu/faculty/suthir-sriram/
+  Photo      : https://webfiles.amrita.edu/2023/05/xODRqRtA-suthir-sriram.jpg
+
+  Qualification     : B. Tech., M.Tech., Ph.D
+  Research Interests: AI & ML, Network Intelligence, Cloud Computing, Data Science
+
+
+──────────────────────────────────────────────────────────────────────
+  BIOGRAPHY
+──────────────────────────────────────────────────────────────────────
+Bio Dr. Suthir Sriram currently serves as the Assistant Professor (SG), in the Department of Computer Science and Engineering, Amrita School of Computing, Amrita Vishwa Vidyapeetham, Chennai. He has 15 years of experience in teaching. He has created E-Course content for Computer Vision. He was sanctioned an amount of Rs. 9,70,000 from the funding agency AICTE. He is currently guiding 5 Ph.D. research scholars as Joint Supervisor from Annamalai University and SRM University and Doctoral Committee Member for 2 Ph.D. research scholars from Vel-Tech University. He has published 37 international/national journals/conferences, including 13 Scopus indexed and 4 SCI/WoS. He has delivered 4 guest lectures at reputed institutions in India. He has worked on data science, machine learning, cloud computing and network intelligence.
+
+
+──────────────────────────────────────────────────────────────────────
+  QUALIFICATIONS
+──────────────────────────────────────────────────────────────────────
+Education
+2018 : Ph.D, Computer Science & Engg.
+MS Univ., (State Univ., Govt. of TN, IND)
+2011 : M.Tech, Information Tech.
+Sathyabama Univ., Chennai.
+Grade:
+1st Class (Distn.)
+2007: B.Tech, Information Technology
+Anna University, Chennai,
+Grade:
+1st Class
+
+
+──────────────────────────────────────────────────────────────────────
+  EXPERIENCE
+──────────────────────────────────────────────────────────────────────
+Professional Experience / Appointments
+15 years and 2 Months of teaching experience in reputed engineering colleges / University.
+06/1/2021
+21/2/2023
+HOD & Asst. Prof (SG), Division of AI & ML, SCSE VIT University, Bhopal Campus, MP.
+08/6/2016
+31/12/2020
+Asst. Prof., CSE, Panimalar Engg. College, Chennai.
+15/5/2015
+03/5/2016
+Asst. Prof., IT, Prathyusha Engg. College, Tiruvallur.
+15/6/2011
+30/4/2015
+Asst. Prof., IT, Loyola Inst. of Technology, Chennai.
+17/6/2009
+25/4/2011
+Lecturer, IT, AdhiParasakthi Engg.College, Melmaruvathur
+06/9/2007
+15/6/2009
+Lecturer, IT, Shri Andal Alagar College of Engg., Chennai.
+
+
+──────────────────────────────────────────────────────────────────────
+  JOURNAL ARTICLES  (23 total)
+──────────────────────────────────────────────────────────────────────
+
+  [1] Analysis of Navigation System for Visually Impaired People using IoT
+      Citation  : S Suthir, D Sathishkumar, "Analysis of Navigation System for Visually Impaired People using IoT", International Journal of Mechanical Engineering Volume 7 Issue 1 Pages 3109-3113, 2022
+      URL       : https://www.amrita.edu/publication/analysis-of-navigation-system-for-visually-impaired-people-using-iot/
+
+  [2] Block chain Technology in Healthcare Applications and Its Challenges for Industrial IoT Devices
+      Citation  : D Hari Kishan, Sumathi, S Suthir, "Block chain Technology in Healthcare Applications and Its Challenges for Industrial IoT Devices", International Journal of Mechanical Engineering, Volume 7 Issue 1 Pages 3103-3108, 2022
+      URL       : https://www.amrita.edu/publication/block-chain-technology-in-healthcare-applications-and-its-challenges-for-industrial-iot-devices/
+
+  [3] Privacy preserving steganography based biometric authentication system for cloud computing environment
+      Citation  : Prabhu D, Vijay Bhanu, Suthir, “Privacy preserving steganography based biometric authentication system for cloud computing environment”, Measurement: Sensors Journal, Vol 24, Dec 2022, https://doi.org/10.1016/j.measen.2022.100511
+      Publisher : Elsevier
+      URL       : https://www.amrita.edu/publication/privacy-preserving-steganography-based-biometric-authentication-system-for-cloud-computing-environment/
+
+  [4] Design of Multiple Share Creation with Optimal Signcryption based Secure Biometric Authentication System for Cloud Environment
+      Citation  : Prabhu D, Vijay Bhanu, Suthir, “Design of Multiple Share Creation with Optimal Signcryption based Secure Biometric Authentication System for Cloud Environment”,International Journal of Computers and Applns., 2022, 44(11), pp. 1047–1055, https://doi.org/10.1080/1206212X.2022.2103890
+      URL       : https://www.amrita.edu/publication/design-of-multiple-share-creation-with-optimal-signcryption-based-secure-biometric-authentication-system-for-cloud-environment/
+
+  [5] A comparative analysis of transformer based models for figurative language classification
+      Citation  : Dr. Sumathi, Dr. Suthir S, May 2022– “A comparative analysis of transformer based models for figurative language classification”, Computers & Electrical Engineering (0045-7906), Elsevier, https://doi.org/10.1016/j.compeleceng.2022.108051
+      Publisher : Elsevier
+      URL       : https://www.amrita.edu/publication/a-comparative-analysis-of-transformer-based-models-for-figurative-language-classification/
+
+  [6] Conceptual approach on smart car parking system for industry 4.0 internet of things assisted networks
+      Citation  : Suthir, Nivethitha, et.al., “Conceptual approach on smart car parking system for industry 4.0 internet of things assisted networks”, in Measurement: Sensors, Volume 24, December 2022, https://doi.org/10.1016/j.measen.2022.100474
+      URL       : https://www.amrita.edu/publication/conceptual-approach-on-smart-car-parking-system-for-industry-4-0-internet-of-things-assisted-networks/
+
+  [7] The Rephaschine- A robot to analyze & repair roads using cutting edge technologies
+      Citation  : Bhavan Kumar, Dr. Suthir S, 2021– The Rephaschine- A robot to analyze & repair roads using cutting edge technologies, EAI/Springer Innovations in Communication and Computing, https://doi.org/10.1007/978-3-030-49795-8_24
+      Publisher : Springer
+      URL       : https://www.amrita.edu/publication/the-rephaschine-a-robot-to-analyze-repair-roads-using-cutting-edge-technologies/
+
+  [8] Autonomous Recognition of Leaf Medicinal uses using CNN adapted by SVM (AI)
+      Citation  : S Suthir, NaveenRaj, Kumaran, Kaushik, "Autonomous Recognition of Leaf Medicinal uses using CNN adapted by SVM (AI)", International Journal of Innovative Research in Computer and Communication Engineering Volume 8 Issue 5 Pages 1111-1116, 2020
+      URL       : https://www.amrita.edu/publication/autonomous-recognition-of-leaf-medicinal-uses-using-cnn-adapted-by-svm-ai/
+
+  [9] Vehicle Speed Detection Using Convolutional Neural Network Model
+      Citation  : S Suthir, Nithish, Karthikeyan, JeganRosario, "Vehicle Speed Detection Using Convolutional Neural Network Model", International Journal of Innovative Research in Computer and Communication Engineering Volume 8 Issue 8 Pages 3293-3298, 2020
+      URL       : https://www.amrita.edu/publication/vehicle-speed-detection-using-convolutional-neural-network-model/
+
+  [10] People Count and Person Identification from a Video in a Crowded Area
+      Citation  : S Suthir, NelavalliPraneeth, NelavalliBhargav, Kamireddy, Vikram, "People Count and Person Identification from a Video in a Crowded Area", International Journal of Innovative Research in Computer and Communication Engineering Volume 8 Issue 8 Pages 3498-3501, 2020
+      URL       : https://www.amrita.edu/publication/people-count-and-person-identification-from-a-video-in-a-crowded-area/
+
+  [11] Selection of intermediate routes for secure data communication systems using graph theory application and grey wolf optimisation algorithm in MANETs IET
+      Citation  : B Subbiah, S Suthir, R Manoharn, "Selection of intermediate routes for secure data communication systems using graph theory application and grey wolf optimisation algorithm in MANETs IET", IET Networks, 0pp., April 2020
+      URL       : https://www.amrita.edu/publication/selection-of-intermediate-routes-for-secure-data-communication-systems-using-graph-theory-application-and-grey-wolf-optimisation-algorithm-in-manets-iet/
+
+  [12] A Typical Analysis and Survey on Healthcare Cyber Security
+      Citation  : Thyagarajan, Dr.S.Suthir, Mar-2020, “A Typical Analysis and Survey on Healthcare Cyber Security” in IJSTR	(2277-8616), Vol.9, Issue.3, pp.3267-3270
+      URL       : https://www.amrita.edu/publication/a-typical-analysis-and-survey-on-healthcare-cyber-security/
+
+  [13] Selection of Intermediate Routes for Secure Data Communication Systems using Graph Theory Application and Grey Wolf Optimization Algorithm in MANETs
+      Citation  : S.Balaji, Dr.S.Suthir, Apr-2020, “Selection of Intermediate Routes for Secure Data Communication Systems using Graph Theory Application and Grey Wolf Optimization Algorithm in MANETs” in IET Networks Journal (2047-4962),https://doi.org/10.1007/978-3-030-49795-8_24
+      URL       : https://www.amrita.edu/publication/selection-of-intermediate-routes-for-secure-data-communication-systems-using-graph-theory-application-and-grey-wolf-optimization-algorithm-in-manets/
+
+  [14] A Survey: Smart Mobile Application for Deep Sea Fishing
+      Citation  : S Suthir, R Sathishkumar, "A Survey: Smart Mobile Application for Deep Sea Fishing",International Journal of Bio Based Modern Engineering, 2018
+      URL       : https://www.amrita.edu/publication/a-survey-smart-mobile-application-for-deep-sea-fishing/
+
+  [15] Assess the Concert of Fast Reactive and Fast Adaptive Algorithm with Q-Learning
+      Citation  : S Suthir, S Janakiraman, "Assess the Concert of Fast Reactive and Fast Adaptive Algorithm with Q-Learning", Journal of Emerging Technologies and Innovative Research Volume 5 Issue 6 Pages 419-424, 2018
+      URL       : https://www.amrita.edu/publication/assess-the-concert-of-fast-reactive-and-fast-adaptive-algorithm-with-q-learning/
+
+  [16] SNT Algorithm and DCS Protocols coalesced a Contemporary Hasty File Sharing with Network Coding Influence
+      Citation  : Suthir S & Dr.S.Janakiraman, Sep-2018, “SNT Algorithm and DCS Protocols coalesced a Contemporary Hasty File Sharing with Network Coding Influence” in Journal of Engineering Research (2307-1877), Vol.6, No.3, Sep-2018, pp.54-69
+      URL       : https://www.amrita.edu/publication/snt-algorithm-and-dcs-protocols-coalesced-a-contemporary-hasty-file-sharing-with-network-coding-influence/
+
+  [17] A Survey of Fast File Sharing System in Network
+      Citation  : Suthir S, Dr.S.Janakiraman. (2017). A Survey of Fast File Sharing System in Network. INTERNATIONAL JOURNAL OF ENGINEERING DEVELOPMENT AND RESEARCH, Volume 5 | Issue 2 | May 2017(Volume 5 | Issue 2 | May 2017), Page Number(s) - 1298-1304. https://doi.org/10.5281/zenodo.583721
+      URL       : https://www.amrita.edu/publication/a-survey-of-fast-file-sharing-system-in-network/
+
+  [18] Design of Solar Panel for 1.5 Hp Nano Coated Motor Used in Ball Mills for Producing Nano Powders in Pyro Industries in Sivakasi
+      Citation  : D. Edison Selvaraj A. Venkatesan A. Sivakumar, D. Benson Celix S. Suthir T. Blessline Ponmani, G. Sivakumar J.Ganesan, K. Joiada Sheloni Rachee S. Dwarakesh, "Design of Solar Panel for 1.5 Hp Nano Coated Motor Used in Ball Mills for Producing Nano Powders in Pyro Industries in Sivakasi",International Journal of Science and Engineering Applications Volume 5 Issue 7, 2016, ISSN-2319-7560
+      URL       : https://www.amrita.edu/publication/design-of-solar-panel-for-1-5-hp-nano-coated-motor-used-in-ball-mills-for-producing-nano-powders-in-pyro-industries-in-sivakasi/
+
+  [19] A Malicious Discovery Exposure Scheme Towards Resourceful Reliance Authority in Delay Forbearing Network
+      Citation  : S Suthir, S Janakiraman, "A Malicious Discovery Exposure Scheme Towards Resourceful Reliance Authority in Delay Forbearing Network", International Journal of Science, Technology & Management, ISSN(Print) 2394-1529, ISSN(Online) 2394-1537 Volume 4 Issue 03 Pages 228-233, 2015
+      Publisher : International Journal of Science, Technology & Management
+      URL       : https://www.amrita.edu/publication/a-malicious-discovery-exposure-scheme-towards-resourceful-reliance-authority-in-delay-forbearing-network/
+
+  [20] Smart Phone Based Surveillance Robot
+      Citation  : S Suthir, S Janakiraman, "Smart Phone Based Surveillance Robot", INTERNATIONAL JOURNAL OF ADVANCED RESEARCH IN COMPUTER SCIENCE AND APPLICATIONS ISSN 2321-872X ONLINE ISSN 2321-8932 PRINT Volume 3 Issue 03 Pages 05-08, 2015
+      Publisher : INTERNATIONAL JOURNAL OF ADVANCED RESEARCH IN COMPUTER SCIENCE AND APPLICATIONS
+      URL       : https://www.amrita.edu/publication/smart-phone-based-surveillance-robot/
+
+  [21] CBIR: Repossession of Analogous Pictures exhausting Median Vector Algorithm
+      Citation  : S Janakiraman, S Suthir, "CBIR: Repossession of Analogous Pictures exhausting Median Vector Algorithm", International Association of Scientific Innovation and Research (IASIR) Volume 3 Issue 7 Pages 272-277, 2014
+      Publisher : International Journal of Emerging Technologies in Computational and Applied Sciences (IJETCAS)
+      URL       : https://www.amrita.edu/publication/cbir-repossession-of-analogous-pictures-exhausting-median-vector-algorithm/
+
+  [22] Customized Scholar Encore Pivot in Network
+      Citation  : S Suthir, B. Divya, G. Divya, "Customized Scholar Encore Pivot in Network", Int. Conference on Advances in Computer SCience & Information Technology, 2014
+      URL       : https://www.amrita.edu/publication/customized-scholar-encore-pivot-in-network/
+
+  [23] A Hybrid Network Model for Increasing Bandwidth Using Nano Communication
+      Citation  : S Suthir, S Janakirama, "A Hybrid Network Model for Increasing Bandwidth Using Nano Communication", International Journal of Scientific & Engineering Research ISSN 2229-5518 Volume 5 Issue 03 Pages 222-225, 2014
+      Publisher : International Journal of Scientific & Engineering Research
+      URL       : https://www.amrita.edu/publication/a-hybrid-network-model-for-increasing-bandwidth-using-nano-communication/
+
+──────────────────────────────────────────────────────────────────────
+  TEXT BOOKS AUTHORED
+──────────────────────────────────────────────────────────────────────
+Certification Courses Completed
+NPTEL Exam Certification
+Introduction to Internet of Things
+Outcome Based Pedagogic Principles for Effective Teaching
+Introduction to Cryptology
+Coursera Online Certification
+AI for Everyone
+Structuring Machine Learning Projects
+Reinforcement Learning System (Capstone Project)
+Consultancy Work
+Complete Lab Setup for Robotics & Artificial Intelligence (RAIL) at VIT
+Obtained Rs. 9,79,790/- from AICTE Grant-in-Aid for establish IoT Lab at PEC.
+Obtained 2,00,000/- from APCP for completing consultancy project.
+
+
+──────────────────────────────────────────────────────────────────────
+  ACHIEVEMENTS & AWARDS
+──────────────────────────────────────────────────────────────────────
+Resource Person / Guest Lecture
+Invited as Resource Person for FDP on Research Innovation in Computer Vision at Kings Engineering College, Chennai
+Guest Lecture for Webinar on Computer Vision for Beginners at Study World College of Engineering, Coimbatore
+Act as Indian Examiner and Nominee of Foreign examiner in Sathyabama University, Chennai, TN
+Act as RAC & DC Member in Vel Tech University, Chennai, TN
+Organized STTP
+Coordinator for ICT Mode STTP on
+Introduction to Network Security
+Effective Teaching
+Assessment and Evaluation under Outcome Based Education
+Introduction to Artificial Intelligence, organized by NITTTR, Kolkata, MHRD
+
+
+──────────────────────────────────────────────────────────────────────
+  CONFERENCES ORGANIZED
+──────────────────────────────────────────────────────────────────────
+Courses Taught
+Computer Vision
+Introduction to Drones
+Cloud Computing
+Python Programming
+Problem Solving and Programming
+Computer Programming
+User Interface Design
+Software Engineering
+
+
+══════════════════════════════════════════════════════════════════════

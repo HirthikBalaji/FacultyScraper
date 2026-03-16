@@ -1,0 +1,192 @@
+══════════════════════════════════════════════════════════════════════
+  DR. KRISHNADAS NARAYANAN NAMPOOTHIRI
+══════════════════════════════════════════════════════════════════════
+  Assistant Professor (Senior Grade), Department of Mechanical Engineering, Amrita School of Engineering, Chennai
+
+  Profile    : https://www.amrita.edu/faculty/dr-krishnadas-narayanan-nampoothiri/
+  Scopus     : https://www.scopus.com/authid/detail.uri?authorId=57193676724
+  Photo      : https://webfiles.amrita.edu/2024/10/krishnada-amrita-faculty-image.jpg
+
+  Qualification     : B. Tech., M.Tech., Ph.D
+  Research Interests: Microﬂuidics and Lab-on-chip, Thermal Management, Nanoengineered surfaces, Heat Transfer, Fluid Mechanics
+
+
+──────────────────────────────────────────────────────────────────────
+  BIOGRAPHY
+──────────────────────────────────────────────────────────────────────
+Bio Dr. Krishnadas Narayanan Nampoothiri currently serves as Assistant Professor (Senior Grade) in the Department of Mechanical Engineering, Amrita School of Engineering, Amrita Vishwa Vidyapeetham, Chennai Campus. He joined the campus on 06/07/2024. He has two years of teaching and more than two years of Research Experience. He has published 13 Research Articles in peer-reviewed International Journals (SCI, SCIE, and Scopus indexed journal) with the highest Impact Factor of 9.965 and presented his work in various highly reputed international conferences across U.S.A and Europe. Presently, he is an Active Reviewer for Journal of Physics D Applied Physics (IOP), Nanotechnology (IOP), Cold Regions Science and Technology (Elsevier), Applied Thermal Engineering (Elsevier) and Scientific Reports (Springer Nature). He is the recipient of National Postdoctoral Fellowship (NPDF 2021) and has done postdoc from Indian Institute of Technology Madras. He has also gained international postdoctoral experience at Kansas State University, U.S.A. He has been awarded Gold Medal for his academic credentials during his M.Tech. at National Institute of Technology Calicut.
+
+
+──────────────────────────────────────────────────────────────────────
+  QUALIFICATIONS
+──────────────────────────────────────────────────────────────────────
+Qualifications
+2014 – 2020
+Ph.D.
+Indian Institute of Science Bangalore
+Dissertation Title:
+Investigations on Joule heating and associated eﬀects during liquid dielectrophoresis of aqueous droplets
+2013 – 2015
+M. Tech. (Nano Science and Technology) –
+National Institute of Technology Calicut.
+2009 – 2013
+B.Tech. (Mechanical Engineering)
+Mar Athanasius College of Engineering, Kothamangalam, KErala
+
+
+──────────────────────────────────────────────────────────────────────
+  EXPERIENCE
+──────────────────────────────────────────────────────────────────────
+Experience
+July 2022 to Present
+Assistant Professor (Senior Grade),
+Amrita School of Engineering, Chennai Campus
+July 2013 – July 2014
+Assistant Professor
+, Amrita School of Engineering, Kollam Campus, Kerala
+June 2010 – July 2011
+Lecturer
+, Mangalam College of Engineering, Kottayam, Kerala
+Industrial Experience
+March 2010 to May 2010
+Graduate Supervisor,
+K.P.A Constructions, Surat
+Septmeber 2009 to December 2009
+Graduate Apprentice,
+Apollo Tyres, Perambra, Kerala
+Postdoctoral Experience
+February 2022 to June 2022
+NPDF,
+Indian Institute of Technology Madras
+March 2021 to January 2022
+Research Associate,
+Indian Institute of Technology Madras
+September 2020 to January 2021
+Fellow Postdoc,
+Kansas State University, U.S.A
+August 2019 to July 2020
+Research Associate,
+Indian Institute of Science Bangalore
+
+
+──────────────────────────────────────────────────────────────────────
+  JOURNAL ARTICLES  (13 total)
+──────────────────────────────────────────────────────────────────────
+
+  [1] Droplet Heating Using Liquid Dielectrophoresis: A Parametric Study
+      Citation  : K. N. Nampoothiri, A.M. Narayanan and C.P. Kumar,“Droplet Heating Using Liquid Dielectrophoresis: A Parametric Study”, accepted in IEEE Sensors Letters, 2024.
+      Publisher : IEEE
+      URL       : https://www.amrita.edu/publication/droplet-heating-using-liquid-dielectrophoresis-a-parametric-study/
+
+  [2] Convergence of machine learning with microfluidics and metamaterials to build smart materials
+      Citation  : K.N. Nampoothiri, S. Bansal, Abhishek Jha,P. Mitttal, Convergence of Machine Learning with Microfluidics and Metamaterials to Build Smart Materials, International Journal on Interactive Design and Manufacturing,2024.
+      Publisher : Springer
+      URL       : https://www.amrita.edu/publication/convergence-of-machine-learning-with-microfluidics-and-metamaterials-to-build-smart-materials/
+
+  [3] Integration of microfluidics in smart acoustic metamaterials
+      Citation  : K.N. Nampoothiri, S. Bansal, Abhishek Jha, P. Mitttal, Integration of Microfluidics in Smart Acoustic Metamaterials, The European Physical Journal Special Topics ,2024.
+      Publisher : Springer
+      URL       : https://www.amrita.edu/publication/integration-of-microfluidics-in-smart-acoustic-metamaterials/
+
+  [4] Advances in Microscale Droplet Generation and Manipulation
+      Citation  : R. Lathia, K. N. Nampoothiri, N. Sagar, S. Bansal, C.D. Modak, and P. Sen, “Advances in Microscale Droplet Generation and Manipulation”, Langmuir, 39, 7, 2461-2482, 2023.
+      URL       : https://www.amrita.edu/publication/advances-in-microscale-droplet-generation-and-manipulation/
+
+  [5] Effects of surface acoustic waves on droplet impact dynamics
+      Citation  : N.S. Satpathi, K. N. Nampoothiri, and A.K. Sen, “Eﬀects of surface acoustic waves on droplet impact dynamics”, Journal of Colloid and Interface Science, 641, 499-509, 2023.
+      Publisher : Elsevier
+      URL       : https://www.amrita.edu/publication/effects-of-surface-acoustic-waves-on-droplet-impact-dynamics/
+
+  [6] Deicing of Sessile Droplets Using Surface Acoustic WavesClick to copy article link
+      Citation  : K. N. Nampoothiri, A. Nath, N.S. Satpathi and A.K. Sen, “Deicing of Sessile Droplets Using Surface Acoustic Waves”, Langmuir, 39, 11, 3934–3941, 2023 .
+      URL       : https://www.amrita.edu/publication/deicing-of-sessile-droplets-using-surface-acoustic-wavesclick-to-copy-article-link/
+
+  [7] Surface acoustic wave-based generation and transfer of droplets onto wettable substrates
+      Citation  : K. N. Nampoothiri, N.S. Satpathi and A.K. Sen, “Surface acoustic wave-based generation and transfer of droplets onto wettable substrates”, RSC Advances, 12,23400-23410, 2022.
+      URL       : https://www.amrita.edu/publication/surface-acoustic-wave-based-generation-and-transfer-of-droplets-onto-wettable-substrates/
+
+  [8] PDMS membrane-based flexible bi-layer microfluidic device for blood oxygenation
+      Citation  : N. Ganesan, Sazid Hoque, Niladri S Satpathi, K. N. Nampoothiri and Ashis K Sen, “PDMS membrane-based flexible bi-layer microfluidic device for blood oxygenation”, Journal of Micromechanics and Microengineering, July 2022, Accepted, Article in Press.
+      Publisher : Journal of Micromechanics and Microengineering
+      URL       : https://www.amrita.edu/publication/pdms-membrane-based-flexible-bi-layer-microfluidic-device-for-blood-oxygenation/
+
+  [9] Motion of generated dumbbell-shaped satellite droplets during liquid dielectrophoresis
+      Citation  : K. N. Nampoothiri and P.Sen, “Motion of generated dumbbell-shaped satellite droplets during liquid dielectrophoresis”, Journalof Micromechanics and Microengineering, Volume 31,  Pg. no. 095006, August 2021.
+      Publisher : Journal of Micromechanics and Microengineering
+      URL       : https://www.amrita.edu/publication/motion-of-generated-dumbbell-shaped-satellite-droplets-during-liquid-dielectrophoresis/
+
+  [10] Enhanced electrocatalytic activity of palladium nanocoral structures with platinum incorporation
+      Citation  : T. Radhakrishnan, K. N. Nampoothiri and N. Sandhyarani, “Enhanced electrocatalytic activity of palladium nanocoral structures with platinum incorporation”, Electrochimica Acta, 340, 135840, 2020, April 2020.
+      Publisher : Electrochimica Acta
+      URL       : https://www.amrita.edu/publication/enhanced-electrocatalytic-activity-of-palladium-nanocoral-structures-with-platinum-incorporation/
+
+  [11] De-icing Device with Self- Adjusting Power Consumption and Ice Sensing Capabilities
+      Citation  : K. N. Nampoothiri, M.S. Bobji and P. Sen, “De-icing Device with Self- Adjusting Power Consumption and Ice Sensing Capabilities” Journal of Microelectromechanical Systems 29 (4), 562-570, 2020, June 2020.
+      Publisher : Journal of Microelectromechanical Systems
+      URL       : https://www.amrita.edu/publication/de-icing-device-with-self-adjusting-power-consumption-and-ice-sensing-capabilities/
+
+  [12] Generation of micron-sized droplet streams by high frequency electric felds
+      Citation  : K. N. Nampoothiri, M.S. Bobji and P. Sen, “Generation of micron-sized droplet streams by high frequency electric felds”, International Journal of Heat and Mass Transfer, 145C, 118709, 2019, September 2019
+      Publisher : International Journal of Heat and Mass Transfer
+      URL       : https://www.amrita.edu/publication/generation-of-micron-sized-droplet-streams-by-high-frequency-electric-felds/
+
+  [13] Direct heating of aqueous droplets using high frequency voltage signals on an EWOD platform
+      Citation  : K. N. Nampoothiri, M.S. Seshayee, V. Srinivasan, M.S. Bobji and P. Sen, “Direct heating of aqueous droplets using high frequency voltage signals on an EWOD platform”, Sensors and Actuators B, 273, 862-872, 2018, June 2018.
+      Publisher : Sensors and Actuators B
+      URL       : https://www.amrita.edu/publication/direct-heating-of-aqueous-droplets-using-high-frequency-voltage-signals-on-an-ewod-platform/
+
+──────────────────────────────────────────────────────────────────────
+  CONFERENCE PROCEEDINGS  (2 total)
+──────────────────────────────────────────────────────────────────────
+
+  [1] A Novel SubPicoliter Monodispersed Droplet Generation Device based on Liquid Dielectrophoresis
+      Citation  : K. N. Nampoothiri, V. Srinivasan, M.S. Bobji and P. Sen, “A Novel SubPicoliter Monodispersed Droplet Generation Device based on Liquid Dielectrophoresis” 30th IEEE Conference on Micro Electro Mechanical Systems (MEMS), Las Vegas, U.S.A, January 2017.
+      Publisher : MEMS
+      URL       : https://www.amrita.edu/publication/a-novel-subpicoliter-monodispersed-droplet-generation-device-based-on-liquid-dielectrophoresis/
+
+  [2] Active Thermal Cooling Using Liquid Dielectrophoresis
+      Citation  : K. N. Nampoothiri, V. Srinivasan, M.S. Bobji and P. Sen, “Active Thermal Cooling Using Liquid Dielectrophoresis” 3rd International Conference on Emerging Electronics (ICEE), Indian Institute of Technology Bombay, Mumbai, India, December 2016
+      Publisher : ICEE
+      URL       : https://www.amrita.edu/publication/active-thermal-cooling-using-liquid-dielectrophoresis/
+
+──────────────────────────────────────────────────────────────────────
+  TEXT BOOKS AUTHORED
+──────────────────────────────────────────────────────────────────────
+Awards & Recognitions
+Postgraduate Programme Co-Chair: Amrita Vishva Vidyapeetham Chennai
+Joint Secretary for the First International Conference on Advancements in Materials, Manufacturing and Automation (AMMA 2023) which was organized by the Dept. Of Mech. Engg., Amrita Vishva Vidyapeetham Chennai
+Gold Medalist in M.Tech. Nanotechnology, 2013
+Vice-Chairman, IEEE NC SC Council, Indian Institute of Science Bangalore, 2016
+IEEE NC and SC member, Indian Institute of Science Bangalore, 2015-2018
+Science and Engineering Research Board National Postdoctoral Fellowship 2021
+Transducers Research Foundation Travel Grant 2017
+Chemical and Biological Microsystems Society Travel Grant 2017
+Council of Scientifc Industrial Research Travel Grant 2017
+Ministry of Education Fellowships for M.Tech. and Ph.D.
+Qualifed Graduate Aptitude Test in Engineering Exams, 2011 and 2012
+
+
+──────────────────────────────────────────────────────────────────────
+  ACHIEVEMENTS & AWARDS
+──────────────────────────────────────────────────────────────────────
+Technical Skills
+Micro/Nano Fabrication
+Micro/Nano Characterization
+Experimental Techniques
+COMSOL
+MATHLAB
+ImageJ
+LTSPICE
+
+
+──────────────────────────────────────────────────────────────────────
+  CONFERENCES ORGANIZED
+──────────────────────────────────────────────────────────────────────
+Courses Taught
+Mechanics of Solids
+Nanotechnology
+MEMS
+Microscale Heat Transfer
+
+
+══════════════════════════════════════════════════════════════════════

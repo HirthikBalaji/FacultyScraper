@@ -1,0 +1,346 @@
+══════════════════════════════════════════════════════════════════════
+  DR. M. SATHISHKUMAR
+══════════════════════════════════════════════════════════════════════
+  Program Chair for Mechanical Programs, Department of Mechanical Engineering, Amrita School of Engineering, Chennai  | Assistant Professor (Selection Grade), Department of Mechanical Engineering, Amrita School of Engineering, Chennai
+
+  Email      : m_sathishkumar@ch.amrita.edu
+  Profile    : https://www.amrita.edu/faculty/m-sathishkumar/
+  Scopus     : https://www.scopus.com/authid/detail.uri?authorId=55765410800
+  Photo      : https://webfiles.amrita.edu/2024/10/dr-m-sathishkumar-amrita-faculty-image.jpg
+
+  Qualification     : BE, M.Tech., Ph.D
+  Research Interests: Welding of Advanced Alloys, Additive Manufacturing (AM), High Temperature Coating, Hot Corrosion, High Entropy Alloy
+
+
+──────────────────────────────────────────────────────────────────────
+  BIOGRAPHY
+──────────────────────────────────────────────────────────────────────
+Bio Dr. Sathishkumar M currently serves as Program Chair for Mechanical Programs & Assistant Professor (Selection Grade) in the Department of Mechanical Engineering, Amrita School of Engineering, Amrita Vishwa Vidyapeetham, Chennai Campus. He has more than Eight years of Teaching and Research Experience. He has published 41+Research Articles in Peer-reviewed International Journals (SCI, SCIE, and Scopus-indexed journals) with the highest Impact Factor of 6.1 and 4 Book Chapters. In addition to that, he has filed 7 Indian Patents and attended various International Conferences, Faculty Development programs, Workshops, and Training Programs. Presently, he is an Active Reviewer for many journals. Academic Qualifications 2017 – 2020 Ph.D. Vellore Institute of Technology, Vellore Dissertation Title: Studies on Gas Tungsten Arc Welding on Metallurgical, Mechanical and Hot Corrosion Behaviour of Aerospace Grade Hastelloy X 2013 – 2015 M. Tech. (Manufacturing Engineering) – Vellore Institute of Technology, Vellore. 2009 – 2013 B.E (Mechanical Engineering) Velammal Engineering College, Chennai.
+
+
+──────────────────────────────────────────────────────────────────────
+  QUALIFICATIONS
+──────────────────────────────────────────────────────────────────────
+Experience
+August 2020 to Present
+Assistant Professor (Selection Grade),
+Amrita School of Engineering, Chennai Campus
+April 2018 – July 2020
+Assistant Professor Junior
+, Vellore Institute of Technology, Vellore
+December 2017 – March 2018
+Research Associate
+, Vellore Institute of Technology, Vellore
+June 2015 – April 2017
+Assistant Professor
+, KPR Institute of Engineering and Technology, Coimbatore
+
+
+──────────────────────────────────────────────────────────────────────
+  EXPERIENCE
+──────────────────────────────────────────────────────────────────────
+Awards & Recognitions
+Acted as an “
+Evaluator
+” for
+TOYCATHON 2021
+, Organized by Government of India, 2021.
+Guided a student team to secure
+2
+nd
+place
+in National Level Corrosion Awareness Video Competition – 2021 organized by
+NACE Gateway India Section South Zone
+.
+Received “
+Certified Master Trainer
+” Award in the course “Foundation Skills in Integrated product Development (FSIPD), Centre for Faculty Development, Anna University, Chennai, during July 2015 to March 2016.
+Achieved
+“Vellore District 2
+nd
+Place”
+in HSC Examination among Government Schools, 2009.
+
+
+──────────────────────────────────────────────────────────────────────
+  JOURNAL ARTICLES  (22 total)
+──────────────────────────────────────────────────────────────────────
+
+  [1] Slurry erosion behaviour of AlCoCrFeNi high entropy alloy coating prepared by atmospheric plasma spraying
+      Citation  : Noble, N., Radhika, N., Sathishkumar, M., & Basak, A. K. (2024). Slurry erosion behaviour of AlCoCrFeNi high entropy alloy coating prepared by atmospheric plasma spraying. Transactions of the IMF, 102(3), 161–168. https://doi.org/10.1080/00202967.2023.2291907
+      Publisher : Taylor and Francis Ltd.
+      URL       : https://www.amrita.edu/publication/slurry-erosion-behaviour-of-alcocrfeni-high-entropy-alloy-coating-prepared-by-atmospheric-plasma-spraying/
+
+  [2] Metallographic Characterization of Laser Peened Ti6Al4V Subjected to Hydrogen Charging
+      Citation  : Ranjith Kumar G, Rajyalakshmi G, Swaroop S, Vignesh M, Sathishkumar M, Jia Deng  “Metallographic Characterization of Laser Peened Ti6Al4V Subjected to Hydrogen Charging”, Journal of Materials Engineering Performance, March 2023.
+      Publisher : Springer
+      URL       : https://www.amrita.edu/publication/metallographic-characterization-of-laser-peened-ti6al4v-subjected-to-hydrogen-charging/
+
+  [3] Characterisation and property evaluation of High Entropy Alloy coating on 316L steel via thermal spray synthesis
+      Citation  : Niveditha Noble, N. Radhika, M. Sathishkumar, Bassiouny Saleh,, Characterisation and property evaluation of High Entropy Alloy coating on 316L steel via thermal spray synthesis, Tribology International, Volume 185, 2023, 108525, ISSN 0301-679X
+      Publisher : Elsevier Ltd
+      URL       : https://www.amrita.edu/publication/characterisation-and-property-evaluation-of-high-entropy-alloy-coating-on-316l-steel-via-thermal-spray-synthesis/
+
+  [4] Possibilities, performance and challenges of nitinol alloy fabricated by Directed Energy Deposition and Powder Bed Fusion for biomedical implants
+      Citation  : M. Sathishkumar, Challa Praneeth Kumar, Sannepalli Shanmukh Sagar Ganesh, Mohith Venkatesh, N. Radhika, M. Vignesh, Ashwath Pazhani, "Possibilities, performance and challenges of nitinol alloy fabricated by Directed Energy Deposition and Powder Bed Fusion for biomedical implants",Journal of Manufacturing Processes, Volume 102, 2023, Pages 885-909, ISSN 1526-6125
+      Publisher : Elsevier Ltd
+      URL       : https://www.amrita.edu/publication/possibilities-performance-and-challenges-of-nitinol-alloy-fabricated-by-directed-energy-deposition-and-powder-bed-fusion-for-biomedical-implants/
+
+  [5] Periodic advancement of aluminium metal matrix composites: tribo-mechanical performance, corrosion properties, challenges and future
+      Citation  : Radhika, N., Sam, M., Sathishkumar, M., Kavimani, V., & Pramanik, A. (2023). Periodic advancement of aluminium metal matrix composites: tribo-mechanical performance, corrosion properties, challenges and future. Advances in Materials and Processing Technologies, 1–24. https://doi.org/10.1080/2374068X.2023.2216397
+      Publisher : Taylor and Francis Ltd.
+      URL       : https://www.amrita.edu/publication/periodic-advancement-of-aluminium-metal-matrix-composites-tribo-mechanical-performance-corrosion-properties-challenges-and-future/
+
+  [6] Metal additive manufacturing of commercial aerospace components – A comprehensive review
+      Citation  : Ranjith Kumar G, Sathishkumar M, Vignesh M, Manikandan M, Rajyalakshmi G, Ramanujam R, Arivazhagan N, “Metal Additive Manufacturing of Commercial Aerospace Components – A Comprehensive Review”, Proceedings of the Institution of Mechanical Engineers, Part E: Journal of Process Mechanical Engineering, Volume 237, 2022.
+      URL       : https://www.amrita.edu/publication/metal-additive-manufacturing-of-commercial-aerospace-components-a-comprehensive-review/
+
+  [7] Development of protective coating for X8CrNiMoVNb16-13 alloy in high-temperature molten salt environment through high-velocity oxy-fuel sprayed NiCrMoNb and Cr3C2-25NiCr powder coating
+      Citation  : Sreenivasulu V, Subramani P, Jayakumar V, Arivazhagan N, Manikandan M, Szymon Tofil, and Sathishkumar M, “Development of Protective Coating for X8CrNiMoVNb16/13 Alloy in High-Temperature Molten Salt Environment through HVOF Sprayed NiCrMoNb and Cr3C2-25NiCr Powder Coating”, Proceedings of the Institution of Mechanical Engineers, Part E: Journal of Process Mechanical Engineering, July 2022.
+      URL       : https://www.amrita.edu/publication/development-of-protective-coating-for-x8crnimovnb16-13-alloy-in-high-temperature-molten-salt-environment-through-high-velocity-oxy-fuel-sprayed-nicrmonb-and-cr3c2-25nicr-powder-coating/
+
+  [8] Performance of Air Plasma Sprayed Cr3C2-25NiCr and NiCrMoNb Coated X8CrNiMoVNb16-13 Alloy Subjected to High Temperature Corrosion Environment
+      Citation  : Subramani P, Sathishkumar M, Manikandan M, Sreenivasulu V, Arivazhagan N, and Rajkumar S, “Performance of Air Plasma Sprayed Cr3C2-25NiCr and NiCrMoNb Coated X8CrNiMoVNb16-13 Alloy Subjected to High Temperature Corrosion Environment”, Materials Research Express, Volume 9, Pg. no. 016520, Jan 2022
+      Publisher : Materials Research Express
+      URL       : https://www.amrita.edu/publication/performance-of-air-plasma-sprayed-cr3c2-25nicr-and-nicrmonb-coated-x8crnimovnb16-13-alloy-subjected-to-high-temperature-corrosion-environment/
+
+  [9] Hot corrosion behaviour of constant and pulsed current welded Hastelloy X in Na2SO4, V2O5 and NaCl salt mixtur at 900 °C
+      Citation  : Sathishkumar M, Manikandan M, Arivazhagan N, Arulmurugan B, Senthil Kumaran Selvaraj, Vignesh M, Rajakumar S, Rajkumar S. “Hot corrosion behaviour of constant and pulsed current welded Hastelloy X in Na2SO4, V2O5 and NaCl salt mixtur at 900 °C”, Materials Research Express, Volume 9, Pg. no. 020008, Feb 2022
+      Publisher : Materials Research Express
+      URL       : https://www.amrita.edu/publication/hot-corrosion-behaviour-of-constant-and-pulsed-current-welded-hastelloy-x-in-na2so4-v2o5-and-nacl-salt-mixtur-at-900-c/
+
+  [10] Development of Biomedical Implants through Additive Manufacturing: A Review
+      Citation  : Publisher :Journal of Materials Engineering Performance
+      Publisher : Journal of Materials Engineering Performance
+      URL       : https://www.amrita.edu/publication/development-of-biomedical-implants-through-additive-manufacturing-a-review/
+
+  [11] Investigation of Double Pulsed Gas Metal Arc Welding (DP-GMAW) Technique to Preclude Carbide Precipitates in Aerospace Grade Hastelloy X
+      Citation  : Sathishkumar M, Yash Jitendra Bhakat, Gokul kumar K, Giribaskar S, Oyyaravelu R, Arivazhagan N, Manikandan M. “Investigation of Double Pulsed Gas Metal Arc Welding (DP-GMAW) Technique to Preclude Carbide Precipitates in Aerospace Grade Hastelloy X”, Journal of Materials Engineering Performance, Volume 30, Pg. no. 661-684, January 2021
+      Publisher : Sathishkumar M
+      URL       : https://www.amrita.edu/publication/investigation-of-double-pulsed-gas-metal-arc-welding-dp-gmaw-technique-to-preclude-carbide-precipitates-in-aerospace-grade-hastelloy-x/
+
+  [12] Prospects of pulsed current arc welding on Aerospace grade Hastelloy X weldment
+      Citation  : Sathishkumar M, Manikandan M. “Prospects of pulsed current arc welding on Aerospace grade Hastelloy X weldment”, Proceedings of the Institution of Mechanical Engineers, Part E: Journal of Process Mechanical Engineering, Volume 235, Issue no. 4, Pg. no. 1059-1072, January 2021
+      Publisher : Journal of Process Mechanical Engineering
+      URL       : https://www.amrita.edu/publication/prospects-of-pulsed-current-arc-welding-on-aerospace-grade-hastelloy-x-weldment/
+
+  [13] Development of Arc welding Technique to Preclude Microsegregation in the Dissimilar Joint of Alloy C-2000 and C-276
+      Citation  : Arulmurugan B, Sathishkumar M, Balaji D, Muralikrishnan K, Pramesh S, Praveen V, Praveen Kumar K, Arivazhagan N, Manikandan M. “Development of Arc welding Technique to Preclude Microsegregation in the Dissimilar Joint of Alloy C-2000 and C-276”, Proceedings of the Institution of Mechanical Engineers, Part E: Journal of Process Mechanical Engineering, Volume 235, Issue no. 5, Pg. no. 1408-1419, March 2021.
+      Publisher : Journal of Process Mechanical Engineering
+      URL       : https://www.amrita.edu/publication/development-of-arc-welding-technique-to-preclude-microsegregation-in-the-dissimilar-joint-of-alloy-c-2000-and-c-276/
+
+  [14] Technology Development for Producing Inconel 625 in Aerospace Application Using Wire Arc Additive Manufacturing Process
+      Citation  : Anivesh Chintala, M. Tejaswi Kumar, Sathishkumar M, Arivazhagan N, Manikandan M, Technology Development for Producing Inconel 625 in Aerospace Application using Wire Arc Additive Manufacturing (WAAM) Process”, Journal of Materials Engineering Performance, Volume 30, Pg. no. 5333-5341, April 2021
+      Publisher : Journal of Materials Engineering Performance
+      URL       : https://www.amrita.edu/publication/technology-development-for-producing-inconel-625-in-aerospace-application-using-wire-arc-additive-manufacturing-process/
+
+  [15] Influence of filler wire and welding process to mitigate the microsegregation of alloy C-2000 using continuous and pulsed current gas tungsten arc welding techniques
+      Citation  : Arulmurugan B, Balaji D, Kamaraj M, Mageshwaran V, Rajkumar S, Sathishkumar M, Manikandan M, Arivazhagan N. “Influence of filler wire and welding process to mitigate the microsegregation of alloy C-2000 using continuous and pulsed current gas tungsten arc welding techniques”, Journal of Materials Engineering Performance, Volume 30, Pg. no. 6050-6057, May 2021
+      Publisher : Journal of Materials Engineering Performance
+      URL       : https://www.amrita.edu/publication/influence-of-filler-wire-and-welding-process-to-mitigate-the-microsegregation-of-alloy-c-2000-using-continuous-and-pulsed-current-gas-tungsten-arc-welding-techniques/
+
+  [16] Comparative Studies on Normal and Pulsed Cold Metal Transfer Welding of Aerospace Grade Aluminum Alloy 2024
+      Citation  : Sadasivam P, Jerome, Sathishkumar M, Manikandan M. “Comparative Studies on Normal and Pulsed Cold Metal Transfer Welding of Aerospace Grade Aluminum Alloy 2024”, Materials Performance and Characterization, Volume 11, December 2021.
+      Publisher : Performance and Characterization
+      URL       : https://www.amrita.edu/publication/comparative-studies-on-normal-and-pulsed-cold-metal-transfer-welding-of-aerospace-grade-aluminum-alloy-2024/
+
+  [17] Influence of pulsed current arc welding to preclude the topological phases in the aerospace grade Alloy X
+      Citation  : Sathishkumar M, Manikandan M. “Influence of pulsed current arc welding to preclude the topological phases in the aerospace grade Alloy X”, Proceedings of the Institution of Mechanical Engineers, Part L: Journal of Materials: Design and Applications, Volume 234, Issue 4, Pg. no 637-653, February 2020.
+      Publisher : Part L: Journal of Materials: Design and Applications
+      URL       : https://www.amrita.edu/publication/influence-of-pulsed-current-arc-welding-to-preclude-the-topological-phases-in-the-aerospace-grade-alloy-x/
+
+  [18] Influence of Overalloyed Filler wire to Preclude the Microsegregation in Weld Joint of Alloy C-276
+      Citation  : Mohan CG, Arulmurugan B, Subramani P, Sathishkumar M, Rajamurugan G, Arivazhagan N, Manikandan M. “Influence of Overalloyed Filler wire to Preclude the Microsegregation in Weld Joint of Alloy C-276”, Journal of Chemical Technology and Metallurgy, Volume 56, Issue 4, Pg. no. 853-856, March 2020.
+      Publisher : Journal of Chemical Technology and Metallurgy
+      URL       : https://www.amrita.edu/publication/influence-of-overalloyed-filler-wire-to-preclude-the-microsegregation-in-weld-joint-of-alloy-c-276/
+
+  [19] Development of pulsed current arc welding to Preclude the carbide precipitates in the Hastelloy X weldment using ERNiCr-3
+      Citation  : Sathishkumar M, Manikandan M. “Development of pulsed current arc welding to Preclude the carbide precipitates in the Hastelloy X weldment using ERNiCr-3”, Journal of Materials Engineering Performance, Volume 29, Pg. no. 5395-5408, August 2020.
+      Publisher : Journal of Materials Engineering Performance
+      URL       : https://www.amrita.edu/publication/development-of-pulsed-current-arc-welding-to-preclude-the-carbide-precipitates-in-the-hastelloy-x-weldment-using-ernicr-3/
+
+  [20] Development of pulsed cold metal transfer and gas metal arc welding techniques on high strength aerospace grade AA7475-T761
+      Citation  : Vigneshwara Kumaran T. A, Nithin Joseph Reddy S. A, Jerome S, Anbarasan N, Arivazhagan N, Manikandan M, Sathishkumar M*, “Development of pulsed cold metal transfer and gas metal arc welding techniques on high strength aerospace grade AA7475-T761”, Journal of Materials Engineering Performance, Volume 29, Pg. no. 7270-7290, November 2020
+      Publisher : Journal of Materials Engineering Performance
+      URL       : https://www.amrita.edu/publication/development-of-pulsed-cold-metal-transfer-and-gas-metal-arc-welding-techniques-on-high-strength-aerospace-grade-aa7475-t761/
+
+  [21] Preclusion of Carbide Precipitates in the Hastelloy X Weldment using the Current Pulsing Technique
+      Citation  : Sathishkumar M, Manikandan M. “Preclusion of Carbide Precipitates in the Hastelloy X Weldment using the Current Pulsing Technique”, Journal of Manufacturing Processes, Volume 45, Pg. no 9-21, June 2019.
+      Publisher : Journal of Manufacturing Processes
+      URL       : https://www.amrita.edu/publication/preclusion-of-carbide-precipitates-in-the-hastelloy-x-weldment-using-the-current-pulsing-technique/
+
+  [22] Hot corrosion behaviour of continuous and pulsed current gas tungsten arc welded Hastelloy X in different molten salt environmen
+      Citation  : Sathishkumar M, Manikandan M. “Hot corrosion behaviour of continuous and pulsed current gas tungsten arc welded Hastelloy X in different molten salt environment”, Materials Research Express, Volume 6, November 2019
+      Publisher : Materials Research Express
+      URL       : https://www.amrita.edu/publication/hot-corrosion-behaviour-of-continuous-and-pulsed-current-gas-tungsten-arc-welded-hastelloy-x-in-different-molten-salt-environmen/
+
+──────────────────────────────────────────────────────────────────────
+  CONFERENCE PROCEEDINGS  (18 total)
+──────────────────────────────────────────────────────────────────────
+
+  [1] Effect of Heat Treatment on the Properties of Solution Annealed and Hot Rolled Incoloy 20
+      Citation  : Natesh M, Bandi Venkata Sumanth, Kasu Vinay Kumar Reddy, S K Nadeem, Sathishkumar M, Manikandan M, Arivazhagan N. “Effect of Heat Treatment on the Properties of Solution Annealed and Hot Rolled Incoloy 20”, Materials Today: Proceedings, Volume 46, Issue 17, Pg. no. 7265-7270, February 2021
+      Publisher : Materials Today: Proceedings
+      URL       : https://www.amrita.edu/publication/effect-of-heat-treatment-on-the-properties-of-solution-annealed-and-hot-rolled-incoloy-20/
+
+  [2] Investigation on Mechanical and Microstructure Characteristics of Nickel Based Alloy C-2000 using Laser Beam Welding
+      Citation  : Arulmurugan B, Sathishkumar M, Kannan T, Karuppiah, Kumaraguru N, Ponsundar E, Ragu G, Manikandan M, “Investigation on Mechanical and Microstructure Characteristics of Nickel Based Alloy C-2000 using Laser Beam Welding”, Materials Today: Proceedings, Volume 43, Issue no. 5, Pg. no. 3044-3049, February 2021
+      Publisher : Materials Today: Proceedings
+      URL       : https://www.amrita.edu/publication/investigation-on-mechanical-and-microstructure-characteristics-of-nickel-based-alloy-c-2000-using-laser-beam-welding/
+
+  [3] Recent Developments and Challenges Accompanying with WAAM of Mg Alloys: A Review
+      Citation  : Nalla Madhuri, Jayakumar V, Sathishkumar M*, Recent Developments and Challenges Accompanying with WAAM of Mg Alloys: A Review”, Materials Today: Proceedings, Volume 46, Issue 17, Pg. no. 8573-8577, April 2021
+      Publisher : Materials Today: Proceedings
+      URL       : https://www.amrita.edu/publication/recent-developments-and-challenges-accompanying-with-waam-of-mg-alloys-a-review/
+
+  [4] Recent Developments and Challenges Associated with Wire Arc Additive Manufacturing of Al Alloy: A Review
+      Citation  : Srivatsav, Jayakumar V, Sathishkumar M*, “Recent Developments and Challenges Associated with Wire Arc Additive Manufacturing of Al Alloy: A Review”, Materials Today: Proceedings, Volume 46, Issue 17, Pg. no. 8561-8566, April 2021
+      Publisher : Materials Today: Proceedings
+      URL       : https://www.amrita.edu/publication/recent-developments-and-challenges-associated-with-wire-arc-additive-manufacturing-of-al-alloy-a-review/
+
+  [5] Studies on Metallurgical and Mechanical Properties of Pulsed Current Gas Tungsten Arc Welded Aerospace 80A Grade Alloy
+      Citation  : Subramani P, Sathishkumar M, Gokul kumar K, Manikandan M, Naiju CD, Arivazhagan N, “Studies on Metallurgical and Mechanical Properties of Pulsed Current Gas Tungsten Arc Welded Aerospace 80A Grade Alloy,” SAE Technical Paper 2021-28-0241, 2021
+      Publisher : SAE Technical Paper
+      URL       : https://www.amrita.edu/publication/studies-on-metallurgical-and-mechanical-properties-of-pulsed-current-gas-tungsten-arc-welded-aerospace-80a-grade-alloy/
+
+  [6] Effects of pulsing current and filler materials on the mechanical and metallurgical properties of DSS 2205 weldments
+      Citation  : Sathishkumar M, Sawan Nagpal, Harshit Gupta, Sanjalp Bhargava, Nithin Joseph Reddy, Gokul Kumar K, Manikandan M, Arivazhagan N. “Effect of Pulsing Current and Filler wire Materials on the Mechanical and Metallurgical Properties of DSS 2205 Weldments”, Material Science and Engineering, IOP Conference Series: Materials Science and Engineering, Volume 1123, Pg. no. 012063, January 2020.
+      Publisher : IOP Conference Series: Materials Science and Engineering
+      URL       : https://www.amrita.edu/publication/effects-of-pulsing-current-and-filler-materials-on-the-mechanical-and-metallurgical-properties-of-dss-2205-weldments/
+
+  [7] Effect of Frequency on the Microstructural and corrosion behaviour of Alloy C-276 by pulsed current gas tungsten arc welding technique
+      Citation  : Subramani P, Sanket Shetty, Khan Umar Ahmed Nisar Ali, Sathishkumar M, Jerome S, Arivazhagan N, Manikandan M. “Effect of Frequency on the Microstructural and corrosion behaviour of Alloy C-276 by pulsed current gas tungsten arc welding technique”, Materials Today: Proceedings, Volume 22, Pg. no 3279-3285, May 2020.
+      Publisher : Materials Today: Proceedings
+      URL       : https://www.amrita.edu/publication/effect-of-frequency-on-the-microstructural-and-corrosion-behaviour-of-alloy-c-276-by-pulsed-current-gas-tungsten-arc-welding-technique/
+
+  [8] Effect of Welding Speed on Aspect Ratio of Hastelloy X Weldment by Keyhole Plasma Arc Welding (K-PAW)
+      Citation  : Sathishkumar M, Manikandan M, Subramani P, Anbarasan N, Jerome S, Arivazhagan N. “Effect of welding speed on Aspect ratio of Hastelloy X weldment by key-hole plasma arc welding (K-PAW)”, Materials Today: Proceedings, Volume 22, Pg. no 3297-3304, May 2020
+      Publisher : Materials Today: Proceedings
+      URL       : https://www.amrita.edu/publication/effect-of-welding-speed-on-aspect-ratio-of-hastelloy-x-weldment-by-keyhole-plasma-arc-welding-k-paw/
+
+  [9] Investigation on the Effect of Pulsed Frequency on Microstructure and Hardness of Alloy C-2000 by Current Pulsing
+      Citation  : Arulmurugan B, Sathishkumar M, Sathish K S, Tharun Adharsh, Rajkumar S, Mohan C G, Manikandan M. “Investigation on the Effect of Pulsed Frequency on Microstructure and Hardness of Alloy C-2000 by Current Pulsing”, SAE Technical Paper, 2020-28-0420, 2020,
+      Publisher : SAE Technical Paper
+      URL       : https://www.amrita.edu/publication/investigation-on-the-effect-of-pulsed-frequency-on-microstructure-and-hardness-of-alloy-c-2000-by-current-pulsing/
+
+  [10] Studies on Metallurgical and Mechanical Properties of Plasma Arc Welded Aerospace 80A Grade Alloy
+      Citation  : Subramani P, Sathishkumar M, Manikandan M, Naiju C D, Jerome S. “Studies on Metallurgical and Mechanical Properties of Plasma Arc Welded Aerospace 80A Grade Alloy”, SAE Technical Paper, 2020-28-0466, 2020.
+      URL       : https://www.amrita.edu/publication/studies-on-metallurgical-and-mechanical-properties-of-plasma-arc-welded-aerospace-80a-grade-alloy/
+
+  [11] Effect of austenitic filler wires on duplex stainless steel 2205 weldment made by gas tungsten arc welding
+      Citation  : Natesh M, Sathishkumar M, Naunidhjyot Singh Gulati, Abhinav Srivastava, Nimish Looned, Nithin Joseph Reddy S A, Arivazhagan N, Naiju C D and Manikandan M. “Effect of austenitic filler wires on duplex stainless steel 2205 weldment made by gas tungsten arc welding”, SAE Technical Paper, 2020-28-0431, 2020.
+      Publisher : SAE Technical Paper
+      URL       : https://www.amrita.edu/publication/effect-of-austenitic-filler-wires-on-duplex-stainless-steel-2205-weldment-made-by-gas-tungsten-arc-welding/
+
+  [12] Study on the High Temperature Tensile Properties of Aerospace Grade Hastelloy X Joined by Pulsed Current Arc Welding
+      Citation  : Sathishkumar M, N Arivazhagan, Gokulkumar K, Naiju C D, Mohan C G, Manikandan M. “Study on the High Temperature Tensile Properties of Aerospace Grade Hastelloy X Joined by Pulsed Current Arc Welding”, SAE Technical Paper, 2020-28-0421, 2020
+      Publisher : SAE Technical Paper
+      URL       : https://www.amrita.edu/publication/study-on-the-high-temperature-tensile-properties-of-aerospace-grade-hastelloy-x-joined-by-pulsed-current-arc-welding/
+
+  [13] Effect of Hot Corrosion Demeanour of Key-hole Plasma Arc Welded Aerospace Grade Hastelloy X in molten Salts Environment
+      Citation  : Sathishkumar M, Subramani P, Natesh M, Venkateshkannan M, Arivazhagan N, Manikandan M. “Effect of Hot Corrosion Demeanour on Aerospace-Grade Hastelloy X Made by Pulsed and Constant Current Arc Welding in Molten Salt at 820 °C”, Material Science and Engineering, IOP Conference Series: Materials Science and Engineering, Volume 912, Pg. no. 032060, 2020
+      Publisher : SAE International Journal of Advances and Current Practices in Mobility
+      URL       : https://www.amrita.edu/publication/hot-corrosion-demeanour-of-key-hole-plasma-arc-welded-aerospace-grade-hastelloy-x-in-molten-salts-environment/
+
+  [14] Effect of Hot Corrosion Demeanour on Aerospace-Grade Hastelloy X Made by Pulsed and Constant Current Arc Welding in Molten Salt at 820 °C
+      Citation  : Sathishkumar M, Subramani P, Natesh M, Venkateshkannan M, Arivazhagan N, Manikandan M. “Effect of Hot Corrosion Demeanour on Aerospace-Grade Hastelloy X Made by Pulsed and Constant Current Arc Welding in Molten Salt at 820 °C”, Material Science and Engineering, IOP Conference Series: Materials Science and Engineering, Volume 912, Pg. no. 032060, 2020
+      Publisher : IOP Conference Series: Materials Science and Engineering
+      URL       : https://www.amrita.edu/publication/effect-of-hot-corrosion-demeanour-on-aerospace-grade-hastelloy-x-made-by-pulsed-and-constant-current-arc-welding-in-molten-salt-at-820-c/
+
+  [15] Investigation of Metallurgical and Mechanical Properties of Hastelloy X by Key-hole Plasma Arc Welding Process
+      Citation  : Sathishkumar M, Naiju D, Manikandan M. “Investigation of Metallurgical and Mechanical Properties of Hastelloy X by Key-hole Plasma Arc Welding Process”, SAE Technical Paper 2019-28-0152, October 2019.
+      Publisher : SAE Technical Paper
+      URL       : https://www.amrita.edu/publication/investigation-of-metallurgical-and-mechanical-properties-of-hastelloy-x-by-key-hole-plasma-arc-welding-process/
+
+  [16] Investigation on Microstructure, Microsegregation and Mechanical Properties of ATIG welded Alloy C-276
+      Citation  : Manikandan M, Danny Raj A, Sathishkumar M, Srikanth A, Arivazhagan N, Arivarasu M, Mohan Kumar J.  K, Vignesh V, Yoganathan D, Sivaramakrishna A. “Investigation on Microstructure, Microsegregation and Mechanical Properties of ATIG welded Alloy C-276”. Materials Today: Proceedings, Volume 5, Issue 2, Pg. no 6702-6710, April 2018
+      Publisher : Materials Today: Proceedings
+      URL       : https://www.amrita.edu/publication/investigation-on-microstructure-microsegregation-and-mechanical-properties-of-atig-welded-alloy-c-276/
+
+  [17] High Temperature Corrosion Studies on Pulsed Current Gas Tungsten Arc Welded Alloy C-276 in Molten Salt Environment
+      Citation  : Manikandan M, Arivarasu M, Arivazhagan N, Puneeth T, Sivakumar N, Arulmurugan B, Sathishkumar M, Sivalingam S. “High Temperature Corrosion Studies on Pulsed Current Gas Tungsten Arc Welded Alloy C-276 in Molten Salt Environment”, Material Science and Engineering, IOP Conference Series: Materials Science and Engineering, Volume 149, 2016, Pg. no. 012020
+      Publisher : IOP Conference Series: Materials Science and Engineering
+      URL       : https://www.amrita.edu/publication/high-temperature-corrosion-studies-on-pulsed-current-gas-tungsten-arc-welded-alloy-c-276-in-molten-salt-environment/
+
+  [18] Microsegregation Studies on Pulsed Current Gas Tungsten Arc Welding of Alloy C-276
+      Citation  : Manikandan M, Sasikumar P, Arulmurugan B, Sathishkumar M, Arivazhagan N, “Microsegregation Studies on Pulsed Current Gas Tungsten Arc Welding of Alloy C-276”, International Journal of Scientific & Engineering Research, Volume 6, Issue 12, December 2015, Pg.no 33, ISSN 2229-5518.
+      Publisher : International Journal of Scientific & Engineering Research
+      URL       : https://www.amrita.edu/publication/microsegregation-studies-on-pulsed-current-gas-tungsten-arc-welding-of-alloy-c-276/
+
+──────────────────────────────────────────────────────────────────────
+  TEXT BOOKS AUTHORED
+──────────────────────────────────────────────────────────────────────
+Technical Skills
+SOLIDWORKS 2022
+AutoCAD 2022
+Creo 7.0
+ANSYS (Workbench)
+CNC Programming (Swansoft CNC Simulator)
+Courses Taught
+Engineering Graphics-CAD
+Heat Power Engineering
+Metallurgy and Materials Science
+Operations Research
+Optimization Techniques
+Mechanics of Solids
+Materials Characterization Techniques
+Computational Engineering Mechanics II
+Design of Machine Elements II
+Kinematics of Machines
+Dynamics of Machinery
+Manufacturing Technology I
+Manufacturing Technology II
+
+
+──────────────────────────────────────────────────────────────────────
+  ACHIEVEMENTS & AWARDS
+──────────────────────────────────────────────────────────────────────
+Project
+Project Proposal Submitted
+Giridharan P K (PI), Sathishkumar M (Co-PI), Stress Corrosion Cracking and Corrosion Fatigue Resistance of MBLS10A-200 Mg-Li Alloy Weldment by Laser and Pulsed Current Gas Tungsten Arc Welding for Aerospace Applications”, Submitted to Science and Engineering Research Board, Department of Science & Technology, Government of India, Under Core Research Grant Funding Scheme. (Reference No. : 182021003637, 01/03/2021)
+Project Proposal Granted:
+Radhika N (PI), Sathishkumar M (Co-PI) , Ramu M (Co-PI), Synthesis and Characterization of Ceramic Layered Steel Tube Using Centrifuge Thermite Process for High-Temperature Applications, Sanctioned by Science and Engineering Research Board (SERB) , Department of Science & Technology, Government of India, Under SURE Scheme. (Amount: Rs 27,83,260, File No. : SUR/2022/002151, 25/09/2024).
+
+
+──────────────────────────────────────────────────────────────────────
+  CONFERENCES ORGANIZED
+──────────────────────────────────────────────────────────────────────
+Activities
+Professional Activities
+International Research Collaboration
+S. Giribaskar
+, Advanced Forming Research Centre, National Manufacturing Institute,
+Scotland
+, University of Strathclyde, Glasgow PA4 9LJ, UK.
+Muthu S M,
+Department of Nuclear and Quantum Engineering, Korea Advanced Institute of Science and Technology, Daejeon, 34141, Republic of Korea.
+Ashwath Pazhani
+, School of Mechanical, Aerospace and Automotive Engineering, Faculty of Engineering, Environment & Computing, Coventry University, Priory St, Coventry CV1 5FB, UK
+K. Basak
+c,
+Adelaide Microscopy, The University of Adelaide, Adelaide, Australia
+Bassiouny Saleh,
+College of Civil and Transportation Engineering, Hohai University, Nanjing 210098, China
+Alokesh Pramanik
+d,
+Department of Mechanical Engineering, Curtin University, Bentley, WA, Australia
+Jia Deng
+, Department of Systems Science and Industrial Engineering, Binghamton University, Binghamton, NY, USA
+Szymon Tofil
+, Laser Processing Research Center, Kielce University of Technology, Kielce, Poland
+S Rajkumar
+, Department of Mechanical Engineering, Faculty of Manufacturing, Institute of Technology, Hawassa University, Hawassa, Ethiopia
+Technical Society Membership
+Life Member
+“
+The Indian Society for Technical Education
+”, LM106702.
+Active Reviewer
+Sage publication, “Proceedings of Institution of Mechanical Engineers, Part E: Journal of Process Mechanical Engineering”.
+Elsevier Publication, “Materials Today: Proceeding”.
+Springer Publication, “Biomass Conversion and Biorefinery”.
+Liebert Publication, “3D Printing and Additive Manufacturing”.
+Springer Publication, “Scientific Reports”.
+
+
+══════════════════════════════════════════════════════════════════════

@@ -1,0 +1,208 @@
+══════════════════════════════════════════════════════════════════════
+  DR. S. BAGHAVATHI PRIYA
+══════════════════════════════════════════════════════════════════════
+  Associate Professor, Program Chair Department of Computer Science and Engineering- AIE Amrita School of Computing, Chennai
+
+  Email      : S_baghavathipriya@ch.amrita.edu <br> progheadai@ch.amrita.edu
+  Profile    : https://www.amrita.edu/faculty/s-baghavathi-priya/
+  Photo      : https://webfiles.amrita.edu/2023/11/F9F1S3uj-s-bagavathi-priya.jpg
+
+  Research Interests: Grid Computing, Network Security, Machine Learning, Data Analytics
+
+
+──────────────────────────────────────────────────────────────────────
+  BIOGRAPHY
+──────────────────────────────────────────────────────────────────────
+Bio Dr. S. Baghavathi Priya an Associate Professor & Program Chair of Computer Science and Engineering(AIE) at Amrita Vishwa Vidyapeetham, Chennai. She received gold medal in M.Tech degree. She received Ph.D. from Jawaharlal Nehru Technological University Hyderabad. She has 24 years of experience in teaching and 13 years of experience in research. She has successfully guided 08 research scholars. She has published around 50 research papers in various conferences and journals. She is the author of the book titled as Operating Systems. She has published 3 book chapters in IGI Global, CRC Press and Wiley Publications. She received best paper award in ICTIS 2015 at Ahmedabad and in CAASR International conference 2017 at Dubai. She received the award of Top 20 influential women educators in Tamil Nadu from the Academic Council of uLektz. She received Active participation woman award from CSI. She is a Life time member in CSI and IAENG.
+
+
+
+
+──────────────────────────────────────────────────────────────────────
+  JOURNAL ARTICLES  (37 total)
+──────────────────────────────────────────────────────────────────────
+
+  [1] Deep Learning-Based Wildfire Image Detection and Classification Systems for Controlling Biomass
+      Citation  : M. Prakash,S. Neelakandan,M. Tamilselvi,S. Velmurugan,S. Baghavathi Priya,and Eric Ofori Martinson, Deep Learning-Based Wildfire Image Detection and Classification Systems for Controlling Biomass, International Journal of Intelligent Systems,Volume 2023 | Article ID 7939516 | doi.org/10.1155/2023/7939516[Q1]SCOPUS PERCENTILE : 91
+      Publisher : International Journal of Intelligent Systems
+      URL       : https://www.amrita.edu/publication/deep-learning-based-wildfire-image-detection-and-classification-systems-for-controlling-biomass/
+
+  [2] Brain–Computer Interface: The HOL–SSA Decomposition andTwo-Phase Classification on the HGD EEG Data
+      Citation  : Mary Judith Antony , Baghavathi Priya Sankaralingam , Shakir Khan  , Abrar Almjally ,Nouf Abdullah Almujally , and Rakesh Kumar Mahendran6,  Brain–Computer Interface: The HOL–SSA Decomposition andTwo-Phase Classification on the HGD EEG Data, Diagnostics 2023, 13, 2852
+      URL       : https://www.amrita.edu/publication/brain-computer-interface-the-hol-ssa-decomposition-andtwo-phase-classification-on-the-hgd-eeg-data/
+
+  [3] A block chain-based approach using proof of continuous work consensus algorithm to secure the educational record
+      Citation  : P. S. Rani and S. B. Priya, A block chain-based approach using proof of continuous work consensus algorithm to secure the educational record, Peer-to-Peer Networking and Applications, 10.1007/s12083-023-01533-6, 3.488, Scopus Percentile : 79
+      Publisher : Peer-to-Peer Networking and Applications
+      URL       : https://www.amrita.edu/publication/a-block-chain-based-approach-using-proof-of-continuous-work-consensus-algorithm-to-secure-the-educational-record/
+
+  [4] An explainable deep learning model for prediction of early-stage chronic kidney disease
+      Citation  : Vinothini Arumugham Baghavathi Priya Sankaralingam Uma Maheswari Jayachandran1 Komanduri Venkata Sesha Sai Rama Krishna Selvanayaki Sundarraj Moulana Mohammed, An explainable deep learning model for prediction of early-stage chronic kidney disease, Computational Intelligence, Wiley, DOI: 10.1111/coin.12587, May 2023
+      Publisher : Wiley
+      URL       : https://www.amrita.edu/publication/an-explainable-deep-learning-model-for-prediction-of-early-stage-chronic-kidney-disease/
+
+  [5] Energy efficient and optimized genetic algorithm for software effort estimator using double hidden layerbi-directional associative memory
+      Citation  : Chandra Shekhar Yadav, Raghuraj Singh, Sambit Satpathy, S.Baghavathi Priya, B.T.Geetha, Vishal Goyal.“Energy efficient and optimized genetic algorithm for software effort estimator using double hidden layerbi-directional associative memory”, Sustainable Energy Technologies and Assessments,Volume 56, March 2023, https://doi.org/10.1016/j.seta.2022.102986,Citescore:6.5,ImpactFactor:7.632
+      Publisher : Sustainable Energy Technologies and Assessments
+      URL       : https://www.amrita.edu/publication/energy-efficient-and-optimized-genetic-algorithm-for-software-effort-estimator-using-double-hidden-layerbi-directional-associative-memory/
+
+  [6] Security-Aware and Privacy-Preserving Blockchain Chameleon Hash Functions for Education System
+      Citation  : P. S. Rani and S. B. Priya, “Security-Aware and Privacy-Preserving Blockchain Chameleon Hash Functions for Education System”, ECTI-CIT Transactions, vol. 17, no. 2, pp. 225–234, Jun. 2023
+      Publisher : ECTI-CIT Transactions
+      URL       : https://www.amrita.edu/publication/security-aware-and-privacy-preserving-blockchain-chameleon-hash-functions-for-education-system/
+
+  [7] Prediction Model for a Good Learning Environment Usingan Ensemble Approach
+      Citation  : 24.	S.Subha and S.Baghavathi Priya,“Prediction Model for a Good Learning Environment Usingan Ensemble Approach”, Computer Systems Science and Engineering, 44(3), 2081-2093, August 2022, SCIE, Scopus,https://www.techscience.com/csse/v44n3/49168,https://doi.org/10.32604/csse.2023.028451,ImpactFactor:4.831
+      Publisher : Computer Systems Science and Engineering
+      URL       : https://www.amrita.edu/publication/prediction-model-for-a-good-learning-environment-usingan-ensemble-approach/
+
+  [8] Trustworthy Blockchain Based Certificate Distribution for the Education System
+      Citation  : P. Sheela Rani S. Baghavathi Priya, Trustworthy Blockchain Based Certificate Distribution for the Education System, 2022 1st International Conference on Computer, Power and Communications, ICCPC 2022 - Proceedings, 2022, pp. 393–397 IEEE EXPLORER
+      Publisher : IEEE
+      URL       : https://www.amrita.edu/publication/trustworthy-blockchain-based-certificate-distribution-for-the-education-system/
+
+  [9] An Approach for Fake News Detection in Social Media Using Hybrid Classifier
+      Citation  : N.Kanagavalli, S. Baghavathi Priya, An Approach for Fake News Detection in Social Media Using Hybrid Classifier, Cybernetics and Systems, Taylor & Francis Online, Nov 2022, SCI Impact Factor 2.46 10.1080/01969722.2022.2145662
+      Publisher : Taylor & Francis Online
+      URL       : https://www.amrita.edu/publication/an-approach-for-fake-news-detection-in-social-media-using-hybrid-classifier/
+
+  [10] Two-phase classification:ANN and A-SVM classifiers on motor imagery BCI
+      Citation  : Mary Judith,Baghavathi PriyaRakesh Kumar Mahendran, Thippa Reddy Gadekallu, Loknath Sai Ambati "Two-phase classification:ANN and A-SVM classifiers on motor imagery BCI", Asian Journal  of Control,18 December 2022
+      Publisher : Asian Journal  of Control
+      URL       : https://www.amrita.edu/publication/two-phase-classificationann-and-a-svm-classifiers-on-motor-imagery-bci/
+
+  [11] Classification of EEG Using Adaptive SVM Classifier with CSP and Online Recursive Independent Component Analysis
+      Citation  : Mary Judith, Baghavathi Priya,Mahendran R K, Gardezi A A, Shafiq M,Choi J-G, Hamam H, Classification of EEG Using Adaptive SVM Classifier with CSP and Online Recursive Independent Component Analysis, Sensors,MDPI,22(19),7596,Oct 2022,SCI,Impact factor3.847,https://doi.org/10.3390/s22197596
+      Publisher : Sensors
+      URL       : https://www.amrita.edu/publication/classification-of-eeg-using-adaptive-svm-classifier-with-csp-and-online-recursive-independent-component-analysis/
+
+  [12] An effective network intrusion detection and classification system forsecuring WS Nusing VGG-19 and hybrid deep neural network techniques
+      Citation  : P.Manjula, S.Baghavathi Priya, “ An effective network intrusion detection and classification system forsecuring WS Nusing VGG-19 and hybrid deep neural network techniques”, Journal of Intelligent and Fuzzy Systems,vol.43,no.5,September 2022,Scopus/SCI,10.3233/JIFS-220444,ImpactFactor:1.737
+      Publisher : Journal of Intelligent and Fuzzy Systems
+      URL       : https://www.amrita.edu/publication/an-effective-network-intrusion-detection-and-classification-system-forsecuring-ws-nusing-vgg-19-and-hybrid-deep-neural-network-techniques/
+
+  [13] Artifact Removal from EEG signals using Regenerative Multi-Dimensional Singular Value Decomposition and Independent Component Analysis
+      Citation  : 23.	Mary Judith, A., Baghavathi Priya, S., Mahendran, R.K.,”Artifact Removal from EEG signals using Regenerative Multi-Dimensional Singular Value Decomposition and Independent Component Analysis”,Biomedical Signal Processing and Control, Vol.74,pp.,April,2022,[Scopus Indexed, Cite Score:7.0, SCIEindexed,ImpactFactor:3.88
+      Publisher : Elsevier,DOI:https://doi.org/10.1016/j.bspc.2021.103452] Publisher :Biomedical Signal Processing and Control
+      URL       : https://www.amrita.edu/publication/artifact-removal-from-eeg-signals-using-regenerative-multi-dimensional-singular-value-decomposition-and-independent-component-analysis/
+
+  [14] Social Networks Fake Account and Fake News Identification with Reliable Deep Learning
+      Citation  : N.Kanagavalli, S.Baghavathi Priya, Social Networks Fake Account and Fake News Identification with Reliable Deep Learning,” Intelligent Automation & Soft Computing”,Vol.33,No.1,pp.191-205, January, 2022, [
+      Publisher : TechSciencePress,DOI:10.32604/iasc.2022.022720,PaperLink:https://www.techscience.com/iasc/v33n1/46146] Publisher :Intelligent Automation & Soft Computing
+      URL       : https://www.amrita.edu/publication/social-networks-fake-account-and-fake-news-identification-with-reliable-deep-learning/
+
+  [15] Vision-Based Real Time Monitoring System for Elderly Fall Event Detection Using Deep Learning
+      Citation  : G.Anitha, S.Baghavathi Priya, Vision-Based Real Time Monitoring System for Elderly Fall Event Detection Using Deep Learning” Computer Systems Science and Engineering, Vol.42, No.1, 2022 , pp.87 103,  doi:10.32604/csse.2022.02036. SCI Indexed, Impact Factor : 4.317
+      URL       : https://www.amrita.edu/publication/vision-based-real-time-monitoring-system-for-elderly-fall-event-detection-using-deep-learning/
+
+  [16] Vision Based Real Time Monitoring System for Elderly Fall Event Detection Using Deep Learning
+      Citation  : 21.	Learning”, Computer Systems Science & Engineering,Vol.42(1),pp.87-103,December,2021.ISSN: 0267-6192. [Scopus Indexed, SCIE, Cite Score: 1.2, Impact Factor: 1.468 ,
+      Publisher : Tech SciencePress,DOI:doi:10.32604/csse.2022.020361,PaperLink:https://www.techscience.com/csse/v42n1/45733] Publisher :Computer Systems Science & Engineering
+      URL       : https://www.amrita.edu/publication/vision-based-real-time-monitoring-system-for-elderly-fall-event-detection-using-deep-learning-2/
+
+  [17] Intelligent Chimp Metaheuristics Optimization with Data Encryption Protocol for WSN
+      Citation  : P.Manjula,S.Baghavathi Priya,”Intelligent Chimp Metaheuristics Optimization with Data Encryption Protocol for WSN”, Intelligent Automation & Soft Computing, Vol.32(1),pp.573-587,November,2021.ISSN:1079-8587E-ISSN:2326-005X. [Scopus Indexed, SCIE, Cite Score: 1.9, Impact Factor: 1.647 ,
+      Publisher : Tech	Science	Press,	DOI:doi:10.32604/iasc.2022.020969,PaperLink:https://www.techscience.com/iasc/v32n1/45278] Publisher :Intelligent Automation & Soft Computing
+      URL       : https://www.amrita.edu/publication/intelligent-chimp-metaheuristics-optimization-with-data-encryption-protocol-for-wsn/
+
+  [18] Selecting Dominant Features for the Prediction of Early-Stage Chronic Kidney Disease
+      Citation  : A.Vinothini,Dr.S.Baghavathi Priya,”Selecting Dominant Features for the Prediction of Early-Stage Chronic Kidney Disease'', Intelligent Automation & Soft Computing,Vol.31(2),pp.947–959, September,2021.ISSN:1079-8587E-ISSN:2326-005X. [Scopus Indexed, SCIE, Cite Score: 1.9, ImpactFactor: 1.647 ,
+      Publisher : Tech SciencePress,DOI:doi:10.32604/iasc.2022.018654,PaperLink:https://www.techscience.com/iasc/v31n2/44519] Publisher :Intelligent Automation & Soft Computing
+      URL       : https://www.amrita.edu/publication/selecting-dominant-features-for-the-prediction-of-early-stage-chronic-kidney-disease/
+
+  [19] Classification and Severity Assessment of Covid-19 and Pneumonia on Chest X-Rays Using Transfer Learning Techniques
+      Citation  : S.Baghavathi Priya, S.Jawahar Pavithran, R.A.Karthick Paramesh, R.Keerthikesan,“Classification and Severity Assessment of Covid-19 and Pneumonia on Chest X-Rays Using Transfer Learning Techniques”,Journal of Huazhong University of Science and Technology,Vol50,issue4,April2021.[Scopus]
+      Publisher : Journal of Huazhong University of Science and Technology
+      URL       : https://www.amrita.edu/publication/classification-and-severity-assessment-of-covid-19-and-pneumonia-on-chest-x-rays-using-transfer-learning-techniques/
+
+  [20] Contactless Attendance Management System using Artificial Intelligence
+      Citation  : M.Rajamanogaran, S.Subha,S.Baghavathi Priya, Jeevitha Sivasamy,“ Contactless Attendance Management System using Artificial Intelligence”, CONSILIO 2020 , Journal of Physics – Conferenceseries1714(2021)012006 IOP Publishing,Doi:10.1088/1742-6596/1714/1/012006
+      Publisher : IOP Publishing
+      URL       : https://www.amrita.edu/publication/contactless-attendance-management-system-using-artificial-intelligence/
+
+  [21] Design of Chronic Kidney Disease Prediction Model on Imbalanced Data Using Machine Learning Techniques
+      Citation  : A.Vinothini, S.Baghavathi Priya, “Design of Chronic Kidney Disease Prediction Model on Imbalanced Data Using Machine Learning Techniques”, Indian Journal of Computer Science and Engineering (IJCSE),Vol.11,No.6,Nov-Dec 2020(Scopus Indexed)
+      Publisher : Indian Journal of Computer Science and Engineering (IJCSE)
+      URL       : https://www.amrita.edu/publication/design-of-chronic-kidney-disease-prediction-model-on-imbalanced-data-using-machine-learning-techniques/
+
+  [22] A Survey of Challenges of Blockchain in Education
+      Citation  : P. Sheela Rani, S. Baghavathi Priya, “ A Survey of Challenges of Blockchain in Education”, Journal ofCritical Reviews,Vol7,Issue08,pp.3060-3066,July2020
+      Publisher : Journal ofCritical Reviews
+      URL       : https://www.amrita.edu/publication/a-survey-of-challenges-of-blockchain-in-education/
+
+  [23] Cluster Based Data Aggregation Scheme for Latency andPacket Loss Reduction in WSN
+      Citation  : V.Seedha Devi, T.Ravi, S. BaghavathiPriya,“Cluster Based Data Aggregation Scheme for Latency andPacket Loss Reduction in WSN”, ELSEVIER, Computer Communications, The International Journal fortheComputerandTelecommunicationsIndustry, Volume149,Pages36-43,January2020
+      Publisher : ELSEVIER
+      URL       : https://www.amrita.edu/publication/cluster-based-data-aggregation-scheme-for-latency-andpacket-loss-reduction-in-wsn/
+
+  [24] Multiset task related component analysis (M-TRCA) for SSVEPfrequency recognition in BCI
+      Citation  : A. Mary Judith, S. Baghavathi Priya ,” Multiset task related component analysis (M-TRCA) for SSVEPfrequency recognition in BCI”,Journal of Ambient Intelligence and Humanized Computing (IF 4.594),April2020.
+      Publisher : Journal of Ambient Intelligence and Humanized Computing
+      URL       : https://www.amrita.edu/publication/multiset-task-related-component-analysis-m-trca-for-ssvepfrequency-recognition-in-bci/
+
+  [25] Key Exchange Techniques Based on Secured EnergyEfficiency in Mobile Cloud Computing
+      Citation  : B.Karthikeyan, T.Sasikala, S.Baghavathi Priya, “Key Exchange Techniques Based on Secured EnergyEfficiency in Mobile Cloud Computing”, International Journal of Applied Mathematics & Information Sciences,Vol.13,IssueNo.6,PP.1039-1045,November2019
+      Publisher : International Journal of Applied Mathematics & Information Sciences
+      URL       : https://www.amrita.edu/publication/key-exchange-techniques-based-on-secured-energyefficiency-in-mobile-cloud-computing/
+
+  [26] Ïssues and Challenges on Social Networking Applications
+      Citation  : N. Kanagavalli,S.Baghavathi Priya,“Ïssues and Challenges on Social Networking Applications” International Journal of Innovative Technology and Exploring Engineering (IJITEE), ISSN: 2778 – 3075,Vol.8Issue12,October2019(Scopus).
+      Publisher : International Journal of Innovative Technology and Exploring Engineering (IJITEE)
+      URL       : https://www.amrita.edu/publication/issues-and-challenges-on-social-networking-applications/
+
+  [27] Digital Data Protection using Two Level Stegnography
+      Citation  : G.Achinthya, V.Gautham, Dr.S.Baghavathi Priya,”Digital Data Protection using Two Level Stegnography”, in the National Conference on Data Science and Intelligent Information Technology at Rajalakshmi Institute of Technology, on 11.3.2017. Received Best Paper Award
+      Publisher : National Conference on Data Science and Intelligent Information Technology
+      URL       : https://www.amrita.edu/publication/digital-data-protection-using-two-level-stegnography/
+
+  [28] Agronomic Meteorological Model for Weather Forecasting to predict the rainfall using Machine Learning Techniques
+      Citation  : Baghavathi Priya Sankaralingam, Usha Sarangapani, “Agronomic Meteorological Model for Weather Forecasting to predict the rainfall using Machine Learning Techniques”, International Journal of Convergence Computing,Vol.2No.2 2016. PP.183-192. Inderscience  Publishers.
+      URL       : https://www.amrita.edu/publication/agronomic-meteorological-model-for-weather-forecasting-to-predict-the-rainfall-using-machine-learning-techniques/
+
+  [29] Posture based health monitoring and unusual behavior recognition system for elderly using dynamic Bayesian network
+      Citation  : G.Anitha, S.Baghavathi Priya, "Posture based health monitoring and unusual behavior recognition system for elderly using dynamic Bayesian network", Cluster Computing: the Journal of Networks, Software Tools and Applications Impact factor: 2.040(2016),Publishers: United States of America, Springer Science+Business Media
+      URL       : https://www.amrita.edu/publication/posture-based-health-monitoring-and-unusual-behavior-recognition-system-for-elderly-using-dynamic-bayesian-network-2/
+
+  [30] An Efficient Agro-Meteorological Model for Evaluating and Forecasting Weather Conditions Using Support Vector Machine
+      Citation  : BaghavathiPriyaSankaralingam,Usha Sarngapani,Ravichandran Thangavelu,Proceedings of First International Conference on Information and Communication Technology for Intelligent Systems:Volume2, “An Efficient Agro-Meteorological Model for Evaluating and Forecasting Weather Conditions Using Support Vector Machine”,10.1007/978-3-319-30927-9_7
+      URL       : https://www.amrita.edu/publication/an-efficient-agro-meteorological-model-for-evaluating-and-forecasting-weather-conditions-using-support-vector-machine/
+
+  [31] Forecasting Weather to Predict Rainfall for Sustainable Agriculture using Machine Learning Techniques
+      Citation  : Dr.S. Baghavathi Priya, A. Muthulakshmi, S. Usha, “Forecasting Weather to Predict Rainfall for Sustainable Agriculture using Machine Learning Techniques”, Asian Journal of Research in Social Sciences and Humanities,Vol.6,No.6, June 2016,PP.1846-1857ISSN2249-7315
+      Publisher : Asian Journal of Research in Social Sciences and Humanities
+      URL       : https://www.amrita.edu/publication/forecasting-weather-to-predict-rainfall-for-sustainable-agriculture-using-machine-learning-techniques/
+
+  [32] A Survey On Weather Forecasting To Predict Rainfall UsingBig Data Analytics
+      Citation  : Muthulakshmi.A,  Dr. S. Baghavathi Priya,” A Survey On Weather Forecasting To Predict Rainfall UsingBig Data Analytics”, International Journal ofInnovative Science, Engineering and Technology, Vol.2,Issue10,pp.879-886,October2015
+      Publisher : International Journal ofInnovative Science, Engineering and Technology
+      URL       : https://www.amrita.edu/publication/a-survey-on-weather-forecasting-to-predict-rainfall-usingbig-data-analytics/
+
+  [33] Clustering of Images Based on Keyword and Image
+      Citation  : G.Saravana Prabhu, S.BaghavathiPriya,”Clustering of Images Based on Keyword and Image”, International Journal of  Computer Science& Informatics Technology Advanced Research, Volume12, SP-1, Feb 2014,Indexed in Google Scholar, DOAJ, ProQuest, Citeseer, ISSN:2347-9310
+      Publisher : International Journal of  Computer Science& Informatics Technology Advanced Research
+      URL       : https://www.amrita.edu/publication/clustering-of-images-based-on-keyword-and-image/
+
+  [34] An Optimal Key Management for MANET
+      Citation  : S.Rajarajeswari, S. Baghavathi Priya, ”An Optimal Key Management for MANET”, International Journal of Innovations in Engineering and Technology, Volume 02, Issue 1,Feb 2013,Indexed in Google Scholar,DOAJ,ISSN :2319-1058,Impact Factor:0.672.
+      Publisher : International Journal of Innovations in Engineering and Technology
+      URL       : https://www.amrita.edu/publication/an-optimal-key-management-for-manet/
+
+  [35] An Optimal Scheduling Algorithms for Real Time Applications in Grid System
+      Citation  : S.BaghavathiPriya,Dr.T.Ravichandran,“An Optimal Scheduling Algorithms for Real Time Applications in Grid System,“International Journal of Computer Science Issues,Volume 10,Issue 1,January 2013,Indexed in Google Scholar,Cite Seer, ProQuest,ISSN(print):1694-0784.
+      Publisher : International Journal of Computer Science
+      URL       : https://www.amrita.edu/publication/an-optimal-scheduling-algorithms-for-real-time-applications-in-grid-system/
+
+  [36] Workflow Management for High Availability of Resources inGrid Environment
+      Citation  : S.Baghavathi Priya, Dr.T.Ravichandran, “Workflow Management for High Availability of Resources inGrid Environment”, European Journal of Scientific Research,Vol.81 No.3(2012), PP.378-385,Indexed inScopus,DOAJ,ProQuest,ISSN1450-216X,Impactfactor:0.713.
+      Publisher : European Journal of Scientific Research
+      URL       : https://www.amrita.edu/publication/workflow-management-for-high-availability-of-resources-ingrid-environment/
+
+  [37] Fault Tolerance and Recovery for Grid Application Reliabilityusing Checkpointing Mechanism
+      Citation  : S.Baghavathi Priya, Dr.T.Ravichandran, “Fault Tolerance and Recovery for Grid Application Reliabilityusing Checkpointing Mechanism”, International Journal of Computer Applications. 26, No.5, 32-37, July 2011, Indexed in Citeseer, Google Scholar, ISSN: 0975-8887, Impact factor: 0.814, DOI : 10.5120/3098-4252.
+      Publisher : International Journal of Computer Applications
+      URL       : https://www.amrita.edu/publication/fault-tolerance-and-recovery-for-grid-application-reliabilityusing-checkpointing-mechanism/
+
+
+
+
+══════════════════════════════════════════════════════════════════════

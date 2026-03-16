@@ -1,0 +1,63 @@
+══════════════════════════════════════════════════════════════════════
+  DR. K. ANITHA
+══════════════════════════════════════════════════════════════════════
+  Chairperson, Department of Science & Humanities, School of Engineering, Chennai  | Associate Professor, Department of Mathematics, School of Engineering, Chennai
+
+  Email      : k_anitha@ch.amrita.edu
+  Profile    : https://www.amrita.edu/faculty/k-anitha/
+  Photo      : https://webfiles.amrita.edu/2024/08/anitha-assoc-maths-chennai.png
+
+  Qualification     : MPhil, MSc, Ph.D
+  Research Interests: Invited Talks
+
+
+──────────────────────────────────────────────────────────────────────
+  BIOGRAPHY
+──────────────────────────────────────────────────────────────────────
+Bio Dr. K. Anitha currently serves as the Chairperson and Associate Professor in the Department of Science & Humanities, School of Engineering, Amrita Vishwa Vidyapeetham, Chennai. With 19 years of teaching experience, she has made significant contributions to academia and research. She has successfully secured research grants worth ₹9,79,366 from premier funding agencies such as AICTE and ICMR. Under her guidance, 3 Ph.D. scholars have graduated and 2 are currently pursuing their research. She has an impressive publication record with 43 research articles, 4 books, and 5 book chapters, and has completed her Post-Doctoral Fellowship at Casimir Pulaski University of Radom, Poland, Europe. A sought-after speaker, she has delivered 17 keynote addresses at reputed universities and institutions across India. Her research focuses on Rough Set Theory and its applications in machine learning, graph algorithms, rough graphs, and fuzzy–rough optimization, as well as rough set–driven mathematical modeling in interdisciplinary domains such as epidemiology, AI, and engineering. She is also pioneering work on Quantum Rough Graphs, developing frameworks for uncertainty modeling in quantum networks.
+
+
+──────────────────────────────────────────────────────────────────────
+  QUALIFICATIONS
+──────────────────────────────────────────────────────────────────────
+Education
+Post-Doctoral Fellow-  Casimir Pulaski University of Radom, Poland, Europe
+
+
+──────────────────────────────────────────────────────────────────────
+  EXPERIENCE
+──────────────────────────────────────────────────────────────────────
+Research Interest
+Rough Set Theory & Applications in Machine Learning, Graph Algorithms & Rough Graphs, Fuzzy & Rough Optimization Techniques
+Rough Set–Driven Mathematical Modeling in Interdisciplinary Domains (Epidemiology, AI, and Engineering)
+Quantum Rough Graphs: A Framework for Uncertainty Modeling in Quantum Networks
+
+
+──────────────────────────────────────────────────────────────────────
+  JOURNAL ARTICLES  (3 total)
+──────────────────────────────────────────────────────────────────────
+
+  [1] Data-Driven Approach Using Random Forest Regression for Accurate Electric Vehicle Battery State of Health Estimation
+      Citation  : Anitha K, Jerzy R. Szymański, Marta Zurek-Mortka, Mithileysh Sathiyanarayanan, Data-Driven Approach Using Random Forest Regression for Accurate Electric Vehicle Battery State of Health Estimation, International Journal of Electrical and Electronics Engineering, Seventh Sense Research Group Journals, 2025, https://doi.org/10.14445/23488379/ijeee-v12i1p110
+      Publisher : Seventh Sense Research Group Journals
+      URL       : https://www.amrita.edu/publication/data-driven-approach-using-random-forest-regression-for-accurate-electric-vehicle-battery-state-of-health-estimation/
+
+  [2] RNN-AHF Framework: Enhancing Multi-focal Nature of Hypoxic Ischemic Encephalopathy Lesion Region in MRI Image Using Optimized Rough Neural Network Weight and Anti-Homomorphic Filter
+      Citation  : M. Thangeswari, R. Muthucumaraswamy, K. Anitha, N. R. Shanker, RNN-AHF Framework: Enhancing Multi-focal Nature of Hypoxic Ischemic Encephalopathy Lesion Region in MRI Image Using Optimized Rough Neural Network Weight and Anti-Homomorphic Filter, Current Medical Imaging Formerly Current Medical Imaging Reviews, Bentham Science Publishers Ltd., 2025, https://doi.org/10.2174/0115734056396299250506075133
+      Publisher : Bentham Science Publishers Ltd.
+      URL       : https://www.amrita.edu/publication/rnn-ahf-framework-enhancing-multi-focal-nature-of-hypoxic-ischemic-encephalopathy-lesion-region-in-mri-image-using-optimized-rough-neural-network-weight-and-anti-homomorphic-filter/
+
+  [3] Development of Adaptive Gaussian Filter Based Denoising as an Image Enhancement Technique
+      Citation  : Aarthi D, Panimalar A, Santhosh Kumar S, Anitha K, Development of Adaptive Gaussian Filter Based Denoising as an Image Enhancement Technique, Mathematical Modelling of Engineering Problems, 2024.
+      URL       : https://www.amrita.edu/publication/development-of-adaptive-gaussian-filter-based-denoising-as-an-image-enhancement-technique/
+
+──────────────────────────────────────────────────────────────────────
+  TEXT BOOKS AUTHORED
+──────────────────────────────────────────────────────────────────────
+Invited Talks
+Mathematics as the Language of Artificial Intelligence- Sri Ramakrishna Mission Vidyalaya College of Arts & Science, Coimbatore, 18th August, 2025
+
+
+
+
+══════════════════════════════════════════════════════════════════════

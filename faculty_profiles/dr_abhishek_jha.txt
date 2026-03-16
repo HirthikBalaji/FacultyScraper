@@ -1,0 +1,177 @@
+══════════════════════════════════════════════════════════════════════
+  DR. ABHISHEK JHA
+══════════════════════════════════════════════════════════════════════
+  Assistant Professor (Sr. Gr.), Department of Mechanical Engineering, School of Engineering, Chennai
+
+  Profile    : https://www.amrita.edu/faculty/dr-abhishek-jha/
+  Photo      : https://www.amrita.edu/wp-content/themes/amrita/images/avatar.jpg
+
+  Qualification     : BE, M.Tech., Ph.D
+  Research Interests: Robot kinematics and dynamics, Robot programming by demonstration, Human robot interaction, Artificial intelligence and Machine learning techniques in robotics
+
+
+──────────────────────────────────────────────────────────────────────
+  BIOGRAPHY
+──────────────────────────────────────────────────────────────────────
+Bio Dr. Abhishek Jha is currently working as Program Chair for Automation & Robotics Engg. (ARE), and Robotics & Artificial Intelligence (RAI) programs in the Department of Mechanical Engineering, Amrita School of Engineering, Amrita Vishwa Vidyapeetham, Chennai Campus. He has twelve years of experience in the education sector. He has published 22 research articles in peer reviewed journals and conferences related to the robotics domain. Moreover, he has six patents in the allied fields. He is active member of the various professional bodies and reviewer for the several journals.
+
+
+──────────────────────────────────────────────────────────────────────
+  QUALIFICATIONS
+──────────────────────────────────────────────────────────────────────
+Qualification
+2018
+Ph.D
+,Visvesvaraya National Institute of Technology, Nagpur
+Title: Imitation framework for industrial robot programming based on kinematics
+2018
+M.Tech,
+Chhattisgarh Swami Vivekanand Technical University, Bhilai
+2006
+B.E.,
+Pt. Ravishankar Shukla University, Raipur
+
+
+──────────────────────────────────────────────────────────────────────
+  EXPERIENCE
+──────────────────────────────────────────────────────────────────────
+Experience
+July 22- Present
+Amrita School of Engineering, Amrita Vishwa Vidyapeetham, Chennai Campus, (TN)
+July 21- June 22
+Karunya Institute of Technology and Sciences, Coimbatore, (TN) (Deemed to be University)
+Jan 20-March 21
+GH Raisoni College of Engineering, Nagpur (Autonomous), Maharashtra
+Oct 18- Dec 19
+Chhattisgarh Swami Vivekanand Technical University, Bhilai, Chhattisgarh
+Feb 07- June13
+Chhatrapati Shivaji Institute of Technology, Durg, Chhattisgarh
+
+
+──────────────────────────────────────────────────────────────────────
+  JOURNAL ARTICLES  (8 total)
+──────────────────────────────────────────────────────────────────────
+
+  [1] A Survey of Drones in Agriculture Sector
+      Citation  : Boopalamani J., P. Ayswariya, Pranav Raj, P. Yagnitha, Sarrvesh N., Abhishek Jha, A survey of Drones in Agriculture Sector, Applied Mechanics and Materials, Vol. 919, 191-200, 2024.
+      URL       : https://www.amrita.edu/publication/a-survey-of-drones-in-agriculture-sector/
+
+  [2] Convergence of machine learning with microfluidics and metamaterials to build smart materials
+      Citation  : K.N. Nampoothiri, S. Bansal, Abhishek Jha,P. Mitttal, Convergence of Machine Learning with Microfluidics and Metamaterials to Build Smart Materials, International Journal on Interactive Design and Manufacturing,2024.
+      Publisher : Springer
+      URL       : https://www.amrita.edu/publication/convergence-of-machine-learning-with-microfluidics-and-metamaterials-to-build-smart-materials/
+
+  [3] Integration of microfluidics in smart acoustic metamaterials
+      Citation  : K.N. Nampoothiri, S. Bansal, Abhishek Jha, P. Mitttal, Integration of Microfluidics in Smart Acoustic Metamaterials, The European Physical Journal Special Topics ,2024.
+      Publisher : Springer
+      URL       : https://www.amrita.edu/publication/integration-of-microfluidics-in-smart-acoustic-metamaterials/
+
+  [4] Design and manufacturing aspects of ribs with application in the solar air heater
+      Citation  : Sharma S.K., Kalamkar V.R., Ganguly V.R., Pande R., Abhishek Jha, Design and Manufacturing aspects of ribs with application in the solar air heater, International Journal on Interactive Design and Manufacturing,2024.
+      Publisher : Springer
+      URL       : https://www.amrita.edu/publication/design-and-manufacturing-aspects-of-ribs-with-application-in-the-solar-air-heater/
+
+  [5] A Framework for Robot Programming via Imitation
+      Citation  : A Framework for Robot Programming via Imitation. In Advances in Mechanical Engineering, Lecture Notes in Mechanical Engineering. Springer, Singapore
+      Publisher : Springer
+      URL       : https://www.amrita.edu/publication/a-framework-for-robot-programming-via-imitation/
+
+  [6] Programming of an industrial robot using demonstrations and soft computing techniques
+      Citation  : Khandekar, P. M., Chiddarwar, S. S., Jha, A. (2018) Programming of an industrial robot using demonstrations and soft computing techniques, Journal of Scientific and Industrial Research, Vol. 77, March (2018), 156-163.
+      Publisher : Journal of Scientific and Industrial Research
+      URL       : https://www.amrita.edu/publication/programming-of-an-industrial-robot-using-demonstrations-and-soft-computing-techniques/
+
+  [7] Kinematics based approach for robot programming via human arm motion
+      Citation  : Jha, A., Chiddarwar, S. S., Alakshendra, V., and Andulkar, M. V. (2017) Kinematics based approach for robot programming via human arm motion, Journal of the Brazilian Society of Mechanical Sciences and Engineering, 39(7), 2659-2675.
+      Publisher : Journal of the Brazilian Society of Mechanical Sciences and Engineering
+      URL       : https://www.amrita.edu/publication/kinematics-based-approach-for-robot-programming-via-human-arm-motion/
+
+  [8] Robot programming by demonstration using teleoperation through imitation
+      Citation  : PurposeThis paper aims to present a new learning from demonstration-based trajectory planner that generalizes and extracts relevant features of the desired motion for an industrial robot.Design/methodology/approachThe proposed trajectory planner is based on the concept of human arm motion imitation by the robot end-effector. The teleoperation-based real-time control architecture is used for direct and effective imitation learning. Using this architecture, a self-sufficient trajectory planner is designed which has inbuilt mapping strategy and direct learning ability. The proposed approach is also compared with the conventional robot programming approach.FindingsThe developed planner was implemented on the 5 degrees-of-freedom industrial robot SCORBOT ER-4u for an object manipulation task. The experimental results revealed that despite morphological differences, the robot imitated the demonstrated trajectory with more than 90 per cent geometric similarity and 60 per cent of the demonstrations were successfully learned by the robot with good positioning accuracy. The proposed planner shows an upper hand over the existing approach in robustness and operational ease.Research limitations/implicationsThe approach assumes that the human demonstrator has the requisite expertise of the task demonstration and robot teleoperation. Moreover, the kinematic capabilities and the workspace conditions of the robot are known a priori.Practical implicationsThe real-time implementation of the proposed methodology is possible and can be successfully used for industrial automation with very little knowledge of robot programming. The proposed approach reduces the complexities involved in robot programming by direct learning of the task from the demonstration given by the teacher.Originality/valueThis paper discusses a new framework blended with teleoperation and kinematic considerations of the Cartesian space, as well joint space of human and industrial robot and optimization for the robot programming by demonstration.
+      Publisher : Industrial Robot: An International Journal
+      URL       : https://www.amrita.edu/publication/robot-programming-by-demonstration-using-teleoperation-through-imitation/
+
+──────────────────────────────────────────────────────────────────────
+  CONFERENCE PROCEEDINGS  (11 total)
+──────────────────────────────────────────────────────────────────────
+
+  [1] Selection of cobot for human-robot collaboration for robotic assembly task with Best Worst MCDM techniques
+      Citation  : Mahanta G.B., Mohanty B., Rout A., Biswal B.B., Abhishek Jha., Selection of cobot for human-robot collaboration for robotic assembly task with Best Worst MCDM techniques, in 2023 IEEE 7th Conference on Information and Communication Technology (CICT-23).
+      Publisher : IEEE
+      URL       : https://www.amrita.edu/publication/selection-of-cobot-for-human-robot-collaboration-for-robotic-assembly-task-with-best-worst-mcdm-techniques/
+
+  [2] Workspace Modeling and Trajectory Mapping for Robotic Execution using Artificial Neural Networks
+      Citation  : Abhishek Jha, P. Ayswariya, Bhattacharjee N.,Workspace Modelling and Trajectory Mapping for Robotic Execution using Artificial Neural Network, 2nd IEEE International Conference on Automation, Computing and Renewable Systems ICARS-2023,
+      Publisher : IEEE
+      URL       : https://www.amrita.edu/publication/workspace-modeling-and-trajectory-mapping-for-robotic-execution-using-artificial-neural-networks/
+
+  [3] Design and Simulation of an Assistant Robot for Indoor Office Applications
+      Citation  : Pandian A.A., Arun, Rafel C., Karthikeyan, Jha A., (2021) Design and Simulation of an Assistant Robot for Indoor Office Applications, , Proceedings of the First International Conference on Robotics, Automation, and Intelligent Systems (ICRAINS-21).
+      Publisher : ICRAINS-21
+      URL       : https://www.amrita.edu/publication/design-and-simulation-of-an-assistant-robot-for-indoor-office-applications/
+
+  [4] Formulation of Mathematical Model for Transient Belt Stretch for Full Load Starting of Belt Conveyor System
+      Citation  : Sakharwade S.G., Jha A., (2021) Formulation of Mathematical Model for Transient Belt Stretch for Full Load Starting of Belt Conveyor System, Proceedings of the First International Conference on Robotics, Automation, and Intelligent Systems (ICRAINS-21).
+      Publisher : ICRAINS-21
+      URL       : https://www.amrita.edu/publication/formulation-of-mathematical-model-for-transient-belt-stretch-for-full-load-starting-of-belt-conveyor-system/
+
+  [5] Effect of head and PV array configurations on solar water pumping system
+      Citation  : Arunendra K. Tiwari, Vilas R. Kalamkar, Rohan R. Pande, Sanjay K. Sharma, Vimal Chand Sontake, Abhishek Jha (2020), Effect of head and PV array configurations on solar water pumping system, Materials Today: Proceedings.
+      Publisher : Materials Today
+      URL       : https://www.amrita.edu/publication/effect-of-head-and-pv-array-configurations-on-solar-water-pumping-system/
+
+  [6] Robust Trajectory Tracking Control for an Omnidirectional Mobile Robot
+      Citation  : Alakshendra, V., Chiddarwar S.S., and Jha, A. (2017) Robust Trajectory Tracking Control for an Omnidirectional Mobile Robot, Proceedings of the Third International Conference on Advances in Robotics (AIR-17).
+      Publisher : AIR-17
+      URL       : https://www.amrita.edu/publication/robust-trajectory-tracking-control-for-an-omnidirectional-mobile-robot/
+
+  [7] Imitation Learning in Industrial Robots: A Kinematics basedTrajectory Generation Framework
+      Citation  : Jha, A., Chiddarwar, S. S., Bhute, R. Y., Alakshendra, V., Nikhade, G., and Khandekar P.M (2017) Imitation Learning in Industrial Robots: A Kinematics basedTrajectory Generation Framework, Proceedings of the Third International Conference on Advances in Robotics (AIR-17).
+      Publisher : Proceedings of the Third International Conference on Advances in Robotics
+      URL       : https://www.amrita.edu/publication/imitation-learning-in-industrial-robots-a-kinematics-basedtrajectory-generation-framewor/
+
+  [8] Trajectory Tracking Control of Three-Wheeled Omnidirectional Mobile Robot: Adaptive Sliding Mode Approach
+      Citation  : Alakshendra, V., Chiddarwar S.S., and Jha, A. (2016) Trajectory Tracking Control of Three-Wheeled Omnidirectional Mobile Robot: Adaptive Sliding Mode Approach, Proceedings of 26th International Conference on CAD/CAM, Robotics and Factories of the Future, 275-286.
+      Publisher : Proceedings of 26th International Conference on CAD/CAM, Robotics and Factories of the Future
+      URL       : https://www.amrita.edu/publication/trajectory-tracking-control-of-three-wheeled-omnidirectional-mobile-robot-adaptive-sliding-mode-approach/
+
+  [9] Motion Programming of SCORBOT ER-4u Using Fusion of Robot Kinematics and Inertial Sensor
+      Citation  : Jha, A., Chiddarwar, S. S., and Alakshendra, V. (2016) Motion Programming of SCORBOT ER-4u Using Fusion of Robot Kinematics and Inertial Sensor, Proceedings of 26th International Conference on CAD/CAM, Robotics and Factories of the Future, 263-273.
+      Publisher : Proceedings of 26th International Conference on CAD/CAM
+      URL       : https://www.amrita.edu/publication/motion-programming-of-scorbot-er-4u-using-fusion-of-robot-kinematics-and-inertial-sensor/
+
+  [10] Application of human arm kinematics for robot path programming using imitation
+      Citation  : Jha, A., Chiddarwar, S. S., and Andulkar, M. V. (2015) Application of human arm kinematics for robot path programming using imitation, Proceedings of the Second International Conference on Advances in Robotics (AIR-15), p. 15.
+      Publisher : AIR-15
+      URL       : https://www.amrita.edu/publication/application-of-human-arm-kinematics-for-robot-path-programming-using-imitation/
+
+  [11] An integrated approach for robot training using Kinect and human arm kinematics
+      Citation  : Jha, A., Chiddarwar, S. S., and Andulkar, M. V. (2015) An integrated approach for robot training using Kinect and human arm kinematics, Proceedings of the International Conference on Advances in Computing, Communications and Informatics (ICACCI-2015), 216-221.
+      Publisher : ICACCI-2015
+      URL       : https://www.amrita.edu/publication/an-integrated-approach-for-robot-training-using-kinect-and-human-arm-kinematics/
+
+──────────────────────────────────────────────────────────────────────
+  TEXT BOOKS AUTHORED
+──────────────────────────────────────────────────────────────────────
+Awards & Recognitions
+Ph.D. Scholar Fellowship by Ministry of H.R.D. Govt. of India (2013-2017)
+First Prize in Presentations and Posters category at the 3rd International Conference of Robotics Society of India, Advances in Robotics (AIR- 2017), Jun 28–July 2, IIT Delhi, Delhi, India
+
+
+──────────────────────────────────────────────────────────────────────
+  ACHIEVEMENTS & AWARDS
+──────────────────────────────────────────────────────────────────────
+Technical Skills
+Computational Tools: MATLAB, MAPLE
+Modelling Software: ROBOT STUDIO, SCORBASE, ROBOCELL, AUTODESK INVENTOR
+Programming Language: C
+
+
+──────────────────────────────────────────────────────────────────────
+  CONFERENCES ORGANIZED
+──────────────────────────────────────────────────────────────────────
+Project Proposal Submitted
+Title: Design and Development of Low-Cost Portable Manipulator for Cleaning Operation. Cost: INR 19,77,712/-, Agency: Technology Development Transfer, Department of Science and Technology (Under Review)
+
+
+══════════════════════════════════════════════════════════════════════

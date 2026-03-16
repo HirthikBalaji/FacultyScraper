@@ -1,0 +1,333 @@
+══════════════════════════════════════════════════════════════════════
+  DR. SANTOSH RAVICHANDRAN
+══════════════════════════════════════════════════════════════════════
+  Assistant Professor (Sr. Gr.), Department of Mechanical Engineering, Amrita School of Engineering, Amrita VishwaVidyapeetham, Chennai
+
+  Profile    : https://www.amrita.edu/faculty/santosh-ravichandran/
+  Scopus     : https://www.scopus.com/authid/detail.uri?authorId=56721197900
+  Photo      : https://www.amrita.edu/wp-content/themes/amrita/images/avatar.jpg
+
+  Qualification     : Postdoc, Ph.D., M.Tech., B.E.
+  Research Interests: Critical Mineral & Rare Earth Element Recovery from Wastewaters, Thermal/ Membrane Desalination-Oxidation (Low to Supercritical Temperatures), Waste to Energy, CFD Analysis of Heat Exchange/ Metallurgical Mechanisms, Solar Thermal Technologies.
+
+
+──────────────────────────────────────────────────────────────────────
+  BIOGRAPHY
+──────────────────────────────────────────────────────────────────────
+Bio Dr. Santosh Ravichandran currently serves as Assistant Professor (Sr. Gr.) in the Department of Mechanical Engineering, Amrita School of Engineering, Amrita Vishwa Vidyapeetham, Chennai Campus, India. His academic journey includes postdoctoral research at Los Alamos National Laboratory (USA) and Hanyang University (South Korea), along with a Ph.D. from CEG, Anna University, India. His doctoral research earned the prestigious “Best Doctoral Research Thesis” award in India by KPIT-IISER Pune (Green Energy Generation category). Dr. Santosh has researched and contributed to several high-impact international research projects funded by organizations such as the U.S. Department of Energy, South Korean Government/ Private Organizations,European Union’s Horizon2020, and Department of Science & Technology, Govt. of India. His work has been recognized globally with multiple awards including the “Hanyang Rising Researcher Award” and listed among the top 10 global researchers in waste-heat-driven desalination technology. With 30+ peer-reviewed journal publications and several abroad/ national conference presentations, his research work at Amritacentres around sustainable technologiesthat include thermal/ membrane desalination, waste-to-energy systems, CFD analysis and critical minerals/rare earth elements recovery from waste streams. He serves as an active reviewer and editor for multiple reputed international journals. Courses Taught Engineering Thermodynamics Instrumentation for Thermal Systems Energy Resources and Conversion Techniques Research Methodology Fluid Mechanics and Machinery Laboratory Material Testing and Metallurgy Laboratory Computational Fluid Dynamic (CFD) Laboratory Energy Laboratory Patent Sharan, P.; Santosh, R., Findikoglu, A.T.; Currier, R.; Singh, R. “Hydrogen Production from Produced Water Treated via Supercritical Water Desalination”, Los Alamos National Laboratory, March 2024. (Provisional US Patent Docket No. S167717.000).
+
+
+──────────────────────────────────────────────────────────────────────
+  QUALIFICATIONS
+──────────────────────────────────────────────────────────────────────
+Qualifications
+2015 – 2021
+Ph.D. (Thermal & Energy Sciences-Mechanical Engineering)
+CEG, Anna University, Chennai, India.
+Dissertation Title:
+Investigation of Waste Heat Powered Humidification-Dehumidification System for Production of Freshwater from Domestic Wastewater.
+2013 – 2015
+M. Tech. (Advanced Thermal Power & Energy Systems) –
+ManipalInstitute of Technology, Manipal, Karnataka India.
+2009 -2 013
+B.E (Mechanical Engineering)
+Anna University, Chennai, India.
+
+
+──────────────────────────────────────────────────────────────────────
+  EXPERIENCE
+──────────────────────────────────────────────────────────────────────
+Professional Appointments
+May 2025 – May 2023
+Postdoctoral Research Associate
+,
+Los Alamos National Laboratory (LANL), USA.
+May2023 – March 2021
+Postdoctoral Research Fellow
+,
+Hanyang University, South Korea.
+
+
+──────────────────────────────────────────────────────────────────────
+  JOURNAL ARTICLES  (25 total)
+──────────────────────────────────────────────────────────────────────
+
+  [1] Performance enhancement of flat plate cooking unit using novel hook turbulators for indirect solar cooking applications: Numerical and experimental assessment with enviroeconomic analyses
+      Citation  : B.G. Venkateshwaran, G. Kumaresan, R. Santosh, R. Velraj, Performance enhancement of flat plate cooking unit using novel hook turbulators for indirect solar cooking applications: Numerical and experimental assessment with enviroeconomic analyses, Solar Energy, Elsevier BV, 2025, https://doi.org/10.1016/j.solener.2025.113247
+      Publisher : Elsevier BV
+      URL       : https://www.amrita.edu/publication/performance-enhancement-of-flat-plate-cooking-unit-using-novel-hook-turbulators-for-indirect-solar-cooking-applications-numerical-and-experimental-assessment-with-enviroeconomic-analyses/
+
+  [2] Supercritical water desalination and oxidation (SCWDO): Effectiveness on complex solutions, technoeconomic, and CO2 impact for produced water treatment
+      Citation  : Prashant Sharan, Michael Dugas, Santosh Ravichandran, Raymond Castro, Ayan Biswas, David M. Warsinger, Rajinder Singh, Robert P. Currier, Alp T. Findikoglu, Supercritical water desalination and oxidation (SCWDO): Effectiveness on complex solutions, technoeconomic, and CO2 impact for produced water treatment, Desalination, Elsevier BV, 2025, https://doi.org/10.1016/j.desal.2025.118963
+      Publisher : Elsevier BV
+      URL       : https://www.amrita.edu/publication/supercritical-water-desalination-and-oxidation-scwdo-effectiveness-on-complex-solutions-technoeconomic-and-co2-impact-for-produced-water-treatment/
+
+  [3] Effect of thermal characteristics on the chemical quality of real-brine treatment through hydrophilic fiber-based low-grade heat-powered humidification-dehumidification process
+      Citation  : Ravichandran Santosh, Ho-Saeng Lee, Ho Ji, Young-Deuk Kim, Effect of thermal characteristics on the chemical quality of real-brine treatment through hydrophilic fiber-based low-grade heat-powered humidification-dehumidification process, Water Research, Elsevier BV, 2023, https://doi.org/10.1016/j.watres.2023.119771
+      Publisher : Elsevier BV
+      URL       : https://www.amrita.edu/publication/effect-of-thermal-characteristics-on-the-chemical-quality-of-real-brine-treatment-through-hydrophilic-fiber-based-low-grade-heat-powered-humidification-dehumidification-process/
+
+  [4] Effect of geometric variation and solar flux distribution on performance enhancement of absorber tube thermal characteristics for compound parabolic collectors
+      Citation  : R. Santosh, G. Kumaresan, C.K. Pon Pavithiran, P. Mathu, R. Velraj, Effect of geometric variation and solar flux distribution on performance enhancement of absorber tube thermal characteristics for compound parabolic collectors, Renewable Energy, Elsevier BV, 2023, https://doi.org/10.1016/j.renene.2023.04.053
+      Publisher : Elsevier BV
+      URL       : https://www.amrita.edu/publication/effect-of-geometric-variation-and-solar-flux-distribution-on-performance-enhancement-of-absorber-tube-thermal-characteristics-for-compound-parabolic-collectors/
+
+  [5] Comprehensive insights into performance of water gap and air gap membrane distillation modules using hollow fiber membranes
+      Citation  : Baek-Gyu Im, Lijo Francis, Ravichandran Santosh, Woo-Seung Kim, Noreddine Ghaffour, Young-Deuk Kim, Comprehensive insights into performance of water gap and air gap membrane distillation modules using hollow fiber membranes, Desalination, Elsevier BV, 2022, https://doi.org/10.1016/j.desal.2021.115497
+      Publisher : Elsevier BV
+      URL       : https://www.amrita.edu/publication/comprehensive-insights-into-performance-of-water-gap-and-air-gap-membrane-distillation-modules-using-hollow-fiber-membranes/
+
+  [6] Performance evaluation and optimization of humidification–dehumidification desalination system for low-grade waste heat energy applications
+      Citation  : Ravichandran Santosh, Chan Ho Yoo, Young-Deuk Kim, Performance evaluation and optimization of humidification–dehumidification desalination system for low-grade waste heat energy applications, Desalination, Elsevier BV, 2022, https://doi.org/10.1016/j.desal.2021.115516
+      Publisher : Elsevier BV
+      URL       : https://www.amrita.edu/publication/performance-evaluation-and-optimization-of-humidification-dehumidification-desalination-system-for-low-grade-waste-heat-energy-applications/
+
+  [7] A comprehensive review on humidifiers and dehumidifiers in solar and low-grade waste heat powered humidification-dehumidification desalination systems
+      Citation  : Ravichandran Santosh, Ho-Saeng Lee, Young-Deuk Kim, A comprehensive review on humidifiers and dehumidifiers in solar and low-grade waste heat powered humidification-dehumidification desalination systems, Journal of Cleaner Production, Elsevier BV, 2022, https://doi.org/10.1016/j.jclepro.2022.131300
+      Publisher : Elsevier BV
+      URL       : https://www.amrita.edu/publication/a-comprehensive-review-on-humidifiers-and-dehumidifiers-in-solar-and-low-grade-waste-heat-powered-humidification-dehumidification-desalination-systems/
+
+  [8] Effect of Teflon-Coated PVDF Membrane on the Performance of a Solar-Powered Direct Contact Membrane Distillation System
+      Citation  : Pon Pavithiran C. K., Govindaraj Kumaresan, Raju Abraham, Ravichandran Santosh, Ramalingam Velraj, Effect of Teflon-Coated PVDF Membrane on the Performance of a Solar-Powered Direct Contact Membrane Distillation System, Sustainability, MDPI AG, 2022, https://doi.org/10.3390/su14116895
+      Publisher : MDPI AG
+      URL       : https://www.amrita.edu/publication/effect-of-teflon-coated-pvdf-membrane-on-the-performance-of-a-solar-powered-direct-contact-membrane-distillation-system/
+
+  [9] Effect of humidifier characteristics on performance of a small-scale humidification-dehumidification desalination system
+      Citation  : Saddam Hussain Soomro, Ravichandran Santosh, Chul-U Bak, Chan-Ho Yoo, Woo-Seung Kim, Young-Deuk Kim, Effect of humidifier characteristics on performance of a small-scale humidification-dehumidification desalination system, Applied Thermal Engineering, Elsevier BV, 2022, https://doi.org/10.1016/j.applthermaleng.2022.118400
+      Publisher : Elsevier BV
+      URL       : https://www.amrita.edu/publication/effect-of-humidifier-characteristics-on-performance-of-a-small-scale-humidification-dehumidification-desalination-system/
+
+  [10] Comparative investigation on heat transfer enhancement of surface‐roughened and nano‐dispersed phase change material for thermal energy storage
+      Citation  : Ravichandran Santosh, Govindaraj Kumaresan, Venkatesan Paranthaman, Mangudi Rangaswamy Swaminathan, Ramalingam Velraj, Comparative investigation on heat transfer enhancement ofsurface‐roughenedandnano‐dispersedphase change material for thermal energy storage, International Journal of Energy Research, Wiley, 2021, https://doi.org/10.1002/er.6828
+      Publisher : Wiley
+      URL       : https://www.amrita.edu/publication/comparative-investigation-on-heat-transfer-enhancement-of-surface%e2%80%90roughened-and-nano%e2%80%90dispersed-phase-change-material-for-thermal-energy-storage/
+
+  [11] Performance augmentation of solar photovoltaic panel through PCM integrated natural water circulation cooling technique
+      Citation  : P. Sudhakar, R. Santosh, B. Asthalakshmi, G. Kumaresan, R. Velraj, Performance augmentation of solar photovoltaic panel through PCM integrated natural water circulation cooling technique, Renewable Energy, Elsevier BV, 2021, https://doi.org/10.1016/j.renene.2020.11.138
+      Publisher : Elsevier BV
+      URL       : https://www.amrita.edu/publication/performance-augmentation-of-solar-photovoltaic-panel-through-pcm-integrated-natural-water-circulation-cooling-technique/
+
+  [12] Optimized modeling and experimental investigation on the thermal/electrical characteristics of MWCNT nanofluid for effective solar thermal applications
+      Citation  : Ganesh Kumar Poongavanam, Vinothkumar Sivalingam, Santosh Ravichandran, Amrit Kumar Thakur, Sung Chul Kim, Optimized modeling and experimental investigation on the thermal/electrical characteristics ofMWCNTnanofluid for effective solar thermal applications, International Journal of Energy Research, Wiley, 2021, https://doi.org/10.1002/er.7450
+      Publisher : Wiley
+      URL       : https://www.amrita.edu/publication/optimized-modeling-and-experimental-investigation-on-the-thermal-electrical-characteristics-of-mwcnt-nanofluid-for-effective-solar-thermal-applications/
+
+  [13] Humidification-Dehumidification Desalination System Powered by Simultaneous Air-Water Solar Heater
+      Citation  : Sadam Hussain Soomro, Ravichandran Santosh, Chul-U Bak, Woo-Seung Kim, Young-Deuk Kim, Humidification-Dehumidification Desalination System Powered by Simultaneous Air-Water Solar Heater, Sustainability, MDPI AG, 2021, https://doi.org/10.3390/su132313491
+      Publisher : MDPI AG
+      URL       : https://www.amrita.edu/publication/humidification-dehumidification-desalination-system-powered-by-simultaneous-air-water-solar-heater/
+
+  [14] Comparative Studies on Normal and Pulsed Cold Metal Transfer Welding of Aerospace Grade Aluminum Alloy 2024
+      Citation  : Sadasivam P, Jerome, Sathishkumar M, Manikandan M. “Comparative Studies on Normal and Pulsed Cold Metal Transfer Welding of Aerospace Grade Aluminum Alloy 2024”, Materials Performance and Characterization, Volume 11, December 2021.
+      Publisher : Performance and Characterization
+      URL       : https://www.amrita.edu/publication/comparative-studies-on-normal-and-pulsed-cold-metal-transfer-welding-of-aerospace-grade-aluminum-alloy-2024/
+
+  [15] Experimental Evaluation of PVA as Novel Humidifier Material for Humidification-Dehumidification Applications
+      Citation  : R. Santosh, G. Kumaresan, S. Monisha, G. Krishna Kumar, R. Velraj, Experimental Evaluation of PVA as Novel Humidifier Material for Humidification-Dehumidification Applications, Journal of Testing and Evaluation, ASTM International, 2020, https://doi.org/10.1520/jte20190722
+      Publisher : ASTM International
+      URL       : https://www.amrita.edu/publication/experimental-evaluation-of-pva-as-novel-humidifier-material-for-humidification-dehumidification-applications/
+
+  [16] Experimental parametric investigation of waste heat powered humidification dehumidification system for production of freshwater from wastewater
+      Citation  : R. Santosh, G. Kumaresan, G. Krishna Kumar, R. Velraj, Experimental parametric investigation of waste heat powered humidification dehumidification system for production of freshwater from wastewater, Desalination, Elsevier BV, 2020, https://doi.org/10.1016/j.desal.2020.114422
+      Publisher : Elsevier BV
+      URL       : https://www.amrita.edu/publication/experimental-parametric-investigation-of-waste-heat-powered-humidification-dehumidification-system-for-production-of-freshwater-from-wastewater/
+
+  [17] Optimization of a solar water heating system for vapor absorption refrigeration system
+      Citation  : Sathiya Satchi Christopher, Ravichandran Santosh, Muthuraman Ponrajan Vikram, Rajendran Prabakaran, Amrit Kumar Thakur, Huijin Xu, Optimization of a solar water heating system for vapor absorption refrigeration system, Environmental Progress & Sustainable Energy, Wiley, 2020, https://doi.org/10.1002/ep.13489
+      Publisher : Wiley
+      URL       : https://www.amrita.edu/publication/optimization-of-a-solar-water-heating-system-for-vapor-absorption-refrigeration-system/
+
+  [18] Technological advancements in solar energy driven humidification-dehumidification desalination systems – A review
+      Citation  : R. Santosh, T. Arunkumar, R. Velraj, G. Kumaresan, Technological advancements in solar energy driven humidification-dehumidification desalination systems - A review, Journal of Cleaner Production, Elsevier BV, 2019, https://doi.org/10.1016/j.jclepro.2018.09.247
+      Publisher : Elsevier BV
+      URL       : https://www.amrita.edu/publication/technological-advancements-in-solar-energy-driven-humidification-dehumidification-desalination-systems-a-review/
+
+  [19] Study of effect of Al and Cu microparticles dispersed in D-Mannitol PCM for effective solar thermal energy storage
+      Citation  : M. Pramothraj, R. Santosh, M. R. Swaminathan, G. Kumaresan, Study of effect of Al and Cu microparticles dispersed in D-Mannitol PCM for effective solar thermal energy storage, Journal of Thermal Analysis and Calorimetry, Springer Science and Business Media LLC, 2019, https://doi.org/10.1007/s10973-019-08469-1
+      Publisher : Springer Science and Business Media LLC
+      URL       : https://www.amrita.edu/publication/study-of-effect-of-al-and-cu-microparticles-dispersed-in-d-mannitol-pcm-for-effective-solar-thermal-energy-storage/
+
+  [20] Experimental and Computational Investigation of Structural Integrity of Dissimilar Metal Weld Between Ferritic and Austenitic Steel
+      Citation  : R. Santosh, G. Das, S. Kumar, P. K. Singh, M. Ghosh, Experimental and Computational Investigation of Structural Integrity of Dissimilar Metal Weld Between Ferritic and Austenitic Steel, Metallurgical and Materials Transactions A, Springer Science and Business Media LLC, 2018, https://doi.org/10.1007/s11661-018-4554-y
+      Publisher : Springer Science and Business Media LLC
+      URL       : https://www.amrita.edu/publication/experimental-and-computational-investigation-of-structural-integrity-of-dissimilar-metal-weld-between-ferritic-and-austenitic-steel/
+
+  [21] Experimental and numerical investigation of solar flat plate cooking unit for domestic applications
+      Citation  : G. Kumaresan, R. Santosh, G. Raju, R. Velraj, Experimental and numerical investigation of solar flat plate cooking unit for domestic applications, Energy, Elsevier BV, 2018, https://doi.org/10.1016/j.energy.2018.05.168
+      Publisher : Elsevier BV
+      URL       : https://www.amrita.edu/publication/experimental-and-numerical-investigation-of-solar-flat-plate-cooking-unit-for-domestic-applications/
+
+  [22] Experimental and numerical studies of thermal performance enhancement in the receiver part of solar parabolic trough collectors
+      Citation  : G. Kumaresan, P. Sudhakar, R. Santosh, R. Velraj, Experimental and numerical studies of thermal performance enhancement in the receiver part of solar parabolic trough collectors, Renewable and Sustainable Energy Reviews, Elsevier BV, 2017, https://doi.org/10.1016/j.rser.2017.01.171
+      Publisher : Elsevier BV
+      URL       : https://www.amrita.edu/publication/experimental-and-numerical-studies-of-thermal-performance-enhancement-in-the-receiver-part-of-solar-parabolic-trough-collectors/
+
+  [23] Numerical Analysis of Baffle Cut on Shell Side Heat Exchanger Performance with Inclined Baffles
+      Citation  : Govindaraj Kumaresan, Ravichandran Santosh, Ponnukutti Duraisamy, Ramar Venkatesan, Nathamani Satheesh Kumar, Numerical Analysis of Baffle Cut on Shell Side Heat Exchanger Performance with Inclined Baffles, Heat Transfer Engineering, Informa UK Limited, 2017, https://doi.org/10.1080/01457632.2017.1363624
+      Publisher : Informa UK Limited
+      URL       : https://www.amrita.edu/publication/numerical-analysis-of-baffle-cut-on-shell-side-heat-exchanger-performance-with-inclined-baffles/
+
+  [24] Three-Dimensional Thermomechanical Simulation and Experimental Validation on Failure of Dissimilar Material Welds
+      Citation  : R. Santosh, S. K. Das, G. Das, J. Korody, S. Kumar, P. K. Singh, M. Ghosh, Three-Dimensional Thermomechanical Simulation and Experimental Validation on Failure of Dissimilar Material Welds, Metallurgical and Materials Transactions A, Springer Science and Business Media LLC, 2016, https://doi.org/10.1007/s11661-016-3476-9
+      Publisher : Springer Science and Business Media LLC
+      URL       : https://www.amrita.edu/publication/three-dimensional-thermomechanical-simulation-and-experimental-validation-on-failure-of-dissimilar-material-welds/
+
+  [25] Effect of Structural Heterogeneity on In Situ Deformation of Dissimilar Weld Between Ferritic and Austenitic Steel
+      Citation  : M. Ghosh, R. Santosh, S. K. Das, G. Das, B. Mahato, J. Korody, S. Kumar, P. K. Singh, Effect of Structural Heterogeneity on In Situ Deformation of Dissimilar Weld Between Ferritic and Austenitic Steel, Metallurgical and Materials Transactions A, Springer Science and Business Media LLC, 2015, https://doi.org/10.1007/s11661-015-2930-4
+      Publisher : Springer Science and Business Media LLC
+      URL       : https://www.amrita.edu/publication/effect-of-structural-heterogeneity-on-in-situ-deformation-of-dissimilar-weld-between-ferritic-and-austenitic-steel/
+
+──────────────────────────────────────────────────────────────────────
+  CONFERENCE PROCEEDINGS  (3 total)
+──────────────────────────────────────────────────────────────────────
+
+  [1] The Effect of Water Quality on PEM Electrolyzer Performance
+      Citation  : Mayra Rodriguez, Santosh Ravichandran, Prashant Sharan, Robert P. Currier, Alp Tugrul Findikoglu, The Effect of Water Quality on PEM Electrolyzer Performance, ECS Meeting Abstracts, The Electrochemical Society, 2024, https://doi.org/10.1149/ma2024-01341845mtgabs
+      Publisher : The Electrochemical Society
+      URL       : https://www.amrita.edu/publication/the-effect-of-water-quality-on-pem-electrolyzer-performance/
+
+  [2] CFD and Experimental Analysis of Phase Change Material Behaviour Encapsulated in Internally Finned Spherical Capsule
+      Citation  : G. Kumaresan, R. Santosh, H. Revanth, G. Raju, S. Bhattacharyya, CFD and Experimental Analysis of Phase Change Material Behaviour Encapsulated in Internally Finned Spherical Capsule, E3S Web of Conferences, EDP Sciences, 2019, https://doi.org/10.1051/e3sconf/201912801002
+      Publisher : EDP Sciences
+      URL       : https://www.amrita.edu/publication/cfd-and-experimental-analysis-of-phase-change-material-behaviour-encapsulated-in-internally-finned-spherical-capsule/
+
+  [3] Performance evaluation of solar box cooker assisted with latent heat energy storage system for cooking application
+      Citation  : V S Vigneswaran, G Kumaresan, P Sudhakar, R Santosh, Performance evaluation of solar box cooker assisted with latent heat energy storage system for cooking application, IOP Conference Series: Earth and Environmental Science, IOP Publishing, 2017, https://doi.org/10.1088/1755-1315/67/1/012017
+      Publisher : IOP Publishing
+      URL       : https://www.amrita.edu/publication/performance-evaluation-of-solar-box-cooker-assisted-with-latent-heat-energy-storage-system-for-cooking-application/
+
+──────────────────────────────────────────────────────────────────────
+  TEXT BOOKS AUTHORED
+──────────────────────────────────────────────────────────────────────
+Awards & Recognitions
+Recipient of the “
+Hanyang Rising Researcher Award
+” for Excellent Post-doctoral Research Work, with a cash award of 2,000,000 KRW (~1500 USD).(
+Presented to the best researcher among all the Postdocs and Research Professors in the entire Hanyang University campus.
+)
+Awarded with
+“Industry-University Cooperation Foundation (ERICA) Post-doctoral Research Fellowship”
+by Hanyang University,South Korea, for executing Post-doctoral Research Work.
+Recipient of
+“Water Advanced Research and Innovation (WARI) Internship”
+fully supported by the
+Department of Science and Technology, Govt. of India, the University of Nebraska-Lincoln (UNL), USA, the Daugherty Water for Food Institute (DWFI), USA,
+and the
+Indo-
+US Science and Technology Forum (IUSSTF)
+for pursuing research in water technology at
+Texas Tech University, USA
+.
+Awarded with
+“Senior and Junior Research Fellowship”
+by the Water Technology Initiative (WTI) Division, Department of Science& Technology (DST), Government of India, for executing Doctoral Research Work.
+Awarded
+“First Rank”
+for
+Best Poster in India
+under “Water Category” at India International Science Festival 2020 by the Ministry of Science & Technology, Govt. of India.
+Doctoral thesis
+selected as the “
+The Best Research Thesis
+” (among the top other 10 finalists from various IIT’s, IISc, IISER’s, NIT’s, JNCASR, and other State/Central research centers) under the “Green Energy Generation” category by
+KPIT-IISER Shodh Awards
+2022
+, India, along with a cash award of 1 lakh Indian Rupees (~1500 USD).
+Recipient of “
+HD Govindaraj Memorial Research Award
+” awarded by the Indian Institute of Welding, India, for Innovative Master’s Thesis.
+Post-doctoral research work
+was featured
+twice
+as
+“Excellent Research at Hanyang Campus”
+in Hanyang University Industry-University Cooperation Foundation’s 1
+st
+(March2022) and 3
+rd
+(October2022) Magazines, with a cash award of 6,00,000KRW(~425 USD).
+Listed among the
+top 10 global researchers
+working on waste heat powered desalination
+Recipient of
+“Best Paper Award”
+at the International Conference on Science and Innovative Engineering, 2015.
+Recipient of “
+Best Project Award
+” in undergraduate for the Batch 2008-
+Secured full
+10 points
+in post-graduate research project (2013-2015) and
+S grade (equivalent to 100%)
+in undergraduate (2008-2012) mini and main project works with cash award of 10,000 INR(~120USD).
+Recipient of the “
+Rising Luminen Star Award”
+.
+Presented papers
+and
+won
+at several internal and external
+
+
+──────────────────────────────────────────────────────────────────────
+  ACHIEVEMENTS & AWARDS
+──────────────────────────────────────────────────────────────────────
+Technical Skills
+Served as
+Guest Editor (Invited Position)
+for a Special Issue on “Novel Materials, Techniques, and Process for Sustainable Treatment of Seawater/Waste water” in the Sustainability Journal.
+Provided
+research and project guidance
+to Postgraduate (7nos.) and Undergraduate (8nos.) researchers in the fields of
+thermal energy,
+heat transfer, solar PV, and CFD
+at CEG, Anna University, India
+.
+Also assisted 1 doctoral scholar and 1 postgraduate student in the field of
+solar desalination and heat transfer
+at Hanyang University, South Korea. Mentored 1 doctoral scholar in the field of
+membrane distillation for produced water treatment
+from
+New Mexico State University, USA
+.
+Actively involved in
+providing ideas and writing research proposals
+to various funding agencies in India, South Korea, and USA such as the Department of Science & Technology (DST), Ministry of New & Renewable Energy (MNRE), Science & Engineering Research Board (SERB), Government of India (GOI) funded research projects, National Research Foundation (NRF) of Korea, USA National Laboratories Directed Research & Development (LDRD), and U.S. Department of Energy (DOE).
+Successfully completed
+Pro/EWildfire 4.0, ANSYS fluent, ANSYS Mech (CFD/FEM)
+courses and an Autodesk Penta CAD certified engineer.
+Underwent in-plant training at
+Mitsubishi Heavy Industries India Precision Tools Limited,
+Ranipet, and
+Tamil Nadu State Transport Corporation
+, India.
+Attended various
+workshops on scientific writing and research
+conducted by Nature, Elsevier, Wiley, Springer Nature, Metawing, IIT- Madras, Anna University-India, and Bureau of Reclamation-USA.
+
+
+──────────────────────────────────────────────────────────────────────
+  CONFERENCES ORGANIZED
+──────────────────────────────────────────────────────────────────────
+Research
+Research Magazine Articles
+Santosh, R
+., & Young-Deuk Kim “Sustainable Potable Water Production at Home using Air-conditioner Waste Heat.” – Featured as “Excellent Research at Hanyang Campus” in Hanyang University’s Industry-University Cooperation R&D Magazine “AGORA” (1
+st
+Edition), South Korea, March 2022.
+Santosh, R
+., & Young-Deuk Kim “Trash-to-Treasure: Using Plastic Waste for Sustainable Potable/ Freshwater Production.” – Featured as “Excellent Research at Hanyang Campus” in Hanyang University’s Industry-University Cooperation R&D Magazine “AGORA” (3
+rd
+Edition), South Korea, October 2022.
+Research Poster and Talk
+Santosh, R
+., Kumaresan, G., &Velraj, R., “Investigation of waste heat powered humidification-dehumidification system for production of freshwater from domestic wastewater/ seawater”,
+India International Science Festival (IISF)
+2020. (Awarded with “
+First Rank
+” and “
+Best Poster in India”
+under “Water Technology” category by the Ministry of Science and Technology; Ministry of Earth Sciences and Ministry of Health and family Welfare, Govt. of India in collaboration with VIBHA and CSIR).
+
+
+══════════════════════════════════════════════════════════════════════

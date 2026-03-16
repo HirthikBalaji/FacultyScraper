@@ -1,0 +1,97 @@
+══════════════════════════════════════════════════════════════════════
+  G. BHARATHI MOHAN
+══════════════════════════════════════════════════════════════════════
+  Assistant Professor, Department of Computer Science and Engineering - Artificial Intelligence, Amrita School of Computing, Chennai
+
+  Email      : g_bharathimohan@ch.amrita.edu
+  Profile    : https://www.amrita.edu/faculty/bharathi-mohan/
+  Photo      : https://webfiles.amrita.edu/2021/11/g-bharathi-mohan.jpg
+
+  Qualification     : M.Tech.
+  Research Interests: Automated Text Summarization, Machine –Translation, Information Retrieval, Data Mining
+
+
+──────────────────────────────────────────────────────────────────────
+  BIOGRAPHY
+──────────────────────────────────────────────────────────────────────
+Bio G. Bharathi Mohan is an Assistant Professor in the Department of Computer Science and Engineering, School of Engineering, Amrita Vishwa Vidyapeetham, Chennai Campus. He completed his UG from the University of Madras in 2002 and MTech in Information Technology from College of Engineering Guindy, Anna University, in 2005 Mr. Bharathi Mohan has more than 17 years of experience in teaching. He has guided 30 UG Projects and 12 PG projects. His areas of interest include Natural Language Processing, Principles of Programming Languages, Information Retrieval, Multicore Architectures and Programming, Internet Programming, Python Programming, Database System, and Object-Oriented Programming. He is an enthusiastic activist in promoting Free and Open-Source Software (FOSS) in Course Labs and Projects. He also mentored students for Google Summer of Code, Smart India Hackathon and IBM Great Mind Challenge. His area of research includes Automated Text Summarization, one of the emerging applications of Natural Language Processing.
+
+
+──────────────────────────────────────────────────────────────────────
+  QUALIFICATIONS
+──────────────────────────────────────────────────────────────────────
+Qualification
+Doctorate
+Pursing Ph. D. in Computer Science and Engineering from Amrita Vishwa Vidyapeetham
+Thesis Topic: Automatic Text summarization using Multi Objective Paraphrase objective clustering
+Post Graduation (May 2005)
+Master of Technology from College of Engineering Guindy, Chennai
+Specialization: Information Technology
+Under Graduation (May 2002)
+Bachelor of Engineering from Madras University, Chennai
+Specialization: Electrical and Electronics Engineering
+
+
+──────────────────────────────────────────────────────────────────────
+  EXPERIENCE
+──────────────────────────────────────────────────────────────────────
+Courses Taught
+Natural Language Processing
+Principles of Programming Languages
+Program Reasoning
+Data Structures and Algorithms
+Information Retrieval
+Distributed System
+Multicore Architectures and Programming
+Database Management System
+Computer Networks
+Data Mining and Data Warehousing
+Object Oriented Programming
+
+
+──────────────────────────────────────────────────────────────────────
+  JOURNAL ARTICLES  (4 total)
+──────────────────────────────────────────────────────────────────────
+
+  [1] Lattice abstraction-based content summarization using baseline abstractive lexical chaining progress
+      Citation  : G. Bharathi Mohan & R. Prasanna Kumar "Lattice abstraction-based content summarization using baseline abstractive lexical chaining progress",  International Journal of Information Technology volume 15, pages 369–378 (2023)
+      Publisher : Springer Nature
+      URL       : https://www.amrita.edu/publication/lattice-abstraction-based-content-summarization-using-baseline-abstractive-lexical-chaining-progress/
+
+  [2] A Semantic Hybrid Model for Text Summarization using Sentence Concept Mapping
+      Citation  : G. Bharathi Mohan, R. Prasanna Kumar, "A Semantic Hybrid Model for Text Summarization using Sentence Concept Mapping", International Journal of Electrical and Computer Engineering (IJECE), ISSN 2088-8708, e-ISSN 2722-2578, 2023
+      URL       : https://www.amrita.edu/publication/a-semantic-hybrid-model-for-text-summarization-using-sentence-concept-mapping/
+
+  [3] Finding Infrequent Features during Feature Extraction in Opinion Mining using Fuzzy based Clustering
+      Citation  : G Bharathi Mohan, “Finding Infrequent Features during Feature Extraction in Opinion Mining using Fuzzy based Clustering” in Asian Journal of Information Technology(AJIT)” 2016
+      Publisher : Asian Journal of Information Technology(AJIT)
+      URL       : https://www.amrita.edu/publication/finding-infrequent-features-during-feature-extraction-in-opinion-mining-using-fuzzy-based-clustering/
+
+  [4] Duplicate Detection in XML Data using Extended Sub-Tree Similarity function
+      Citation  : G Bharathi Mohan, T. Ravi, ”Duplicate Detection in XML Data using Extended Sub-Tree Similarity function” in International journal of Applied Engineering Research (IJAER) 10(3):7325-7334 (2015)
+      Publisher : International journal of Applied Engineering Research (IJAER)
+      URL       : https://www.amrita.edu/publication/duplicate-detection-in-xml-data-using-extended-sub-tree-similarity-function/
+
+──────────────────────────────────────────────────────────────────────
+  CONFERENCE PROCEEDINGS  (3 total)
+──────────────────────────────────────────────────────────────────────
+
+  [1] Data Backup and Data Restore in Cloud by Deduplication
+      Citation  : G Bharathi Mohan, “Data Backup and Data Restore in Cloud by Deduplication” National conference  on “Emerging Trends in Computing-ETIC. (2014)
+      Publisher : National conference  on “Emerging Trends in Computing-ETIC
+      URL       : https://www.amrita.edu/publication/data-backup-and-data-restore-in-cloud-by-deduplication/
+
+  [2] Efficient Incremental mining of user behavior patterns allocation in mobile computing system
+      Citation  : G BharathiMohan,“Efficient Incremental mining of user behavior patterns allocation in mobile computing system” , in National conference NCRTCAT, JEC,2011
+      Publisher : National conference NCRTCAT, JEC
+      URL       : https://www.amrita.edu/publication/efficient-incremental-mining-of-user-behavior-patterns-allocation-in-mobile-computing-system/
+
+  [3] Tagging: Vocabulary Evolution and Convergence for Social Filtering
+      Citation  : G Bharathi Mohan, “Tagging: Vocabulary Evolution and convergence for social filtering” in National conference WEBTOPS, JEC 2010
+      Publisher : National conference WEBTOPS, JEC
+      URL       : https://www.amrita.edu/publication/tagging-vocabulary-evolution-and-convergence-for-social-filtering/
+
+
+
+
+══════════════════════════════════════════════════════════════════════

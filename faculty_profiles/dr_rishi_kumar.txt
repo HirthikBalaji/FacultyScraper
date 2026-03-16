@@ -1,0 +1,282 @@
+══════════════════════════════════════════════════════════════════════
+  DR. RISHI KUMAR
+══════════════════════════════════════════════════════════════════════
+  Assistant Professor (Sr. Gd.), Department of Mechanical Engineering, School of Engineering, Chennai
+
+  Email      : k_rishi@ch.amrita.edu
+  Profile    : https://www.amrita.edu/faculty/rishi-kumar/
+  Scopus     : https://www.scopus.com/authid/detail.uri?authorId=57222877090
+  Photo      : https://webfiles.amrita.edu/2025/06/rishi.jpg
+
+  Qualification     : Ph.D., M.Tech., B.Tech
+  Research Interests: Industry 4.0/Cyber-Physical Production Systems [CPPS] /Smart Manufacturing, Smart Decision Making using Industrial Artificial Intelligence and Digital Twin, Sustainable Manufacturing
+
+
+──────────────────────────────────────────────────────────────────────
+  BIOGRAPHY
+──────────────────────────────────────────────────────────────────────
+Bio Dr. Rishi Kumar currently serves as Assistant Professor (Sr. Gd.) in the Department of Mechanical Engineering, School of Engineering, Amrita Vishwa Vidyapeetham, Chennai Campus. He has more than five years of Teaching and Research Experience. He has published 17 +Research Articles in Peer-reviewed International Journals (SCI, SCIE, ESCI, and Scopus indexed journal) with the highest Impact Factor of 7.20 and 1 Book Chapters. He has been a visiting researcher at the Technical University of Braunschweig, Germany. He has travelled to the Institute for Manufacturing (IfM) at the University of Cambridge, United Kingdom to participate, present research, and collaborate in the field of Industry 4.0. He specializes in Cyber-Physical Production Systems [CPPS] /Industry 4.0 technologies, where he integrates IoT, AI, data analytics, and sustainability into manufacturing, enhancing efficiency and resilience through advanced digital technologies and optimization techniques. In addition to that, he has attended various International Conferences, Faculty Development programs, Workshops, and Training Programs. Currently, he serves as an Active Reviewer for several reputable journals Research Interest: Additive Manufacturing (FDM, SLA) Smart Production, Planning and Control including Distributed Scheduling and Maintenance Machining (Conventional & Non-Conventional Machining Process) Modeling of Machining Process & Manufacturing Systems (Statistical Modelling, Neural Networks, Optimization Simulation)
+
+
+──────────────────────────────────────────────────────────────────────
+  QUALIFICATIONS
+──────────────────────────────────────────────────────────────────────
+Qualifications
+YEAR
+DEGREE/PROGRAM
+INSTITUTION
+2018 – 2024
+Ph. D. (Mechanical)
+Birla Institute of Technology and Science Pilani, Pilani Campus, Rajasthan, India
+Dissertation Title: Development of a Cyber-Physical Production System [CPPS] Framework for Smart Manufacturing Analytics and Management
+2012 – 2014
+M. Tech. (Industrial Design)
+Maulana Azad National Institute of Technology, Bhopal, Madhya Pradesh, India
+2008 – 2012
+B.Tech (Mechanical Engineering)
+Siksha ‘O’ Anusandhan University, Bhubaneshwar, Odisha, India
+
+
+──────────────────────────────────────────────────────────────────────
+  EXPERIENCE
+──────────────────────────────────────────────────────────────────────
+Experience
+Professional Appointments
+YEAR
+DEPARTMENT
+May 2025 to Present
+Assistant Professor, Amrita School of Engineering, Chennai Campus
+March 2024 – May 2025
+Post-doctoral Fellow (PDF), Indian Institute of Technology (IIT) Indore, India
+November 2023 – February 2024
+Project Intern, IITI DRISHTI CPS Foundation, Indore, India
+June 2014 – April 2018
+Assistant Professor, Smt. S.R. Patel Engineering College, Gujarat
+International Experience
+University of Cambridge, United Kingdom (UK)
+Presented at the Low-Cost Digital Solutions for Industrial Automation (LODiSA 2024) Conference, hosted by Institute for Manufacturing (IfM), University of Cambridge, UK (2024).
+Coordinated with IITI DRISHTI CPS Foundation and University of Cambridge to implement Digital Manufacturing on a Shoestring for Indian MSMEs.
+Technical University Braunschweig, Germany
+Visiting Researcher at Technical University Braunschweig, Germany (2019).
+Coordinated the collaboration between BITS Pilani, India and Institut für Werkzeugmaschinen und Fertigungstechnik (IWF), Technische Universität Braunschweig, Germany from August 2018 to July 2022. https://www.igcsm.org/
+Provided mentoring and training to students and young researchers in the fields of smart and sustainable manufacturing.
+International Research Collaboration
+Prof. Christoph Herrmann, Professor, Sustainable Manufacturing and Life Cycle Engineering, Technische Universität Braunschweig, Germany
+Dr. Anandarup Mukherjee, Institute for Manufacturing (IfM), Dept. of Engineering, University of Cambridge, United Kingdom
+Prof. Sebastian Thiede, Professor of Manufacturing Systems, University of Twente, Netherlands
+Prof. Felipe Cerdas, Professor for Circular Economy and Life Cycle Assessment, Technical University of Applied Sciences Würzburg-Schweinfurt (THWS), Germany
+Technical Society Membership
+Life Member :
+Affiliate Member, “IITI DRISHTI CPS Foundation”
+Life Member, “Indian Society for Technical Education”
+Member, “International Association of Engineers”
+Active Reviewer :
+Taylor and Francis, “International Journal of Computer Integrated Manufacturing”
+Springer Nature, “Journal of Intelligent Manufacturing”
+Springer Nature, “International Journal on Interactive Design and Manufacturing (IJIDeM)”
+Springer Nature, “Signal, Image and Video Processing”
+Springer Nature, “Scientific Reports”
+Springer Nature, “The Visual Computer”
+Springer Nature, “Discover Applied Sciences”
+Elsevier, “Computers and Industrial Engineering”
+Elsevier, “Applied Soft Computing”
+Elsevier, “American journal of orthodontics and dentofacial orthopedics”
+Elsevier, “Engineering applications of artificial intelligence”
+Elsevier, “Procedia Manufacturing”
+Elsevier, “Procedia CIRP”
+World Scientific, “Journal of Industrial Integration and Management”
+
+
+──────────────────────────────────────────────────────────────────────
+  JOURNAL ARTICLES  (6 total)
+──────────────────────────────────────────────────────────────────────
+
+  [1] Smart Scheduling for Next Generation Manufacturing Systems : A Systematic Literature Review
+      Citation  : Shriprasad Chorghe, Rishi Kumar, Makarand S. Kulkarni, Vibhor Pandhare, Bhupesh Kumar Lad, Smart scheduling for next generation manufacturing systems: a systematic literature review, Journal of Intelligent Manufacturing, Springer Science and Business Media LLC, 2024, https://doi.org/10.1007/s10845-024-02484-2
+      Publisher : Springer Science and Business Media LLC
+      URL       : https://www.amrita.edu/publication/smart-scheduling-for-next-generation-manufacturing-systems-a-systematic-literature-review/
+
+  [2] A Cyber Physical Production System Framework for Online Monitoring, Visualization and Control by using Cloud, Fog, and Edge Computing Technologies
+      Citation  : Rishi Kumar, Kuldip Singh Sangwan, Christoph Herrmann, Sachin Thakur, A cyber physical production system framework for online monitoring, visualization and control by using cloud, fog, and edge computing technologies, International Journal of Computer Integrated Manufacturing, Informa UK Limited, 2023, https://doi.org/10.1080/0951192x.2023.2189312
+      Publisher : Informa UK Limited
+      URL       : https://www.amrita.edu/publication/a-cyber-physical-production-system-framework-for-online-monitoring-visualization-and-control-by-using-cloud-fog-and-edge-computing-technologies/
+
+  [3] Development of a Cyber Physical Production System Framework for 3D Printing Analytics
+      Citation  : Kuldip Singh Sangwan, Rishi Kumar, Christoph Herrmann, Dev Kartik Sharma, Rushil Patel, Development of a cyber physical production system framework for 3D printing analytics, Applied Soft Computing, Elsevier BV, 2023, https://doi.org/10.1016/j.asoc.2023.110719
+      Publisher : Elsevier BV
+      URL       : https://www.amrita.edu/publication/development-of-a-cyber-physical-production-system-framework-for-3d-printing-analytics/
+
+  [4] Modelling and Simultaneous Optimization of Environmental, Economic, and Technological Factors in Machining
+      Citation  : Kuldip Singh Sangwan, Rishi Kumar, Christoph Herrmann, Vijaypal Poonia, Rakhee Kulshrestha, Modelling and simultaneous optimization of environmental, economic, and technological factors in machining, International Journal on Interactive Design and Manufacturing (IJIDeM), Springer Science and Business Media LLC, 2023, https://doi.org/10.1007/s12008-023-01569-1
+      Publisher : Springer Science and Business Media LLC
+      URL       : https://www.amrita.edu/publication/modelling-and-simultaneous-optimization-of-environmental-economic-and-technological-factors-in-machining/
+
+  [5] Development and Comparison of Machine-Learning Algorithms for Anomaly Detection in 3D Printing using Vibration Data
+      Citation  : Rishi Kumar, Kuldip Singh Sangwan, Christoph Herrmann, Rishi Ghosh, Mukund Sangwan, Development and comparison of machine-learning algorithms for anomaly detection in 3D printing using vibration data, Progress in Additive Manufacturing, Springer Science and Business Media LLC, 2023, https://doi.org/10.1007/s40964-023-00472-1
+      Publisher : Springer Science and Business Media LLC
+      URL       : https://www.amrita.edu/publication/development-and-comparison-of-machine-learning-algorithms-for-anomaly-detection-in-3d-printing-using-vibration-data/
+
+  [6] Development of a cyber physical production system framework for smart tool health management
+      Citation  : Rishi Kumar, Kuldip Singh Sangwan, Christoph Herrmann, Rishi Ghosh, Development of a cyber physical production system framework for smart tool health management, Journal of Intelligent Manufacturing, Springer Science and Business Media LLC, 2023, https://doi.org/10.1007/s10845-023-02192-3
+      Publisher : Springer Science and Business Media LLC
+      URL       : https://www.amrita.edu/publication/development-of-a-cyber-physical-production-system-framework-for-smart-tool-health-management/
+
+──────────────────────────────────────────────────────────────────────
+  CONFERENCE PROCEEDINGS  (12 total)
+──────────────────────────────────────────────────────────────────────
+
+  [1] Development of a Human Centric Cyber Physical Production System Framework for Enhanced Social Sustainability
+      Citation  : Rishi Kumar, Kuldip Singh Sangwan, Christoph Herrmann,  Devika, Tufan Chandra Bera, Development of a Human Centric Cyber Physical Production System Framework for Enhanced Social Sustainability, Procedia CIRP, Elsevier BV, 2024, https://doi.org/10.1016/j.procir.2024.01.084
+      Publisher : Elsevier BV
+      URL       : https://www.amrita.edu/publication/development-of-a-human-centric-cyber-physical-production-system-framework-for-enhanced-social-sustainability/
+
+  [2] Industry 4.0 Readiness Assessment for Micro Small and Medium-Sized Enterprises (MSMEs)
+      Citation  : Rishi Kumar, Aditya Gaur, Makarand S. Kulkarni, Sandeep Kumar, Vibhor Pandhare, Bhupesh Kumar Lad, Industry 4.0 readiness assessment for micro small and medium-sized               enterprises (MSMEs), IET Conference Proceedings, Institution of Engineering and Technology (IET), 2024, https://doi.org/10.1049/icp.2024.3499
+      Publisher : Institution of Engineering and Technology (IET)
+      URL       : https://www.amrita.edu/publication/industry-4-0-readiness-assessment-for-micro-small-and-medium-sized-enterprises-msmes/
+
+  [3] Optimization of Specific Energy, Scrap, and Surface Roughness in 3D Printing Using Integrated ANN-GA Approach
+      Citation  : Vijaypal Poonia, Rishi Kumar, Rakhee Kulshrestha, Kuldip Singh Sangwan, Optimization of Specific Energy, Scrap, and Surface Roughness in 3D Printing Using Integrated ANN-GA Approach, Procedia CIRP, Elsevier BV, 2023, https://doi.org/10.1016/j.procir.2023.02.055
+      Publisher : Elsevier BV
+      URL       : https://www.amrita.edu/publication/optimization-of-specific-energy-scrap-and-surface-roughness-in-3d-printing-using-integrated-ann-ga-approach/
+
+  [4] A Blockchain Technology based Framework for Environmental and Social Impact Authenticity of a 3D Printed Product
+      Citation  : Rishi Kumar, Deepika Choudhary, Pradyumna Bang, Amit Dua, Kuldip Singh Sangwan, A Blockchain Technology based Framework for Environmental and Social Impact Authenticity of a 3D Printed Product, Procedia CIRP, Elsevier BV, 2023, https://doi.org/10.1016/j.procir.2023.02.048
+      Publisher : Elsevier BV
+      URL       : https://www.amrita.edu/publication/a-blockchain-technology-based-framework-for-environmental-and-social-impact-authenticity-of-a-3d-printed-product/
+
+  [5] A Comparative Study on the Life Cycle Assessment of a 3D Printed Product with PLA, ABS & PETG Materials
+      Citation  : Rishi Kumar, Himanshu Sharma, Chandraveer Saran, Tara Shankar Tripathy, Kuldip Singh Sangwan, Christoph Herrmann, A Comparative Study on the Life Cycle Assessment of a 3D Printed Product with PLA, ABS & PETG Materials, Procedia CIRP, Elsevier BV, 2022, https://doi.org/10.1016/j.procir.2022.04.003
+      Publisher : Elsevier BV
+      URL       : https://www.amrita.edu/publication/a-comparative-study-on-the-life-cycle-assessment-of-a-3d-printed-product-with-pla-abs-petg-materials-2/
+
+  [6] A Comparative Study on the Life Cycle Assessment of a 3D Printed Product with PLA, ABS & PETG Materials
+      Citation  : Rishi Kumar, Himanshu Sharma, Chandraveer Saran, Tara Shankar Tripathy, Kuldip Singh Sangwan, Christoph Herrmann, A Comparative Study on the Life Cycle Assessment of a 3D Printed Product with PLA, ABS & PETG Materials, Procedia CIRP, Elsevier BV, 2022, https://doi.org/10.1016/j.procir.2022.04.003
+      Publisher : Elsevier BV
+      URL       : https://www.amrita.edu/publication/a-comparative-study-on-the-life-cycle-assessment-of-a-3d-printed-product-with-pla-abs-petg-materials/
+
+  [7] Development of Machine Learning Algorithm for Characterization and Estimation of Energy Consumption of Various Stages during 3D Printing
+      Citation  : Rishi Kumar, Rishi Ghosh, Rohan Malik, Kuldip Singh Sangwan, Christoph Herrmann, Development of Machine Learning Algorithm for Characterization and Estimation of Energy Consumption of Various Stages during 3D Printing, Procedia CIRP, Elsevier BV, 2022, https://doi.org/10.1016/j.procir.2022.04.011
+      Publisher : Elsevier BV
+      URL       : https://www.amrita.edu/publication/development-of-machine-learning-algorithm-for-characterization-and-estimation-of-energy-consumption-of-various-stages-during-3d-printing/
+
+  [8] Live Life Cycle Assessment Implementation using Cyber Physical Production System Framework for 3D Printed Products
+      Citation  : Rishi Kumar, P G Padma Vilochani, S Kahnthinisha, Omkar Patil, Felipe Cerdas, Kuldip Singh Sangwan, Christoph Herrmann, Live Life Cycle Assessment Implementation using Cyber Physical Production System Framework for 3D Printed Products, Procedia CIRP, Elsevier BV, 2022, https://doi.org/10.1016/j.procir.2022.02.047
+      Publisher : Elsevier BV
+      URL       : https://www.amrita.edu/publication/live-life-cycle-assessment-implementation-using-cyber-physical-production-system-framework-for-3d-printed-products/
+
+  [9] Internet of Learning Factories to Support the Teaching & Learning Experience on Distributed Production Systems and Blockchain Networks
+      Citation  : Maximilian Rolinck, Rishi Kumar, Bastian Thiede, Felipe Cerdas, Kuldip Singh Sangwan, Christoph Herrmann, Internet of Learning Factories to Support the Teaching & Learning Experience on Distributed Production Systems and Blockchain Networks, SSRN Electronic Journal, Elsevier BV, 2021, https://doi.org/10.2139/ssrn.3868778
+      Publisher : Elsevier BV
+      URL       : https://www.amrita.edu/publication/internet-of-learning-factories-to-support-the-teaching-learning-experience-on-distributed-production-systems-and-blockchain-networks/
+
+  [10] A Machine Vision-based Cyber-Physical Production System for Energy Efficiency and Enhanced Teaching-Learning Using a Learning Factory
+      Citation  : Rishi Kumar, Omkar Patil, Karthik Nath S, Kuldip Singh Sangwan, Rajneesh Kumar, A Machine Vision-based Cyber-Physical Production System for Energy Efficiency and Enhanced Teaching-Learning Using a Learning Factory, Procedia CIRP, Elsevier BV, 2021, https://doi.org/10.1016/j.procir.2021.01.128
+      Publisher : Elsevier BV
+      URL       : https://www.amrita.edu/publication/a-machine-vision-based-cyber-physical-production-system-for-energy-efficiency-and-enhanced-teaching-learning-using-a-learning-factory/
+
+  [11] Development of a Decision Support System for 3D Printing Processes based on Cyber Physical Production Systems
+      Citation  : Rishi Kumar, Christopher Rogall, Sebastian Thiede, Christoph Herrmann, Kuldip Singh Sangwan, Development of a Decision Support System for 3D Printing Processes based on Cyber Physical Production Systems, Procedia CIRP, Elsevier BV, 2021, https://doi.org/10.1016/j.procir.2021.01.115
+      Publisher : Elsevier BV
+      URL       : https://www.amrita.edu/publication/development-of-a-decision-support-system-for-3d-printing-processes-based-on-cyber-physical-production-systems/
+
+  [12] Experimental Investigation and Optimization of TIG Welding Parameters on Aluminum 6061 Alloy Using Firefly Algorithm
+      Citation  : Rishi Kumar, N Ramesh Mevada, Santosh Rathore, Nitin Agarwal, Vinod Rajput, AjayPal Sinh Barad, Experimental Investigation and Optimization of TIG Welding Parameters on Aluminum 6061 Alloy Using Firefly Algorithm, IOP Conference Series: Materials Science and Engineering, IOP Publishing, 2017, https://doi.org/10.1088/1757-899x/225/1/012153
+      Publisher : IOP Publishing
+      URL       : https://www.amrita.edu/publication/experimental-investigation-and-optimization-of-tig-welding-parameters-on-aluminum-6061-alloy-using-firefly-algorithm/
+
+──────────────────────────────────────────────────────────────────────
+  TEXT BOOKS AUTHORED
+──────────────────────────────────────────────────────────────────────
+Awards & Roles
+Awards & Recognitions
+Awarded Chanakya Post-Doctoral Fellowship” by IITI DRISHTI CPS Foundation (Grant Number: DI220003), a Technology Innovation Hub under the National Mission on Interdisciplinary Cyber-Physical Systems, Department of Science and Technology, Government of India.
+Received “Development Grant” for presenting and participating in the Low-Cost Digital Solutions for Industrial Automation (LoDiSA 2024) workshop, held October 1–2, 2024, at the Institute for Manufacturing, University of Cambridge, United Kingdom.
+Granted “Visiting Researcher Fellowship” for six months (May–November 2019) at the Institute of Machine Tool and Production Technology, Technical University Braunschweig, Germany, under the Joint Indo-German Experience Lab (Project ID: 57219215), funded by DAAD with FESTO as the industry partner.
+Awarded “Indo-German Project Scholarship” during 2018–2019 for doctoral studies at BITS Pilani, Pilani Campus, alongside the Institute Doctoral Fellowship (2020–2023).
+Granted “Ministry of Education Scholarship” for pursuing a master’s program (2012–2014) at Maulana Azad National Institute of Technology, Bhopal.
+Qualified Graduate Aptitude Test in Engineering. (GATE) examinations four times in the year 2011, 2012, 2013, and 2018.
+Organizing Roles & Responsibilities
+Organizing committee member for the 3rd Workshop on Low-Cost Digital Solutions for Industrial Automation (LODiSA 2025), to be hosted at the Institute for Manufacturing, University of Cambridge, United Kingdom during September 23-24, 2025
+Organizing committee member for the event “Digital Manufacturing on a Shoestring” jointly organized by IITI DRISHTI CPS Foundation, IIT Indore, Mahindra Institute of Quality, and the Institute for Manufacturing (IfM), University of Cambridge, held in Nashik and Indore (January 6–10, 2025).
+Contributed to writing reports for Research Projects and Grant Proposals for organizations such as Indo-German Science & Technology Centre (IGSTC) and the Indian Council of Social Science Research (ICSSR).
+Coordinated efforts between IITI DRISHTI CPS Foundation and the University of Cambridge to implement Digital
+Contributed to establishing the Centre of Excellence in Smart Manufacturing, funded by IITI DRISHTI CPS Foundation under the National Mission on Interdisciplinary Cyber-Physical Systems (NM-ICPS) during post-doctoral tenure at IIT Indore
+Served on the technical committee for hardware and software procurement for the Centre of Excellence in Smart Manufacturing at IIT Indore.
+Served as a consultant and expert in modelling and simulation of manufacturing lines during post-doctoral tenure at IIT Indore.
+Organizing committee member for the 28th CIRP Life Cycle Engineering Conference 2021, held in Jaipur, India.
+Organizing committee member for the 6th Indo-German Workshop on Sustainable Manufacturing & Entrepreneurship, jointly organized by BITS Pilani and Technical University Braunschweig, during September 17–18, 2018.
+Organizing committee for the 3rd Indo-German Conference on Sustainability in Engineering, jointly organized by BITS Pilani and Technical University Braunschweig, on September 16, 2019.
+Actively involved in GATE teaching and resource development during tenure as an Assistant Professor at SRPEC, Unjha, Gujarat.
+
+
+──────────────────────────────────────────────────────────────────────
+  ACHIEVEMENTS & AWARDS
+──────────────────────────────────────────────────────────────────────
+Academic
+Expert Talks
+Delivered an expert talk on the topic of “Recent trends and challenges in Cyber Physical System”, organized by DAVV Incubation Centre, Indore (April 22, 2025).
+Introduced and demonstrated Witness Simulation Software for enhancing shopfloor performance at the Digital Manufacturing on a Shoestring event (January 2025).
+Demonstrated capabilities of 3D Printing and Learning Factory in the AICTE ATAL FDP on “Manufacturing: Hindsight to Foresight,” organized by BITS Pilani (July 16–20, 2021).
+Delivered a talk on “Industry 4.0: Its Present and Future Role in Manufacturing” at an online FDP organized by SAGE University, Indore (August 25–27, 2020).
+Presented a poster at the Ph.D. Workshop organized by the Institute of Machine Tools and Production Technology (IWF), Braunschweig (May 31, 2020).
+Technical Skills
+Software Tools:
+Witness Modelling & Simulation Software
+Node-Red Environment: for wiring together hardware devices, APIs and online services
+MATLAB Programming
+Statistical Software Expertise: Minitab
+Experienced in SolidWorks Modeling
+Python Programming
+LabVIEW Programming
+Hardware Expertise:
+Learning Factory Systems/Modular Production System (MPS) based Smart Factory
+Additive Manufacturing (FDM, SLA)
+IoT Sensors
+CNC Machining
+Courses Taught
+Industrial Internet of Things
+Industrial Engineering
+Design Thinking
+Smart Manufacturing
+Sustainable Manufacturing
+Strength of Materials
+Theory of Machine
+Design of Machine Elements
+Manufacturing Technologies
+Additive Manufacturing
+Operations Research
+
+
+──────────────────────────────────────────────────────────────────────
+  CONFERENCES ORGANIZED
+──────────────────────────────────────────────────────────────────────
+Workshops & Training
+Faculty Development Programme (FDP)
+Faculty Development Programme in Entrepreneurship – Conducted by Entrepreneurship Development Institute of India, Ahmedabad.
+Industry 4.0: Strategic & Technological Perspectives for Indian Capital Goods Industries – Course conducted by Visvesvaraya National Institute of Technology, Nagpur.
+Computation and Experimental Methods in Manufacturing – Course
+Applications for Artificial Intelligence in Mechanical Engineering – Course conducted by AICTE Training and Learning (ATAL) Academy.
+Manufacturing: Hindsight to Foresight – Course conducted by AICTE Training and Learning (ATAL) Academy.
+Faculty Development Programme for Design Engineering – Conducted by Gujarat Technological University.
+Design of Experiments Using Taguchi Method and ANN – Course conducted by Pacific School of Engineering, Gujarat Technological University.
+Product Development Using Ansys – Course conducted by SRPEC Engineering College, Gujarat Technological University.
+Preparing Young Researchers – Course conducted by Maulana Azad National Institute of Technology (MANIT), Bhopal.
+Recent Advancements in Product Innovations and Design (RAPID-2014) – Course conducted by Maulana Azad National Institute of Technology (MANIT), Bhopal.
+Training Programs and Seminars
+Modeling and Building Digital Supply Chain Twins using anyLogistix – Course conducted by Indian Institute of Management (IIM) Mumbai.
+Machine Learning with MATLAB – Course conducted by MathWorks Training Services
+Learning Industrial Automation – Course conducted by LinkedIn Learning
+Introduction to PLC and Industrial Automation – Course conducted by LinkedIn Learning
+IoT Foundations: Standards and Ecosystems – Course conducted by LinkedIn Learning
+Learning SCADA: Collect, Analyze, and Visualize Data for Industrial Automation – Course conducted by LinkedIn Learning .
+PLC: Industrial Sensors – Course conducted by LinkedIn Learning
+NPTEL Courses Completed
+Sustainability through Green Manufacturing Systems: An Applied Approach – Course conducted by NPTEL
+Manufacturing Process Technology I & II – Course conducted by NPTEL, recognized as Topper out of 740 candidates
+Coursera Courses Completed
+Introduction to Internet of Things – Course conducted by IIT Bombay on Coursera.
+Programming for Everybody (Getting Started with Python) – Course conducted by University of Michigan on Coursera
+
+
+══════════════════════════════════════════════════════════════════════

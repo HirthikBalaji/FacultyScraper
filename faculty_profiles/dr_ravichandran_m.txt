@@ -1,0 +1,247 @@
+══════════════════════════════════════════════════════════════════════
+  DR. RAVICHANDRAN M.
+══════════════════════════════════════════════════════════════════════
+  Assistant Professor (Sl. Gd), Department of Electronics and Communication Engineering, School of Engineering, Chennai
+
+  Email      : m_ravichandran@ch.amrita.edu
+  Profile    : https://www.amrita.edu/faculty/ravichandran-m/
+  Photo      : https://webfiles.amrita.edu/2022/12/B4lycDr9-dr-ravichandran-m.jpg
+
+  Qualification     : B.E., M.E., Ph.D
+  Research Interests: IoT, Embedded Systems, Smart Healthcare, Wearable Devices, Autonomous Vehicles, Intelligent Transport Systems, Energy Management and Optimization, Machine Learning, Deep Learning
+
+
+──────────────────────────────────────────────────────────────────────
+  BIOGRAPHY
+──────────────────────────────────────────────────────────────────────
+Bio Dr. Ravichandran Muralidharan currently serves as an Assistant Professor (Selection Grade) in the Department of  Electronics and Communication, School of Engineering, Amrita Vishwa Vidyapeetham, Chennai Campus. He earned his doctoral degree in the field of Intrusion Detection Systems (Network Security) under the Faculty of Information and Communication Engineering from Anna University, Chennai. It is noteworthy to mention that he has designed the prototype model of the VHF/UHF antenna for the ANUSAT microsatellite launched by ISRO in collaboration with Anna University. He has 21 years and 2 months of teaching experience after Masters in Optical Communication from College of Engineering, Anna University. His core area of research interest include Autonomous Vehicles, Intelligent Transport Systems, Network Security (IDS), Block Chain Technology, Bio-medical Engineering. He has completed two Research Grants in his career so far and has mentored 45 Undergraduate Projects and 11 Post Graduate Projects. He has 38 research publications and has active participation in 6 International Conferences, 21 Workshops and 11 FDP programmes. He has also organized 4 National Workshops and 1 National Conference and has been resource speaker for academic and industry organizations. He is a proud recipient of “Outstanding Scientist” award from Venus International Research Foundation in the year 2018 and also been awarded as “Outstanding Reviewer” from Elsevier Journal. He is also a reviewer in journal titled “International Journal of Engineering and Technology (UAE)” published by Science Publishing Corporation and Editorial board member of “International Journal of Advanced Development in Science and Technology”. He has also evaluated two doctoral thesis so far in his career. He is also a Chartered Engineer (CEng) and a member of IEEE, IEI, ISTE, IAENG, and SDIWC professional organizations.
+
+
+──────────────────────────────────────────────────────────────────────
+  QUALIFICATIONS
+──────────────────────────────────────────────────────────────────────
+Qualifications
+Course Passed(FullTime/Regular)& Discipline
+Institute/University
+Year ofPassing
+PercentageofMarks
+Ph.D (NetworkSecurity: IntrusionDetectionSystem)
+Anna University,Chennai
+April,2015
+Completed
+Master ofEngineering inOpticalCommunication(M.E. – OpticalCommunication)
+College ofEngineering, AnnaUniversity,Chennai– 25.
+Dec, 2002
+CGPA= 7.192 First Class
+Bachelor of Engineeringin Electronics andCommunication (B.E. -E.C.E)
+Sri VenkateswaraCollege ofEngineering,Sriperumbuduraffiliated to UniversityofMadras
+Apr, 2000
+70.467 First Class
+HigherSecondary(12
+th
+Std)
+D.A.V. MatriculationHigher SecondarySchool, Chennai-50
+1996
+82.0 First Class,Distinction
+SeniorSecondary(10
+th
+Std)
+ValliammalMatriculationHigher Sec.School, Chennai – 102
+1994
+80.818 First Class,Distinction
+
+
+──────────────────────────────────────────────────────────────────────
+  EXPERIENCE
+──────────────────────────────────────────────────────────────────────
+Experience
+Work Experience
+Institute/University
+Designation
+Date From (DD/MM/YYYY)
+Date to (DD/MM/YYYY)
+Experience
+Amrita School of Computing,Chennai, Amrita VishwaVidyapeetham
+Assistant Professor(Selection Grade), Dept of ECE
+22/08/2022
+ToTillDate
+1yearand 7 months & 15days
+University of Technology andAppliedSciences-Nizwa, SultanateofOman
+Lecturer
+20/12/2014
+28/04/2022
+7 years,4 months,9days
+SaveethaSchoolofEngineering, SaveethaUniversity
+AssociateProfessor
+01/06/2012
+10/12/2014
+2 years,6 months, 10days
+Sri VenkateswaraCollege of Engineering,Sriperumbudur
+AssistantProfessor
+01/06/2010
+31/05/2012
+1 year,11 months, 31days
+Sri VenkateswaraCollege of Engineering,Sriperumbudur
+SeniorLecturer
+01/06/2009
+31/05/2010
+11months, 31 days
+Sri VenkateswaraCollege of Engineering,Sriperumbudur
+Lecturer
+17/06/2005
+31/05/2009
+3 years,11 months, 15days
+Aarupadai VeeduInstituteof Technology
+Lecturer
+30/11/2004
+29/04/2005
+4months, 31 days
+MamallanInstituteofTechnology
+Lecturer
+02/12/2002
+26/11/2004
+1 year,11 months, 25days
+Research Experience
+Name of the Project
+Funding Agency
+Duration
+Fund Amount
+Status
+Intrusion Detection in Wireless Adhoc Network using Adaptive Heuristic Algorithm
+Defense Research and Development Organization(DRDO)
+3years(May 2009toMay 2012)
+Rs. 6.71 Lakhs
+Completed
+Quadcopter powered point to point delivery for logistic industries
+Internal Research Grant, Nizwa College of Technology
+1year
+875 OMR
+Completed
+Autonomous Drone based Locust Swarm Detection and Mitigation for Agricultural fields in Oman
+Research Grant, The Research Council, Sultanate of Oman
+2year
+15801 OMR
+Application Submitted
+An Attention Enhanced Drone for Early Forest Fire Detection using Deep Reinforcement Learning
+Concept Note, The Research Center-Kochi, Amrita Vishwa Vidyapeetham
+3years
+INR47,73,750
+Application Submitted
+Crafting Immersive Player Experiences with Emotionally Adaptive Game play Dynamics
+Sony India Faculty Research Award
+1year
+USD12K
+Application Submitted
+IOT based Fall Detection and Assist device for Elderly People
+Amrita –Amruthavarsham 70 –Internal Seed Grant
+1year
+INR1,00,000
+Application Submitted
+CISCO Cerfitied Network Associate (CCNA) Certification
+Amrita Knowled Geen richment Training Program
+6months
+INR3,00,000
+Application Submitted
+Microgravity Effects on Human Physiology (RES-HSFC-2023-001)
+ISRO Respond Basket 2023, Human Space Flight Center, ISRO,Bengaluru
+3years
+INR35,36,880
+Application Submitted
+Subjects Handled
+Television Engineering, Advanced Solid State Devices, Communication System Lab, Optical Communication, Communication Theory and Systems, Optical Communication Lab, RF Lab,Comprehension Lab – in Maamallan Institute of Technology
+Medical Electronics, Advanced DSP (PG), Microprocessor Lab – in Aarupadai Veedu Institute of Technology
+Digital Principles and System Design, Electric Circuits and Electron Devices, Microprocessor and Microcontrollers, Digital Lab, Electric Circuits and Electron Devices Lab, Microprocessor Lab, Computer Architecture (PG), Network Security (PG) – Sri Venkateswara College of Engineering
+Satellite Communication and Broadcasting, Digital Principles and System Design, Mobile Communication, Basic Electronics and Circuits, Networking Lab, Microprocessors and Microcontrollers, MicroprocessorLab – Saveetha School of Engineering, Saveetha University
+Telecommunication Networks, Digital Electronics, Logic Circuits and Techniques, Fundamentals of Digital Electronics, Electronics-I, Cable and Fiber Splicing and Projects for Diploma Students – in University of Technology and Applied Sciences-Nizwa, Sultanate of Oman
+Embedded Systems, Computer Networks, Computer Organization and Architecture, Computer Hardware Essentials, Electrical and Electronics Engineering, Problem Solving and Algorithmic Thinking, Computer System Essentials – Amrita School of Computing, Chennai, Amrita Vishwa Vidyapeetham.
+
+
+──────────────────────────────────────────────────────────────────────
+  JOURNAL ARTICLES  (8 total)
+──────────────────────────────────────────────────────────────────────
+
+  [1] A software based approach for detecting Intrusion in Wireless Adhoc Networks
+      Citation  : M. Ravichandran, C S Ravichandran, “A software based approach for detecting Intrusion in Wireless Adhoc Networks”, Research Journal of Applied Sciences, vol.9, no.5, pp.257-261, 2014.
+      Publisher : Research Journal of Applied Sciences
+      URL       : https://www.amrita.edu/publication/a-software-based-approach-for-detecting-intrusion-in-wireless-adhoc-networks/
+
+  [2] A Software Based Approach for Detecting Intrusion in Wireless Ad Hoc Networks
+      Citation  : M. Ravichandran, C S Ravichandran, A Software Based Approach for Detecting Intrusion in Wireless Ad Hoc Networks, Research Journal of Applied Sciences, vol.9, no.5, pp.257-261, 2014. DOI: 10.36478/rjasci.2014.257.261
+      URL       : https://www.amrita.edu/publication/a-software-based-approach-for-detecting-intrusion-in-wireless-ad-hoc-networks/
+
+  [3] A Self Learning Algorithm for Anomaly Based Intrusion Detection System using Genetic Neural Network
+      Citation  : M. Ravichandran, C S Ravichandran, A Self Learning Algorithm for Anomaly based Intrusion Detection System using Genetic Neural Network, International Journal of Soft Computing, vol. 9, no.3, pp.117-121, DOI: 10.36478/ijscomp.2014.117.121, 2014.
+      URL       : https://www.amrita.edu/publication/a-self-learning-algorithm-for-anomaly-based-intrusion-detection-system-using-genetic-neural-network/
+
+  [4] A Technique to Parallelize Network Intrusion Detection using Multicore Network Processors
+      Citation  : M. Ravichandran, C S Ravichandran, A Technique to parallelize Network Intrusion Detection using Multicore Network Processors, Asian Journal of Information Technology, 13(4): 235-241, 2014, DOI: 10.36478/ajit.2014.235.241
+      URL       : https://www.amrita.edu/publication/a-technique-to-parallelize-network-intrusion-detection-using-multicore-network-processors/
+
+  [5] Efficient Classifier for R2L and U2R Attacks
+      Citation  : Gifty P. Jeya, M. Ravichandran and C. S. Ravichandran, Efficient Classifier for R2L and U2R Attacks, International Journal of Computer Applications, 45(21), 29-32, May 2012. Published by Foundation of Computer Science, New York, USA, DOI: 10.5120/7076-9751
+      Publisher : Foundation of Computer Science, New York, USA
+      URL       : https://www.amrita.edu/publication/efficient-classifier-for-r2l-and-u2r-attacks/
+
+  [6] Processor Performance Enhancement Using Self-Adaptive Clock Frequency
+      Citation  : Dr. C. S. Ravichandran, M. Ravichandran M. E. and Sasikala D., Processor Performance Enhancement Using Self-Adaptive Clock Frequency, International Journal of Computer Applications, 3(11):19–26, July 2010. Published By Foundation of Computer Science, New York, USA
+      Publisher : Foundation of Computer Science, New York, USA
+      URL       : https://www.amrita.edu/publication/processor-performance-enhancement-using-self-adaptive-clock-frequency-2/
+
+  [7] SACOM: Secure Ant Colony Optimization for MANETs
+      Citation  : Ramkumar. K.R, Ravichandran. M, Hemachandar. N, ManojPrasadh. D and GaneshKumar. M, SACOM: Secure Ant Colony Optimization for MANETs, published in the International Association of Computer Science and Information Technology (IACSIT) in the International Journal of Computer and Electrical Engineering (IJCEE), Vol.1 (2): 165-170 ISSN: 1793-8163DOI: 10.7763/IJCEE.2009.V1.25 , (2010)
+      URL       : https://www.amrita.edu/publication/sacom-secure-ant-colony-optimization-for-manets-2/
+
+  [8] HPRAAM – Hybrid Parallel Routing Algorithm using Ant Agents for MANETs
+      Citation  : Ramkumar K. R., Ravichandran, Ganesh Kumar M., Hemachandar N., Manoj Prasadh D., HPRAAM - Hybrid Parallel Routing Algorithm using Ant Agents for MANETs, International Association of Computer Science and Information Technology (IACSIT),  International Journal of Engineering and Technology (IJET), Vol.1(1): 102-106 ISSN: 1793-8236DOI: 10.7763/IJET.2009.V1.19
+      URL       : https://www.amrita.edu/publication/hpraam-hybrid-parallel-routing-algorithm-using-ant-agents-for-manets-2/
+
+──────────────────────────────────────────────────────────────────────
+  TEXT BOOKS AUTHORED
+──────────────────────────────────────────────────────────────────────
+Awards & Achievements
+Awarded the “Outstanding Scientist” in Venus International Research Awards 2018 organized by Venus Foundation on August 11, 2018.
+Awarded the Outstanding Reviewer for Elsevier Journal of Computer and Electrical Engineering in 2015.
+Achievement of 85% and above results in UG and 90% and above results in PG
+Selected in the preliminary round for the Best Teacher Award (Year 2011 – 2012) in SVCE
+Good Feedback from Students.
+Other Achievements
+Resource Speaker for Wipro Fresher’s (Batch 2011) organized by Training & Placement Cell, Sri Venkateswara College of Engineering.
+Resource Speaker in the Technology based Entrepreneurship Development Programme on “Computer Hardware Maintenance” from 3rd November 2008 to 16th November 2008 organized by Entrepreneur Development Cell, Sri Venkateswara College of Engineering, implemented by Entrepreneurship Development Institute of India, Ahmedabad and sponsored by National Science & Technology Entrepreneurship Development Board, Department of Science & Technology, Government of India.
+Guest lecture delivered on “Design Perspectives for Digital Systems” on 24/08/2009 at St.Joseph College of Engineering, Sriperumbudur
+Guest lecture delivered on “Symmetric and Asymmetric Shared Memory Architecture” (Advanced Computer Architecture) on 21st February 2011 in Velammal Institute of Technology
+GATE coaching for students
+Editor Member in the editorial board of “International Journal of Advanced Development in Science and Technology”
+Reviewed IJASEIT journal paper titled “Feature Fusion in Multimodal Emotion Recognition System for Enhancement of Human-Machine Interaction” – Sep 7, 2020.
+Member on the panel of reviewers for “International Conference on Wireless Communications, Signal Processing and Networking (WiSPNET) 2021” organized on 25-27 March 2021 by Sri Siva Subramaniya Nadar (SSN) College of Engineering.
+IQAC Member, Dept of CSE, Amrita School of Computing, Chennai, Amrita Vishwa Vidyapeetham.
+Project Review Panel Member, Dept of CSE, Amrita School of Computing, Chennai, Amrita Vishwa Vidyapeetham.
+Association Samskriti Faculty Incharge – conducted Inauguration function and guest lecture by Ericcson India
+Reviewer for Wireless Communications, Signal Processing and Networking (WiSPNET 2023) organized by the Department of Electronics and Communication Engineering, SSN College of Engineering during March 29-31, 2023.
+Membership of Professional Bodies
+Chartered Engineer (Chart. Engg – IEI)
+IEEE Member: 92349415
+Member in Institution of Engineers – IEI
+Solar Chartered Engineer (661454-N) – Solar Energy Society of India (SESI)
+ISTE Life Member (LM 58804)
+Member of International Association of Engineers-MIAENG (184077)
+Member of The Society of Digital Information and Wireless Communications – SDIWC (27230)
+
+
+──────────────────────────────────────────────────────────────────────
+  ACHIEVEMENTS & AWARDS
+──────────────────────────────────────────────────────────────────────
+Certifications
+Full Time Course Undergone
+CCNA NetAcad Course (Two Modules completed) – Earned Certificate of Merit for both the modules(Score >75%)
+Full Time Course of Advanced Training in “Electronics Instrumentation for Technicians” for two weeks from 16-07-2001 to 27-07-2001 organized by Advanced Training Institute, Directorate General of Employment &Training,MinistryofLabour, Governmentof India.
+Full Time Course of Advanced Training in “PLC Applications in Process Industries” for one Week from 09-07-2001 to13-07-2001organized by Advanced Training Institute, Directorate General of Employment &Training, Ministry of Labour, Governmentof India.
+Part Time Certificate Course Undergone
+Cisco Certified Network Administrator Course completed with final exam score of 92%.
+Deep Learning with Pytorch:Image Segmentation – Coursera Certification (01/08/2023)
+Mastering Data Analytics with Pandas – Coursera Certification
+Getting Started in Google Analytics – Coursera Certification
+Part Time Certificate Course on “Network and Security Management (UNIX)”, conducted by Ramanujam Computing Centre, Anna University, Chennai from December 2004 to May 2005 (Performance Score:B).
+
+
+
+══════════════════════════════════════════════════════════════════════

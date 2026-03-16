@@ -1,0 +1,103 @@
+══════════════════════════════════════════════════════════════════════
+  D. SASIKALA
+══════════════════════════════════════════════════════════════════════
+  Assistant Professor, Department of Computer Science and Engineering, School of Computing, Chennai
+
+  Email      : d_sasikala@ch.amrita.edu
+  Profile    : https://www.amrita.edu/faculty/d-sasikala/
+  Photo      : https://www.amrita.edu/wp-content/themes/amrita/images/avatar.jpg
+
+  Qualification     : BE, M.E, Ph.D
+  Research Interests: Machine Learning, Speech Processing,; Computer Architecture, Data Mining, Data Analytics
+
+
+──────────────────────────────────────────────────────────────────────
+  BIOGRAPHY
+──────────────────────────────────────────────────────────────────────
+Bio D. Sasikala currently serves as an Assistant Professor, in the Department of Computer Science and Engineering, School of Computing, Amrita Vishwa Vidyapeetham, Chennai. She has 12 years of experience in teaching. Her areas of interest include Machine Learning, Speech Processing, Data Mining, Computer Architecture,Data Analytics. She has mentored 2 M.E projects and 20 B.E projects. She has delivered many guest Lectures and acted as a resource person in Faculty development programs. Recognition UGC- NET Qualified Assistant Professor Successfully Completed – UGC (NET) Certification for the Assistant Professor Grade in the Subject of Computer Science and Applications (UGC.No:161020857, Validity Period: 21/11/2016 to forever). Professional Appointments : 12 years of teaching experience in reputed engineering college.
+
+
+──────────────────────────────────────────────────────────────────────
+  QUALIFICATIONS
+──────────────────────────────────────────────────────────────────────
+Education
+Degree
+Specialization
+Year of Graduation
+Institution
+Ph. D. (Pursuing)
+Computer Science
+–
+Pondicherry University
+M. E.
+Computer Science and Engineering
+2010
+Sri Venkateswara College of Engineering, Anna University
+B. E.
+Electronics and Instrumentation Engineering
+1999
+Government College of Technology, Bharathiyar University
+
+
+──────────────────────────────────────────────────────────────────────
+  EXPERIENCE
+──────────────────────────────────────────────────────────────────────
+Certifications
+NPTEL Online Certification Course Completed (conducted by IIT in association with MHRD)
+1. Python for Data Science – Elite Grade (Silver Medal,Top 2%)
+2. Introduction to Data Mining – Elite Grade (Silver Medal, Top 5%)
+3. Business Analytics & Data Mining Modeling Using R – Elite Grade.
+4. Data Science for Engineers – Elite Grade.
+5. Introduction to Machine Learning – Elite Grade.
+SUN Certified Programmer Certification
+Successfully completed certification course for Java2 platform with a score of 82% during January 2001.
+
+
+──────────────────────────────────────────────────────────────────────
+  JOURNAL ARTICLES  (3 total)
+──────────────────────────────────────────────────────────────────────
+
+  [1] Study on Oil Spill Detection Over Ocean Surface Using Deep Learning
+      Citation  : Nandini Deivanayagam, Nivedha Sankar, Ragavendar Chandrasekar, Sasikala D, "Study on Oil Spill Detection Over Ocean Surface Using Deep Learning", International Research Journal of Engineering and Technology, Vol. 7, No. 4, April 2020.
+      URL       : https://www.amrita.edu/publication/study-on-oil-spill-detection-over-ocean-surface-using-deep-learning/
+
+  [2] Case Study on Consumer Preference Using Perceptual Mapping
+      Citation  : Sasikala D. "Case Study on Consumer Preference Using Perceptual Mapping", Journal of Applied Science and Computations (UGC Approved Journal), April 2019,ISSN No: 1076-5131.
+      URL       : https://www.amrita.edu/publication/case-study-on-consumer-preference-using-perceptual-mapping/
+
+  [3] Processor Performance Enhancement Using Self-Adaptive Clock Frequency
+      Citation  : Sasikala D., "Processor Performance Enhancement Using Self-Adaptive Clock Frequency", International Journal of Computer Applications, 3(11):19–26, July 2010. DOI: 10.5120/780-1104.
+      URL       : https://www.amrita.edu/publication/processor-performance-enhancement-using-self-adaptive-clock-frequency-3/
+
+──────────────────────────────────────────────────────────────────────
+  TEXT BOOKS AUTHORED
+──────────────────────────────────────────────────────────────────────
+Experience
+Worked as an Assistant Professor in the Department of Computer Science and Engineering for 12 years at Sri Venkateswara College of Engineering, Sriperumbudur.
+
+
+──────────────────────────────────────────────────────────────────────
+  ACHIEVEMENTS & AWARDS
+──────────────────────────────────────────────────────────────────────
+Invited Talks
+Delivered a technical talk on the topic of “Pandas Dataframe and Dataframe Related Operations on a Dataset” for the program Ten-day STTP on Python for Data Science (24/6/21 to 03/07/21) organized by the Department of Computer Science and Engineering, Sri Venkateswara College of Engineering.
+Delivered a technical talk on the topic of “Introduction to Machine Learning” on March 12, 2020 for the program “Introduction to IoT and Machine Learning” conducted by United Intelligence Club,SVCE.
+Provided hands-on training for “numpy, scipy” python packages on December 11, 2019 for the Six-Day Faculty Development Program on Machine learning & Cyber Security Organized by Department of CSE, SVCE.
+
+
+──────────────────────────────────────────────────────────────────────
+  CONFERENCES ORGANIZED
+──────────────────────────────────────────────────────────────────────
+Student Mentoring Recognition
+“Automated Attendance System” in Student Research Day (SVCE Innovates 2019).
+“Gene Expression Analysis of Hodgkin Lymphoma Using Machine Learning”, won best paper award in National Conference on Computational Biology & Medical Biotechnology in Health Care, held at Department of Bioinformatics, Sathyabama Institute of Science and Technology, October 2018.
+“Machine Learning Based Child Tracking System” in Student Research Day (SVCE Innovates 2018).
+“Fast Decision Making by Autonomous Robots in Dynamic Environment using parallel processing GPU’s” in National Conference on Big data analytics and Internet of Things Organized by Department of Information Technology, SRM University, March 2016.
+Frequent Itemset Mining in Database using Antimirroring Technique in the International Conference on Scientific Advancements in Engineering & Technology organized by IISRT,Chennai,June 2015.
+“Frequent Closed Itemset Generation Using Bit Vector and Conjoining”, 2
+nd
+International Conference on Advanced Computing Systems, Organised by Dept of CSE,ASAN Memorial College of Engineering and Technology,April 2013.
+Mentored students from the batch(2014-2018) to deliver a talk on “Social Media Applications and Cloud Computing” and “Varthaga Thurayil Kannini and Cell Phone Technology and Uses” under the programme of Computer Technology Awareness – Lecture Series (Youth Tamil category) in All India Radio, December 2018.
+
+
+══════════════════════════════════════════════════════════════════════

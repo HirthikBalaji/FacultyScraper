@@ -1,0 +1,300 @@
+══════════════════════════════════════════════════════════════════════
+  DR. KHUSHBU DASH
+══════════════════════════════════════════════════════════════════════
+  Assistant Professor (Sl. Gd.), Department of Science and Humanities, School of Engineering, Chennai
+
+  Email      : d_khushbu@ch.amrita.edu
+  Profile    : https://www.amrita.edu/faculty/dr-khushbu-dash/
+  Photo      : https://webfiles.amrita.edu/2024/10/Khushbu-dash-amrita-faculty-1.jpg
+
+  Research Interests: High Entropy Alloys: Alloy Design, Eutectic HEAs, Multilayered Structures; Bimetallic Multilayer Laminated Composites: Processing, Texture, Microstructure; Copper, Magnesium and Aluminium based Metal Matrix Nanocomposites: Processing, Microstructural In- tegrity, Interface; Oxidation of Aluminium Alloys; Mechanical Properties of Alloys and Composites; Thermal Residual Stress in Composite Materials
+
+
+──────────────────────────────────────────────────────────────────────
+  BIOGRAPHY
+──────────────────────────────────────────────────────────────────────
+Bio Dr. Khushbu Dash currently serves as an  Assistant Professor (Sl. Gd.) at the Department of Chemistry, School of Engineering, Amrita Vishwa Vidyapeetham, Chennai Campus.
+
+
+──────────────────────────────────────────────────────────────────────
+  QUALIFICATIONS
+──────────────────────────────────────────────────────────────────────
+Education
+Ph. D. (2009 – 2014)
+National Institute of Technology, Rourkela
+Subject: Metallurgical and Materials Engineering
+Advisor: Prof. Bankim Chandra Ray and Prof. D. Chaira
+Thesis Title: Processing and characterization of Cu-Al
+2
+O
+3
+and Al-Al
+2
+O
+3
+composites: an evaluation for micro- and nano-particulate reinforcements
+M. Sc. (2006 – 2008)
+National Institute of Technology, Rourkela
+Subject: Chemistry (8.7 CGPA)
+Project Advisor: Prof.G. Hota
+Thesis Title: Microemulsion mediated synthesis of metal-semiconductor nanocomposites
+B. Sc. (2003 – 2006)
+Osmania University, Hyderabad
+Subjects: Chemistry, Biochemistry & Biotechnology (76.11 %)
+
+
+──────────────────────────────────────────────────────────────────────
+  EXPERIENCE
+──────────────────────────────────────────────────────────────────────
+Experience
+Research Experience
+Post-Doctoral Researcher
+Department
+: Department of Metallurgical and Materials Engineering, Indian Institute of Technology, Chennai, India
+Duration
+: From November 2019 – April 2022
+Mentor
+: Prof. B. S. Murty and Prof. G. Phanikumar
+Project Title
+: Development of ultrafine grained high entropy alloy multilayered laminates: an emphasis on microstructure and texture
+Post-Doctoral Research Associate
+Department
+: Department of Materials Engineering, Indian Institute of Science, Bangalore, India
+Duration
+: From November 2015 – January 2019
+Mentor
+: Prof. Satyam Suwas and Prof. Kamanio Chattopadhyay
+Project Title
+: Fabrication and characterization of bimetallic multilayered composites: an emphasis on microstructure and texture
+Post-Doctoral Fellow
+Department
+: Oxford Materials, University of Oxford, Oxford, United Kingdom
+Duration
+: November 2014 – September 2015
+Mentor
+: Prof. Keyna O’Reilly and Prof. Marina Galano
+Project Title
+: Oxidation and bonding of Aluminium alloys
+Visiting Researcher
+Department
+: Department of Physics of Materials, Charles University in Prague, Czech Republic
+Duration
+: April 2014 – October 2014
+Mentor
+: Prof. Pavel Lukac and Prof. Zuzanka Trojanova
+Project Title
+: Deformation analysis of Mg-BN nanocomposites
+Teaching Experience
+Teaching Assistant
+NIT, Rourkela, India [July 2009 – January 2014]
+Department
+: Metallurgical and Materials Engineering
+Courses
+: Practicals and tutorials in Composite Materials, Metallography, Characterization of Materials
+Lecturer
+FIIT – JEE Institute, New Delhi, India [August 2008 – July 2009]
+[Premier Institute for Training Competitive A-level Students]
+Department
+: Chemistry
+Courses
+: Physical Chemistry, Organic Chemistry
+
+
+──────────────────────────────────────────────────────────────────────
+  JOURNAL ARTICLES  (30 total)
+──────────────────────────────────────────────────────────────────────
+
+  [1] Design of a nickel–cobalt based eutectic high entropy alloy (NiCo)1.7AlCrFe with hierarchical microstructural length scales
+      Citation  : R.J. Vikram , Khushbu Dash , Shanmukha Kiran Aramanda & Satyam Suwas, Design of a nickel–cobalt based eutectic high entropy alloy (NiCo)1.7AlCrFe with hierarchical microstructural length scales, Philosophical Magazine, 2023.
+      Publisher : Taylor and Francis
+      URL       : https://www.amrita.edu/publication/design-of-a-nickel-cobalt-based-eutectic-high-entropy-alloy-nico1-7alcrfe-with-hierarchical-microstructural-length-scales/
+
+  [2] Image-driven deep learning enabled automatic microstructural recognition
+      Citation  : K. Dash, R. Nigam, V. Khavala, N. Mishra, "Image-driven deep learning enabled automatic microstructural recognition", Emerging Materials Research, Volume 12 Issue 1, March 2023, pp. 47-51.
+      URL       : https://www.amrita.edu/publication/image-driven-deep-learning-enabled-automatic-microstructural-recognition/
+
+  [3] Mechanism Controlling Elevated Temperature Deformation in Additively Manufactured Eutectic High-Entropy Alloy
+      Citation  : R. J. Vikram, S. K. Verma,Khushbu Dash, D. Fabijanic, B. S. Murty & Satyam Suwas, Mechanism Controlling Elevated Temperature Deformation in Additively Manufactured Eutectic High-Entropy Alloy,  Metallurgical and Materials Transactions A: Physical Metallurgy and Materials Science, 2022.
+      Publisher : Springer
+      URL       : https://www.amrita.edu/publication/mechanism-controlling-elevated-temperature-deformation-in-additively-manufactured-eutectic-high-entropy-alloy/
+
+  [4] Strength–Ductility Synergy in High Entropy Alloys by Tuning the Thermo-Mechanical Process Parameters: A Comprehensive Review
+      Citation  : K. Dash, R. Sabban, Satyam Suwas, B.S. Murty, "Strength-ductility synergy in high entropy alloys by tuning the thermo-mechanical process parameters: a comprehensive review", Journal of Indian Institute of Science, 102 (2022) 91-116 (Platinum Jubilee Issue)
+      Publisher : Springer
+      URL       : https://www.amrita.edu/publication/strength-ductility-synergy-in-high-entropy-alloys-by-tuning-the-thermo-mechanical-process-parameters-a-comprehensive-review/
+
+  [5] High Temperature Deformation Behaviour of Additively Manufactured Eutectic High Entropy Alloy AlCoCrFeNi 2.1
+      Citation  : R.J. Vikram, K. Dash, B.S. Murty and S. Suwas, "High Temperature Deformation Behaviour of Additively Manufactured Eutectic High Entropy Alloy AlCoCrFeNi2.1", Metallurgical and Materials Transactions A 53, (2022) 3681–3695.
+      URL       : https://www.amrita.edu/publication/high-temperature-deformation-behaviour-of-additively-manufactured-eutectic-high-entropy-alloy-alcocrfeni-2-1/
+
+  [6] Microstructure and mechanical behavior of high toughness Al-based metal matrix composite reinforced with in-situ formed nickel aluminides
+      Citation  : A. Pariyar, C.S. Perugu, K. Dash, S.V. Kailas, "Microstructure and mechanical behavior of high toughness Al-based metal matrix composite reinforced with in-situ formed nickel aluminides", Materials Characterization, 171 (2021) 110776.
+      Publisher : Elsevier
+      URL       : https://www.amrita.edu/publication/microstructure-and-mechanical-behavior-of-high-toughness-al-based-metal-matrix-composite-reinforced-with-in-situ-formed-nickel-aluminides/
+
+  [7] In-situ formation of 2D-TiCx in Cu-Ti2AlC composites: an interface reaction study
+      Citation  : K. Dash, A. Dash, "In-situ formation of 2D-TiCx in Cu-Ti2AlC composites: an interface reaction study", Materials Letters, 284 (2021) 128935.
+      Publisher : Elsevier
+      URL       : https://www.amrita.edu/publication/in-situ-formation-of-2d-ticx-in-cu-ti2alc-composites-an-interface-reaction-study/
+
+  [8] Graded microstructure and texture in ultrafine grained multi-layered immiscible bimetallic system
+      Citation  : K. Dash, K.U. Yazar, K. Chattopadhyay, S. Suwas, "Graded microstructure and texture in ultrafine grained multi-layered immiscible bimetallic system", Materialia, 13 (2020) 100830.
+      Publisher : Elsevier
+      URL       : https://www.amrita.edu/publication/graded-microstructure-and-texture-in-ultrafine-grained-multi-layered-immiscible-bimetallic-system/
+
+  [9] Compressive creep of SiC whisker/Ti3SiC2 composites at high temperature in air
+      Citation  : Apurv Dash, Ju¨rgen Malzbender, Khushbu Dash, Marcin Rasinski, Robert Vaßen, Olivier Guillon, Jesus Gonzalez Julian, "Compressive creep of SiC whisker/Ti3SiC2 composites at high temperature in air", Journal of American Ceramic Society, (2020) https://doi.org/10.1111/jace.17323.
+      URL       : https://www.amrita.edu/publication/compressive-creep-of-sic-whisker-ti3sic2-composites-at-high-temperature-in-air/
+
+  [10] Analysis of high-temperature flexural behaviour of copper–alumina micro-and nanocomposites
+      Citation  : K. Dash, "Analysis of high-temperature flexural behaviour of copper–alumina micro-and nanocomposites", Emerging Materials Research, 8 (2019) 404-407.
+      URL       : https://www.amrita.edu/publication/analysis-of-high-temperature-flexural-behaviour-of-copperalumina-micro-and-nanocomposites/
+
+  [11] Oxidation studies of Al alloys: Part II Al-Mg alloy
+      Citation  : G. Wu, K. Dash, M.L. Galano, KAQ O’Reilly, Oxidation studies of Al alloys: Part II Al-Mg alloy, 2019 Corrosion Science, 155 (2019) 97-108.
+      Publisher : Elsevier
+      URL       : https://www.amrita.edu/publication/oxidation-studies-of-al-alloys-part-ii-al-mg-alloy/
+
+  [12] Oxidation studies of Al alloys: Part I Al-Cu (liquid phase) alloy
+      Citation  : G. Wu, K. Dash, M.L. Galano, KAQ O’Reilly, "Oxidation studies of Al alloys: Part I Al-Cu alloy", 2019 Corrosion Science,157 (2019) 41-50.
+      Publisher : Elsevier
+      URL       : https://www.amrita.edu/publication/oxidation-studies-of-al-alloys-part-i-al-cu-liquid-phase-alloy/
+
+  [13] Response of Al-Based Micro- and Nanocomposites to Rapid Fluctuations in Thermal Environments
+      Citation  : Khushbu Dash,B. C. Ray, Response of Al-Based Micro- and Nanocomposites to Rapid Fluctuations in Thermal Environments,  Journal of Materials Engineering and Performance, 2018.
+      Publisher : Springer
+      URL       : https://www.amrita.edu/publication/response-of-al-based-micro-and-nanocomposites-to-rapid-fluctuations-in-thermal-environments/
+
+  [14] Elastic and Plastic Behavior of an Ultrafine-Grained Mg Reinforced with BN Nanoparticles
+      Citation  : Z. Trojanova, K. Dash, K. Mathis, P. Lukac, and A. Kasakewitsch, "Elastic and Plastic Behavior of an Ultrafine-Grained Mg Reinforced with BN Nanoparticles", Journal of Materials Engineering and Performance, 27 (2018) 3112-3121.
+      Publisher : Springer
+      URL       : https://www.amrita.edu/publication/elastic-and-plastic-behavior-of-an-ultrafine-grained-mg-reinforced-with-bn-nanoparticles/
+
+  [15] Evaluation of flexural behaviour of thermally and cryogenically conditioned Al-Al2O3 micro- and nano-composites at in-situ and ex-situ environments
+      Citation  : K. Dash and B.C. Ray, "Evaluation of flexural behaviour of thermally and cryogenically conditioned Al-Al2O3 micro- and nano-composites at in-situ and ex-situ environments", Journal of Materials Engineering and Performance, 27 (2018) 3678-3687.
+      URL       : https://www.amrita.edu/publication/evaluation-of-flexural-behaviour-of-thermally-and-cryogenically-conditioned-al-al2o3-micro-and-nano-composites-at-in-situ-and-ex-situ-environments/
+
+  [16] Thermal attributes of aluminium based composites-a review
+      Citation  : K. Dash, S. Sukumaran, B.C. Ray, "Thermal attributes of aluminium based composites-a review", Science and Engineering of Composite Materials, 23 (2016) 1–20.
+      URL       : https://www.amrita.edu/publication/thermal-attributes-of-aluminium-based-composites-a-review/
+
+  [17] Implications of degree of thermal shock on flexural properties of Cu-Al2O3 micro- and nano-composites
+      Citation  : K. Dash and B.C. Ray, "Implications of degree of thermal shock on flexural properties of Cu-Al2O3 micro- and nano-composites", Journal of Material Engineering and Performance, 25 (2016) 259–266.
+      Publisher : Springer
+      URL       : https://www.amrita.edu/publication/implications-of-degree-of-thermal-shock-on-flexural-properties-of-cu-al2o3-micro-and-nano-composites/
+
+  [18] Microscopic evolution in composite powder intermixing process
+      Citation  : K. Dash, "Microscopic evolution in composite powder intermixing process", Microscopy and Analysis (2015).
+      URL       : https://www.amrita.edu/publication/microscopic-evolution-in-composite-powder-intermixing-process/
+
+  [19] Internal friction associated with the microstructural changes in an AZ91 magnesium alloy
+      Citation  : Z Trojanova, P Palcek, A Soviarova, M Chalupova, K Dash, M Knapek, "Internal friction associated with the microstructural changes in an AZ91 magnesium alloy", Kovove Mater, 53 (2015), 1–6.
+      URL       : https://www.amrita.edu/publication/internal-friction-associated-with-the-microstructural-changes-in-an-az91-magnesium-alloy/
+
+  [20] Microstructural investigation and wear studies on copper-alumina micro- and nano-composites fabricated by spark plasma sintering
+      Citation  : K. Dash, D. Chaira and B.C. Ray, "Microstructural investigation and wear studies on copper-alumina micro- and nano-composites fabricated by spark plasma sintering", Journal of Mechanical Behaviour of Materials, 24 (2015), 25–34. DOI: https://doi.org/10.1515/jmbm-2015-0003
+      URL       : https://www.amrita.edu/publication/microstructural-investigation-and-wear-studies-on-copper-alumina-micro-and-nano-composites-fabricated-by-spark-plasma-sintering/
+
+  [21] Effects of Thermal and Cryogenic Conditionings on Flexural Behavior of Thermally Shocked Cu-Al2O3 Micro and NanoComposites
+      Citation  : Khushbu Dash, Sujata Panda & Bankim Chandra Ray, Effects of Thermal and Cryogenic Conditionings on Flexural Behavior of Thermally Shocked Cu-Al2O3 Micro and NanoComposites, Metallurgical and Materials Transactions A: Physical Metallurgy and Materials Science, 2014.
+      Publisher : Springer
+      URL       : https://www.amrita.edu/publication/effects-of-thermal-and-cryogenic-conditionings-on-flexural-behavior-of-thermally-shocked-cu-al2o3-micro-and-nanocomposites/
+
+  [22] The behaviour of aluminium matrix composites under thermal stresses
+      Citation  : Khushbu Dash,Suvin Sukumaran and Bankim C. Ray, The behaviour of aluminium matrix composites under thermal stresses, Science and Engineering of Composite Materials,2014.
+      URL       : https://www.amrita.edu/publication/the-behaviour-of-aluminium-matrix-composites-under-thermal-stresses/
+
+  [23] Effect of loading speed on deformation of composite materials: a critical review
+      Citation  : K. Dash, S. Sukumaran, B.C. Ray, "Effect of loading speed on deformation of composite materials: a critical review", Journal of Advanced Research in Manufacturing, 1 (2014) 1–28 .
+      URL       : https://www.amrita.edu/publication/effect-of-loading-speed-on-deformation-of-composite-materials-a-critical-review/
+
+  [24] Effect of quenching media on properties of aluminium-alumina metal matrix composite
+      Citation  : K. Dash, A. Dash, A.K. Nayak, B.C. Ray, "Effect of quenching media on properties of aluminium-alumina metal matrix composite", Journal of Advanced Research in Manufacturing, 1 (2014) 1–28.
+      URL       : https://www.amrita.edu/publication/effect-of-quenching-media-on-properties-of-aluminium-alumina-metal-matrix-composite/
+
+  [25] Processing and properties of Cu based micro- and nano-composites
+      Citation  : S. Panda, K. Dash and B.C. Ray, "Processing and properties of Cu based micro- and nano-composites", Bulletin of materials science, 37 (2014), 227–238.
+      URL       : https://www.amrita.edu/publication/processing-and-properties-of-cu-based-micro-and-nano-composites/
+
+  [26] Effect of thermal and cryogenic conditioning on flexural behavior of thermally shocked Cu-Al2O3 micro- and nano-composites
+      Citation  : K. Dash, S. Panda and B.C. Ray, "Effect of thermal and cryogenic conditioning on flexural behavior of thermally shocked Cu-Al2O3 micro- and nano-composites", Metallurgical and Materials Transactions A, 45 (2014) 1567-1578.
+      URL       : https://www.amrita.edu/publication/effect-of-thermal-and-cryogenic-conditioning-on-flexural-behavior-of-thermally-shocked-cu-al2o3-micro-and-nano-composites/
+
+  [27] Process and progress of sintering behavior of copper-alumina composite
+      Citation  : K. Dash, S. Panda and B.C. Ray, "Process and progress of sintering behavior of copper-alumina composite", Emerging Materials Research, 2 (2013) 32–38.
+      URL       : https://www.amrita.edu/publication/process-and-progress-of-sintering-behavior-of-copper-alumina-composite/
+
+  [28] Synthesis and characterization of aluminium-alumina micro- and nano- composites by spark plasma sintering
+      Citation  : K. Dash, D. Chaira, B.C. Ray, "Synthesis and characterization of aluminium-alumina micro- and nano- composites by spark plasma sintering", Materials Research bulletin, 48 (2013) 2535-2542.
+      Publisher : Elsevier
+      URL       : https://www.amrita.edu/publication/synthesis-and-characterization-of-aluminium-alumina-micro-and-nano-composites-by-spark-plasma-sintering/
+
+  [29] Analysis of properties of copper-alumina composites produced by various processing routes: a review
+      Citation  : S. Gupta, K. Dash and B.C. Ray, "Analysis of properties of copper-alumina composites produced by various processing routes: a review", Journal of Materials and Metallurgical engineering, 2 (2012) 11–23.
+      URL       : https://www.amrita.edu/publication/analysis-of-properties-of-copper-alumina-composites-produced-by-various-processing-routes-a-review/
+
+  [30] Synthesis and characterization of copper-alumina metal matrix composite by conventional and spark plasma sintering
+      Citation  : K. Dash, B.C. Ray and D. Chaira, "Synthesis and characterization of copper-alumina metal matrix composite by conventional and spark plasma sintering", Journal of Alloys and Compound, 516 (2012) 78 - 84.
+      URL       : https://www.amrita.edu/publication/synthesis-and-characterization-of-copper-alumina-metal-matrix-composite-by-conventional-and-spark-plasma-sintering/
+
+──────────────────────────────────────────────────────────────────────
+  CONFERENCE PROCEEDINGS  (1 total)
+──────────────────────────────────────────────────────────────────────
+
+  [1] Comparative Analysis of PSO Variants for Efficient Optimization of Hydrogen IC Engines
+      Citation  : Khushbu Dash,Aman Panda,Nachiketa Mishra, Comparative Analysis of PSO Variants for Efficient Optimization of Hydrogen IC Engines, OITS International Conference on Information Technology (OCIT),2023.
+      Publisher : IEEE
+      URL       : https://www.amrita.edu/publication/comparative-analysis-of-pso-variants-for-efficient-optimization-of-hydrogen-ic-engines/
+
+──────────────────────────────────────────────────────────────────────
+  TEXT BOOKS AUTHORED
+──────────────────────────────────────────────────────────────────────
+Research
+Dissertations
+Processing and characterization of Cu-Al
+2
+O
+3
+and Al-Al
+2
+O
+3
+composites: an evaluation for micro- and nano- particulate reinforcements, Ph. D. thesis submitted on January 10, 2014.
+Microemulsion mediated synthesis of metal-semiconductor nanocomposites, M. Sc. (Chemistry) Dissertations, July 2008
+A Study on Mn doping in ZnO Nanocrystals, Summer Training Project, May to July 2007
+Research Outreach Activities
+Poster Presentation, Title: A micromechanics approach to evaluate the interface of metal matrix composites, CSIR Foundation Day, IMMT Bhubaneswar, September 26, 2011, (Winner of the new idea poster competition)
+Workshop Attended
+Recent Advances in Thermal Analysis of Polymers and Composites, Dept. of Rubber Technology, IIT Kharagpur, Kharagpur, India (April, 2011)
+The Theory and Characterisation of Dislocations’ Hirschfest Symposium to Mark the 90th Birthday of Professor Sir Peter Hirsch FRS, Department of Materials, University of Oxford, (April 14, 2015).
+Workshop on Atom Probe Tomography, Indian Institute of Science, Bangalore, India
+(April, 2016)
+International Conference on Metals and Materials Research, Indian Institute of Science, Bangalore, India. (June, 2016)
+
+
+──────────────────────────────────────────────────────────────────────
+  ACHIEVEMENTS & AWARDS
+──────────────────────────────────────────────────────────────────────
+Achievements
+Institute postdoctoral fellowship (2019) to pursue postdoc in Indian Institute of Technology, Madras in November
+National postdoctoral fellowship (2017) to pursue postdoc in Indian Institute of Science, Bangalore in January
+Awarded seal of excellence for securing a score of 89 percent for the Marie Curie project proposal (2017) written with University of Oxford.
+Erasmus Mundus postdoctoral fellow (2014), by the European Community Mobility Programme, Georg-August-Universit¨at G¨ottingen, Germany
+CSIR Travel grant for international conference at Montreal, Canada, 2013
+Qualified in CSIR-UGC-NET(National Eligibility Test) for lectureship and research fellowship awarded by Council of Scientific and Industrial Research and University Grants Commission in June
+Summer research fellowship awarded by Indian Academy of Sciences, Bangalore in
+Secured 3rd position in Sc (Chemistry) in institute level.
+
+
+──────────────────────────────────────────────────────────────────────
+  CONFERENCES ORGANIZED
+──────────────────────────────────────────────────────────────────────
+Professional Affiliations
+Peer Reviewer
+Tribology International, Journal of Alloys and Compounds, Metallurgical and Materials Transactions A, Carbon, Science and Engineering of Composite Materials, Results in Physics, Indian Journal of Engineering & Materials Sciences, World Journal of Engineering and Physical Sciences,  Journal of Engineering Research and Design,
+Professional Member
+International Association of Advanced Materials, Membership Number: 858172911549
+Electron Microscopy Society of India (life member), membership number:LM-1862
+
+
+══════════════════════════════════════════════════════════════════════

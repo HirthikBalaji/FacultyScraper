@@ -1,0 +1,238 @@
+══════════════════════════════════════════════════════════════════════
+  DR. SHUBRAJIT BHAUMIK
+══════════════════════════════════════════════════════════════════════
+  Associate Professor, Department of Mechanical Engineering, Amrita School of Engineering, Chennai
+
+  Profile    : https://www.amrita.edu/faculty/shubrajit-bhaumik/
+  Photo      : https://webfiles.amrita.edu/2024/12/shubrajit-bhaumik-amrita-faculty-image.jpg
+
+  Qualification     : Ph.D
+  Research Interests: Tribology of industrial lubricants, polymers and composites : nano and micro, Solid lubricants and industrial lubricants, Lubricants for Electric Vehicles, Machining tribology, Surface texture, Bio tribology, Data driven models
+
+
+──────────────────────────────────────────────────────────────────────
+  BIOGRAPHY
+──────────────────────────────────────────────────────────────────────
+Bio Dr. Shubrajit Bhaumik currently serves as an Associate Professor in the Department of Mechanical Engineering, Amrita School of Engineering, Amrita Vishwa Vidyapeetham, Chennai Campus. Dr. Bhaumik established the Tribology and Interactive Surfaces Research Laboratory (TRISUL) which is dedicated to industrial application-oriented research. He is presently the Centre Head of Tribology and Interactive Surfaces Research Laboratory. Dr. Bhaumik has been working with several industries in different areas of Tribology since 2006 and has completed several projects that have resulted in energy savings for the industries. Dr. Bhaumik has hands-on experience in hard-face welding, open-gear inspections, and lubricants. His research interests include nano and green tribology, energy-efficient lubricants and solutions for minimizing friction and wear. Dr. Bhaumik is experienced with several wear test rigs, particularly nano-lubricants and energy-efficient lubricants. He has successfully implemented Energy Efficient Nano Lubricant Concepts in Real-time applications which has benefitted several industries in Saving Energy resulting is a Huge Payback for the industry. Dr. Bhaumik works in allied fields of tribology such as lubricants, polymers, fretting wear etc. Dr. Bhaumik has published in several reputed journals of tribology and engineering and book chapters. Total outlay of industrial and govt. projects handled by him over INR 2 Crores. Recently, An Indian patent has been granted to him in the area of tribology and few are in pipeline. The Tribology Research Team led by Dr. Bhaumik developed few AI integrated Bearingfailure detection app which has been featured in the reputed dailies The Hindu and The Times of India. These apps are becoming famous in industries. He has won several awards and accolades in the area of tribology including Best Research Award- Malaysian International Tribology Conference 2015, a Gold medal, DST SERB fellowship. He is also the international ambassador of Surface Venture, United Kingdom, a not-for profit organization that aims to spread the knowledge of tribology among industry and the academic community. Dr. Bhaumik is also an Editorial Board member of the reputed journal of Tribology, Tribology- Materials, Surfaces and Interfaces, Taylor and Francis and serves as an Associate Editor in Part J: Journal of Engineering Tribology. He has delivered several invited lectures in industries, conferences and workshops in the area of Tribology.
+
+
+──────────────────────────────────────────────────────────────────────
+  QUALIFICATIONS
+──────────────────────────────────────────────────────────────────────
+Qualifications
+2015 – 2019
+Ph.D.
+SRM Institute of Science and Technology, Kattankulathur
+Dissertation Title:
+Tribological Performance Of Micro And Nano Friction Modifiers In Mineral Oil And Castor Oil
+2009 – 2011
+M. Tech. (Computer Aided Design) –
+SRM University, Kattankulathur
+2002 – 2006
+B.E (Mechanical Engineering)
+Nagpur University.
+
+
+──────────────────────────────────────────────────────────────────────
+  EXPERIENCE
+──────────────────────────────────────────────────────────────────────
+Professional Appointments
+August 2022 to Present
+Associate Professor,
+Department of Mechanical Engineering, Amrita School of Engineering, Chennai
+March 2021 – January 2022
+Tribologist,
+Wagner High Quality Lubricants Germany
+August 2012 – February 2021
+Assistant Professor,
+SRM Institute of Science and Technology, Kattankulathur
+July 2011 – July 2012
+Sr. Application Engineer,
+Kluber Lubrication Germany
+May 2006 – June 2009
+Application Engineer,
+Diffusion Engineers Ltd and Larsen & Toubro, Guwahati
+
+
+──────────────────────────────────────────────────────────────────────
+  JOURNAL ARTICLES  (24 total)
+──────────────────────────────────────────────────────────────────────
+
+  [1] Investigating the Failure Mechanisms During the Epoxy-Coated Bearing Steel–Steel and Uncoated Bearing Steel–Steel Interactions (Crack Formation, Surface Tears, Schallamach-like Waves) and Their Corrosion Resistance in NaCl Environment
+      Citation  : Alavanthar, A., Bhaumik, S. & Paleu, V. Investigating the Failure Mechanisms During the Epoxy-Coated Bearing Steel–Steel and Uncoated Bearing Steel–Steel Interactions (Crack Formation, Surface Tears, Schallamach-like Waves) and Their Corrosion Resistance in NaCl Environment. J Bio Tribo Corros 10, 84 (2024).
+      Publisher : Springer
+      URL       : https://www.amrita.edu/publication/investigating-the-failure-mechanisms-during-the-epoxy-coated-bearing-steel-steel-and-uncoated-bearing-steel-steel-interactions-crack-formation-surface-tears-schallamach-like-waves/
+
+  [2] Investigating the tribological properties of TiO2 nanoparticles added Thevetia peruviana and Cucurbita pepo L. blend oils
+      Citation  : Nabajit Dev Choudhury, Shubrajit Bhaumik, Niharendu Saha, Rupam Kakati, Investigating the tribological properties of TiO2 nanoparticles added Thevetia peruviana and Cucurbita pepo L. blend oils, Tribology International,197, 2024.
+      Publisher : Elsevier
+      URL       : https://www.amrita.edu/publication/investigating-the-tribological-properties-of-tio2-nanoparticles-added-thevetia-peruviana-and-cucurbita-pepo-l-blend-oils/
+
+  [3] Mapping Acoustic Frictional Properties of Self-Lubricating Epoxy-Coated Bearing Steel with Acoustic Emissions during Friction Test
+      Citation  : Krishnamoorthy, V.; Anitha John, A.; Bhaumik, S.; Paleu, V. Mapping Acoustic Frictional Properties of Self-Lubricating Epoxy-Coated Bearing Steel with Acoustic Emissions during Friction Test. Technologies 2024, 12, 30
+      Publisher : Technologies
+      URL       : https://www.amrita.edu/publication/mapping-acoustic-frictional-properties-of-self-lubricating-epoxy-coated-bearing-steel-with-acoustic-emissions-during-friction-test/
+
+  [4] New Optimized Lubricating Blend of Peanut Oil and Naphthenic Oil Additivated wGraphene Nanoparticles and MoS2: Stability Time and Thermal Conductivity
+      Citation  : Walvekar, Rashmi, Shubrajit Bhaumik, Thachnatharen Nagarajan, Mohammad Khalid, Abdul Khaliq Rasheed, Thummalapalli Chandra Sekhara Manikyam Gupta, and Viorel Paleu, New Optimized Lubricating Blend of Peanut Oil and Naphthenic Oil Additivated with Graphene Nanoparticles and MoS2: Stability Time and Thermal Conductivity, Lubricants, 2023.
+      URL       : https://www.amrita.edu/publication/new-optimized-lubricating-blend-of-peanut-oil-and-naphthenic-oil-additivated-wgraphene-nanoparticles-and-mos2-stability-time-and-thermal-conductivity/
+
+  [5] Developing a Fast-Processing Novel Algorithm for Contact Analysis of Standard Spur Gears
+      Citation  : Stelian Cazan, Shubrajit Bhaumik, Viorel Paleu ,Spiridon Crețu , Developing a Fast-Processing Novel Algorithm for Contact Analysis of Standard Spur Gears, Symmetry, 2023.
+      URL       : https://www.amrita.edu/publication/developing-a-fast-processing-novel-algorithm-for-contact-analysis-of-standard-spur-gears/
+
+  [6] Effect of graphite on tribological and mechanical properties of PA6/5GF composites
+      Citation  : Vikram, K., Bhaumik, S. & Pramanik, S, Effect of graphite on tribological and mechanical properties of PA6/5GF composites, Journal of Thermal Analysis and Calorimetry,2023.
+      Publisher : Springer
+      URL       : https://www.amrita.edu/publication/effect-of-graphite-on-tribological-and-mechanical-properties-of-pa6-5gf-composites/
+
+  [7] Investigations on the temperature-dependent tribological behaviour of spark plasma sintered CNT-304 SS self-lubricating nanocomposites
+      Citation  : Radhamani, A. V., Bhaumik, S., Lau, H. C., Kamaraj, M., Ramakrishna S ,nvestigations on the temperature-dependent tribological behaviour of spark plasma sintered CNT-304 SS self-lubricating nanocomposites. Tribology - Materials, Surfaces & Interfaces,2023.
+      URL       : https://www.amrita.edu/publication/investigations-on-the-temperature-dependent-tribological-behaviour-of-spark-plasma-sintered-cnt-304-ss-self-lubricating-nanocomposites/
+
+  [8] Investigating the Fretting Failure of Axial Thrust Steel Bearings in the Presence of Anti-Fretting Lubricating Paste
+      Citation  : Shubrajit Bhaumik,Boddu Anurag Krishna,Byreddy Lakshmi Manohar Reddy, Gurram Hareesh, Kamlendra Vikram, Viorel Paleu ,Shail Mavani ,  Investigating the Fretting Failure of Axial Thrust Steel Bearings in the Presence of Anti-Fretting Lubricating Paste, Metals 2023
+      URL       : https://www.amrita.edu/publication/investigating-the-fretting-failure-of-axial-thrust-steel-bearings-in-the-presence-of-anti-fretting-lubricating-paste/
+
+  [9] Effect of reinforcements on graphite/titania/aluminium nanohybrid composites
+      Citation  : Yendapalli KR, Shaik AF,Narahari VKR, Sumit Pramanik, Shubrajit Bhaumik, Effect of reinforcements on graphite/titania/ aluminium nanohybrid composites, Proc IMechE Part J: J Engineering Tribology,2021.
+      URL       : https://www.amrita.edu/publication/effect-of-reinforcements-on-graphite-titania-aluminium-nanohybrid-composites/
+
+  [10] Tribological Investigation of Textured Surfaces in Starved Lubrication Conditions
+      Citation  : Shubrajit Bhaumik, Viorel Paleu, Dhrubajyoti Chowdhury, Adarsh Batham, Udit Sehgal, Basudev Bhattacharya, Chiradeep Ghosh, and Shubhabrata Datta, Tribological Investigation of Textured Surfaces in Starved Lubrication Conditions, Materials , 2022.
+      URL       : https://www.amrita.edu/publication/tribological-investigation-of-textured-surfaces-in-starved-lubrication-conditions/
+
+  [11] Tribological analyses of a new optimized gearbox biodegradable lubricant blended with reduced graphene oxide nanoparticles
+      Citation  : Shubrajit Bhaumik, M. Kamaraj, Viorel Paleu, Tribological analyses of a new optimized gearbox biodegradable lubricant blended with reduced graphene oxide nanoparticles, Journal of Engineering Tribology,2021.
+      URL       : https://www.amrita.edu/publication/tribological-analyses-of-a-new-optimized-gearbox-biodegradable-lubricant-blended-with-reduced-graphene-oxide-nanoparticles/
+
+  [12] Artificial neural network and multi-criterion decision making approach of designing a blend of biodegradable lubricants and investigating its tribological properties
+      Citation  : Shubrajit Bhaumik, M.Kamaraj, Artificial neural network and multi-criterion decision making approach of designing a blend of biodegradable lubricants and investigating its tribological properties, Journal of Engineering Tribology,2021.
+      URL       : https://www.amrita.edu/publication/artificial-neural-network-and-multi-criterion-decision-making-approach-of-designing-a-blend-of-biodegradable-lubricants-and-investigating-its-tribological-properties/
+
+  [13] Production and evaluation of physicochemical, rheological, and tribological properties of Cucurbita pepo L. seed oil
+      Citation  : N.D.Choudhury, N. Saha, S. Bhaumik, R Kakati, Production and evaluation of physicochemical, rheological, and tribological properties of Cucurbita pepo L. seed oil,  Biomass Conversion and Biorefinery,2021.
+      Publisher : Springer
+      URL       : https://www.amrita.edu/publication/production-and-evaluation-of-physicochemical-rheological-and-tribological-properties-of-cucurbita-pepo-l-seed-oil/
+
+  [14] Wear and Rolling Contact Fatigue Analysis of AISI 52100 Bearing Steel in Presence of Additivated Lubricants
+      Citation  : Shubrajit Bhaumik, V.Paleu, Wear and Rolling Contact Fatigue Analysis of AISI 52100 bearing steel in presence of additivated lubricants, Metals,2021.
+      URL       : https://www.amrita.edu/publication/wear-and-rolling-contact-fatigue-analysis-of-aisi-52100-bearing-steel-in-presence-of-additivated-lubricants/
+
+  [15] Nano and micro additivated glycerol as a promising alternative to existing non-biodegradable and skin unfriendly synthetic cutting fluids
+      Citation  : Shubrajit Bhaumik, Viorel Paleu, Shrutika Sharma, Sankalp Dwivedi, Sourabj Borkar, M. Kamaraj,Nano and micro additivated glycerol as a promising alternative to existing non-biodegradable and skin unfriendly synthetic cutting fluids, Journal of Cleaner Production, 2020.
+      Publisher : Elsevier
+      URL       : https://www.amrita.edu/publication/nano-and-micro-additivated-glycerol-as-a-promising-alternative-to-existing-non-biodegradable-and-skin-unfriendly-synthetic-cutting-fluids/
+
+  [16] Microstructural and Wear Properties of Annealed Medium Carbon Steel Plate (EN8) Cladded with Martensitic Stainless Steel (AISI410)
+      Citation  : Shubrajit Bhaumik, Manidipto Mukherjee,Parijat Sarkar, Anish Nayek,Viorel Paleu, Microstructural and Wear Properties of Annealed Medium Carbon Steel Plate (EN8) Cladded with Martensitic Stainless Steel (AISI410), Metals,2020.
+      URL       : https://www.amrita.edu/publication/microstructural-and-wear-properties-of-annealed-medium-carbon-steel-plate-en8-cladded-with-martensitic-stainless-steel-aisi410/
+
+  [17] Microstructural Analysis and Tribological Behavior of AMDRY 1371 (Mo–NiCrFeBSiC) Atmospheric Plasma Spray Deposited Thin Coatings
+      Citation  : C.C. Paleu, C. Munteanu, B. Istrate, Shubrajit Bhaumik, P. Vizureanu, M.S., Bălţatu, V. Paleu,, Microstructural Analysis and Tribological Behavior of AMDRY 1371 (Mo–NiCrFeBSiC) Atmospheric Plasma Spray Deposited Thin Coatings, Coatings 2020.
+      URL       : https://www.amrita.edu/publication/microstructural-analysis-and-tribological-behavior-of-amdry-1371-mo-nicrfebsic-atmospheric-plasma-spray-deposited-thin-coatings/
+
+  [18] Computational intelligence-based design Computational intelligence-based design of lubricant with vegetable oil blend and various nano friction modifiersof lubricant with vegetable oil blend and various nano friction modifiers
+      Citation  : Shubrajit Bhaumik, Behanan Roy Mathew, Shubhabrata Datta, Computational intelligence-based design of lubricant with vegetable oil blend and various nano friction modifiers, Fuel,2019.
+      URL       : https://www.amrita.edu/publication/computational-intelligence-based-design-computational-intelligence-based-design-of-lubricant-with-vegetable-oil-blend-and-various-nano-friction-modifiersof-lubricant-with-vegetable-oil-blend-and-vario/
+
+  [19] Tribological investigation of r-GO additived biodegradable cashew nut shells liquid as an alternative industry lubricant
+      Citation  : Shubrajit Bhaumik, Viorel Paleu, Rajan Pathak, Rishabh Maggirwar, Jitendra Katiyar, Anuj Kumar Sharma, Tribological investigation of r-GO additived biodegradable cashew nut shells liquid as an alternative industry lubricant, Tribology International,2019.
+      Publisher : Elsevier
+      URL       : https://www.amrita.edu/publication/tribological-investigation-of-r-go-additived-biodegradable-cashew-nut-shells-liquid-as-an-alternative-industry-lubricant/
+
+  [20] Artificial intelligence based design of multiple friction modifiers dispersed castor oil and evaluating its tribological properties
+      Citation  : Shubrajit Bhaumik, Swati Dey, S.D. Pathak, Shubhabrata Datta,Artificial intelligence based design of multiple friction modifiers dispersed castor oil and evaluating its tribological properties, Tribology International,2019.
+      Publisher : Elsevier
+      URL       : https://www.amrita.edu/publication/artificial-intelligence-based-design-of-multiple-friction-modifiers-dispersed-castor-oil-and-evaluating-its-tribological-properties/
+
+  [21] Analyses of anti-wear and extreme pressure properties of castor oil with zinc oxide nano friction modifiers
+      Citation  : Shubrajit Bhaumik, Rishabh Maggirwar, Shubhabrata Datta, S.D Pathak,Analyses of Anti-wear and Extreme Pressure Properties of Castor Oil with Zinc Oxide Nano Friction Modifiers”, Applied Surface Science,2018.
+      Publisher : Elsevier
+      URL       : https://www.amrita.edu/publication/analyses-of-anti-wear-and-extreme-pressure-properties-of-castor-oil-with-zinc-oxide-nano-friction-modifiers/
+
+  [22] A comparative study of tribological and mechanical properties of composite polymer coatings on bearing steel
+      Citation  : Anand Rathur, Jitendra Kumar Katiyar, Vinay Kumar Patel, Shubrajit Bhaumik, Anuj Kumar Sharma, A comparative study of tribological and mechanical properties of composite polymer coatings on bearing steel, Int. J. Surface Science and Engineering, 2018.
+      URL       : https://www.amrita.edu/publication/a-comparative-study-of-tribological-and-mechanical-properties-of-composite-polymer-coatings-on-bearing-steel/
+
+  [23] Analyses of Tribological Properties of Castor Oil With Various Carbonaceous Micro- and Nano-Friction Modifiers
+      Citation  : Shubrajit Bhaumik, Shubhabrata Datta and S.D Pathak, Analyses of tribological properties of castor oil with various carbonaceous micro- and nano- friction modifiers, ASME Journal of Tribology,2017.
+      URL       : https://www.amrita.edu/publication/analyses-of-tribological-properties-of-castor-oil-with-various-carbonaceous-micro-and-nano-friction-modifiers/
+
+  [24] One-pot synthesis and first-principles elasticity analysis of polymorphic MnO2 nanorods for tribological assessment as friction modifiers
+      Citation  : Neeraj Kumar, Shubrajit Bhaumik, Arijit Sen, Pooja Shukla and S.D Pathak, One-pot synthesis and first-principles elasticity analysis of polymorphic MnO2 nanorods for tribological assessment as friction modifiers, RSC Advances,2017.
+      URL       : https://www.amrita.edu/publication/one-pot-synthesis-and-first-principles-elasticity-analysis-of-polymorphic-mno2-nanorods-for-tribological-assessment-as-friction-modifiers/
+
+──────────────────────────────────────────────────────────────────────
+  TEXT BOOKS AUTHORED
+──────────────────────────────────────────────────────────────────────
+Awards & Recognitions
+ARISE Research Award from the management of Amrita 2022, 2023.
+“Best Research Presentation Award” at Malaysian International Tribology Conference 2015, conducted by Malaysian Tribology Society, Penang, Malaysia.
+SRM Green Ambassador Award , 2019, for Research Activities in Green Tribology.
+Gold Medal for Research Presentation 2018 at SRM Institute of Science and Technology
+DST SERB TARE Fellowship 2018, Govt. of India
+Secretary, ASM International Chennai Chapter
+International Ambassador, Surface Ventures United Kingdom
+Editorial Board Member of Tribology-Materials, Surfaces and Interfaces since 2023.
+Associate Editor, Part J: Journal of Engineering Tribology since 2024
+
+
+──────────────────────────────────────────────────────────────────────
+  ACHIEVEMENTS & AWARDS
+──────────────────────────────────────────────────────────────────────
+Technical Skills
+Data Driven Models
+Optimization
+Design and development
+
+
+──────────────────────────────────────────────────────────────────────
+  CONFERENCES ORGANIZED
+──────────────────────────────────────────────────────────────────────
+Professional Activities
+Ongoing Research
+Tribological properties of industrial greases and pastes
+Tribological properties of industrial oils (micro and nano)
+Tribological properties of textured surfaces
+Tribological behaviour of electric vehicle components
+Coatings
+Biomaterials
+Courses Taught
+Tribology
+Engineering Mechanics
+Research Methodology
+Design of transmission elements
+Theory of machines
+Professional Activities
+Co-ordinator
+of Six Days Faculty Development Program on Mechanical Behaviour of Structural Materials, 12th-18th May 2017.
+Co-ordinator
+of One credit course on Surface Engineering with India Pistons.
+Co-ordinator
+of One credit course on Industrial Lubrication with Klueber lubrication India Pvt. Ltd.
+Organizing committee member
+of 6 days workshop on Tribology of Materials and Manufacturing, 11th June 2018 to 16th June 2018.
+Co-Convenor
+of DST SERB sponsored 5 days workshop on Industrial Tribology, 23rd September to 27th September 2019.
+Organizing Joint Secretary
+,
+TRIBOINDIA 2020
+, in association Tribology Society of India, 10th-12th December 2020.
+Organizing Secretary
+, Friction, Wear Lubrication 2021, in association with ASM International Chennai Chapter, 7th -9th October 2022.
+Active Reviewer
+Tribology International
+Part J: Journal of Engineering tribology
+Scientific Reports
+Lubricants, Metals, Materials
+Tribology in Industry, etc.
+SAE journals
+Guest Editor:
+Part J: Journal of Engineering Tribology
+Tribology Materials, Surfaces and Interfaces
+Frontiers of Materials
+Crystals
+
+
+══════════════════════════════════════════════════════════════════════

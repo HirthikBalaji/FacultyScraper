@@ -1,0 +1,86 @@
+══════════════════════════════════════════════════════════════════════
+  A. C. SAKKTHI SARANYA
+══════════════════════════════════════════════════════════════════════
+  Assistant Professor (OC), Department of Electronics and Communication Engineering, School of Engineering, Chennai
+
+  Email      : ac_sakkthisaranya@ch.amrita.edu
+  Profile    : https://www.amrita.edu/faculty/ac-sakkthisaranya/
+  Scopus     : https://www.scopus.com/authid/detail.uri?authorId=59481994300
+  Photo      : https://www.amrita.edu/wp-content/themes/amrita/images/avatar.jpg
+
+  Qualification     : B.Tech., M.Tech., Ph.D (currenty perusing in Amrita University,Chennai)
+  Research Interests: VLSI,FPGA, Embedded systems,Digital Systems
+
+
+──────────────────────────────────────────────────────────────────────
+  BIOGRAPHY
+──────────────────────────────────────────────────────────────────────
+Bio Sakkthi Saranya .A.C, is currently serving as a Assistant Professor on Contract in the Department of Electronics and Communication Engineering, Amrita School of Engineering, Amrita Vishwa Vidyapeetham, Chennai, India. She has 2 years of research experience and 2.5 years of academic experience. She is currently perusing her PhD at Amrita School of Engineering Amrita University ,Chennai. She has worked as a Assistant Professor on Contract at Amrita College of Engineering and technology , Erachakulam,Nagercoil .She has been a “Staff Engineer -Trainee” at Amrita NanoSolar project for 1 year and Project Trainee at Amrita Cybersecurity Project for 1.5 years at Amritapuri,Kerala. She obtained her M.Tech degree in VLSI from Amrita School of Engineering ,Coimbatore affiliated to Amrita University. She received B.Tech Degree in Electronics and Communication Engineering from Amrita School of Engineering , Amritapuri ,Kerala affiliated to Amrita University.
+
+
+──────────────────────────────────────────────────────────────────────
+  QUALIFICATIONS
+──────────────────────────────────────────────────────────────────────
+Education
+̅
+Ph.D(perusing)
+Faculty: Faculty Asscociate
+(Part-time)
+Institution: Amrita School of Engineering ,Chennai,Amrita University
+M.Tech
+Specialization: VLSI  Institution: Amrita School of Engineering ,Coimbatore ,Amrita University Year of passing:
+2015
+B.Tech
+Specialization:
+Electronics and Communication Engineering
+Institution: Amrita School of Engineering ,Coimbatore ,Amrita University Year of passing:
+2013
+Higher Secondary
+Specialization: Maths,Physics,Chemistry and Computer Science Institution: HolyCross Girls’ Higher Secondary School,Thoothukudi,Tamilnadu Year of passing:
+2009
+
+
+──────────────────────────────────────────────────────────────────────
+  EXPERIENCE
+──────────────────────────────────────────────────────────────────────
+Academic Experience
+Staff Engineer -Trainee
+Worked on :Documentation od design Steps and monitoring test results at Amrita Center of NanoSciences,Amritapuri
+10/2/2016
+1/1/2017
+Project Trainee
+Worked on: RFid and Ufid projects,and also on Androi App Front end Development for Vedio Surveillance App Project Trainee:Amrita Cybersecuriy Project,Amritapuri ,Kerala
+1/4/2017
+31/1/2018
+Faculty Associate
+Amrita College of Engineering and technology , Erachakulam,Nagercoil
+1/6/2018
+24/10/2018
+Faculty Associate
+Department of Electronics and Communication Engineering,  Amrita School of Engineering – Chennai,  Amrita Vishwa Vidyapeetham,  Chennai – 601103  Tamilnadu, India
+01.04.22
+Present
+
+
+──────────────────────────────────────────────────────────────────────
+  JOURNAL ARTICLES  (1 total)
+──────────────────────────────────────────────────────────────────────
+
+  [1] Combinational and Sequential Hardwaretrojan Detection in ALU Using PCA in 90nm Technology
+      Citation  : SakkthiSaranya A.C and Mohankumar N “Combinational and Sequential Hardwaretrojan Detection in ALU Using PCA in 90nm Technology”, “International Journal of Advanced Research in Engineering and Technology (IJARET), Volume 7, Issue 5, September-October 2016, pp.63–70; ISSN Print: 0976-6480 and ISSN Online: 0976-6499; Journal Impact Factor (2016): 8.8297 Calculated byGISI (www.jifactor.com); InfoBase Index IBI Factor for the year 2015–16 is 4; Thomson Reuters' Researcher ID:D-2489-2016”.
+      Publisher : IAEME Publication
+      URL       : https://www.amrita.edu/publication/combinational-and-sequential-hardwaretrojan-detection-in-alu-using-pca-in-90nm-technology/
+
+──────────────────────────────────────────────────────────────────────
+  TEXT BOOKS AUTHORED
+──────────────────────────────────────────────────────────────────────
+Subjects Handled
+Digital Systems
+Linear Integrated Circuits and Analog Electronics
+Computer Organisation Architecture
+Electronics Devices and Circuits
+
+
+
+
+══════════════════════════════════════════════════════════════════════

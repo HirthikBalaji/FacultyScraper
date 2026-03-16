@@ -1,0 +1,327 @@
+══════════════════════════════════════════════════════════════════════
+  DR. RAJNEESH CHAURASIYA
+══════════════════════════════════════════════════════════════════════
+  Assistant Professor (Sr. Gr.), Department of Electronics and Communication Engineering, Chennai
+
+  Profile    : https://www.amrita.edu/faculty/rajneesh-chaurasiya/
+  Photo      : https://www.amrita.edu/wp-content/themes/amrita/images/avatar.jpg
+
+  Qualification     : BE, M.Tech., Ph.D
+  Research Interests: Fabrication of semiconductor Devices: memristor, gas sensor, thin film transistor, phototransistor, and solar cell. Atomistic simulations of nanodevices. Numerical simulation of solar cells. Materials properties analysis using the Density Functional Theory (DFT). Development of neuromorphic computing and artificial olfactory sensor systems.
+
+
+──────────────────────────────────────────────────────────────────────
+  BIOGRAPHY
+──────────────────────────────────────────────────────────────────────
+Bio Dr. Rajneesh Chaurasiya currently serves as an Assistant Professor, School of Engineering, Chennai, Department of Electronics and Communication Engineering, Chennai Campus. He acquired the graduate (B.E. – Electronics and Communication Engineering) and post-graduate (M. Tech. – Nanotechnology) levels. He completed his doctoral work in Nanoelectronics from the Indian Institute of Technology (IIT) Jodhpur. Dr. Rajneesh Chaurasiya has over 5 years of teaching and research experience, including more than two and a half years abroad. He has served as a postdoctoral fellow and research fellow at leading institutes in Taiwan and South Korea. Dr. Chaurasiya has authored more than 50 peer-reviewed articles in journals such as Nature, AIP, ACS, RSC, Elsevier, Springer-Nature, and IOP, among others. Several of these articles have received the highest citation awards, and a few have been selected as featured articles by editorial boards. His research areas include the fabrication of semiconductor devices such as memristors, gas sensors, thin film transistors, phototransistors, and solar cells, as well as atomistic simulations of nanodevices, numerical simulation of solar cells, materials properties analysis using Density Functional Theory (DFT), and the development of neuromorphic computing and artificial olfactory sensor systems. Dr. Rajneesh Chaurasiya has received fellowships and awards from various institutes and professional bodies, including the Ministry of Education Taiwan, the National Research Foundation Korea, the Ministry of Science and Technology Taiwan, and others. He has served as a guest editor for Frontiers in Nanotechnology. Dr. Chaurasiya actively reviews for many reputable journals such as IEEE Sensors Journal, Materials Today Electronics, Computers in Biology and Medicine, Materials Science in Semiconductor Processing, Review of Scientific Instruments, Micro and Nanostructures, Materials Advances, Solar Energy, Surfaces and Interfaces, Separation and Purification Technology, Applied Surface Science, Computational and Theoretical Chemistry, Computational Condensed Matter, Heliyon, Inorganic Chemistry Communications, Journal of Environmental Chemical Engineering, and more.
+
+
+──────────────────────────────────────────────────────────────────────
+  QUALIFICATIONS
+──────────────────────────────────────────────────────────────────────
+Academic Qualifications
+2020
+Ph.D. Nanoelectronics
+Indian Institute of Technology (IIT) Jodhpur
+Low Dimensional Transition Metal Dichalcogenides for Nano Device Applications
+2014
+M.Tech.Nanotechnology
+Maulana Azad National Institute of Technology (NIT) Bhopal
+Synthesis and Characterization of YMnO3 Nanoparticles.
+2012
+B.E.Electronics and Communication Engineering
+Rajiv Gandhi Proudyogiki Vishwavidyalaya(RGPV) Bhopal
+
+
+──────────────────────────────────────────────────────────────────────
+  EXPERIENCE
+──────────────────────────────────────────────────────────────────────
+Academic Experience
+August 2023 to present
+Assistant Professor (Sr. Gr.)
+, Department of Electronics and Communication Engineering, Amrita School of Engineering, Chennai Campus
+March 2021 to July 2023
+Postdoctoral Fellow
+, National Chung Kung University Tainan, Taiwan
+November 2020 to February 2021
+Research Fellow
+, Hanyang University Seoul South Korea
+September 2019 to December 2019
+TEEP Intern
+, National Taiwan University Taiwan
+November 2015 to July 2016
+Junior Research Fellow
+, Indian Institute of Technology Jodhpur
+October 2014 to October 2015
+Junior Research Fellow
+, Indian Institute of Information Technology and Management Gwalior
+
+
+──────────────────────────────────────────────────────────────────────
+  JOURNAL ARTICLES  (48 total)
+──────────────────────────────────────────────────────────────────────
+
+  [1] Unveiling transient current response in bilayer oxide-based physical reservoirs for time-series data analysis
+      Citation  : B. R. Lai, K. T. Chen, R. Chaurasiya, S. X. You, W. D. Hsu, J. S. Chen, Unveiling transient current response in bilayer oxide-based physical reservoirs for time-series data analysis, Nanoscale Vol 16, 6, pp. 3061-3070, January 2024.
+      Publisher : Nanoscale
+      URL       : https://www.amrita.edu/publication/unveiling-transient-current-response-in-bilayer-oxide-based-physical-reservoirs-for-time-series-data-analysis/
+
+  [2] Janus HfSSe Monolayer: A Promising Candidate for SO2 and COCl2 Gas Sensing
+      Citation  : D. Kumar, R. Kumar, R. Chaurasiya*, Janus HfSSe Monolayer: A Promising Candidate for SO2 and COCl2 Gas Sensing, Nanotechnology Vol. 35, 19, pp. 195501, February 2024
+      Publisher : Nanotechnology
+      URL       : https://www.amrita.edu/publication/janus-hfsse-monolayer-a-promising-candidate-for-so2-and-cocl2-gas-sensing/
+
+  [3] Exploring the Feasibility of Monoclinic-ZrO2-Based Memristors as Artificial Olfactory Sensors: An Atomistic Simulation Approach
+      Citation  : R. Chaurasiya, K. T. Chen, L. C. Shih, Y. C. Huang and J. S. Chen, Exploring the Feasibility of Monoclinic-ZrO2-Based Memristors as Artificial Olfactory Sensors: An Atomistic Simulation Approach, Advanced Theory and Simulation Vol. 7, 4, pp. 2301074, February 2024
+      Publisher : Advanced Theory and Simulation
+      URL       : https://www.amrita.edu/publication/exploring-the-feasibility-of-monoclinic-zro2-based-memristors-as-artificial-olfactory-sensors-an-atomistic-simulation-approach/
+
+  [4] Quasicrystal Nanosheet/α-Fe2O3 Heterostructure-Based Low Power NO2 Sensors: Experimental and DFT Studies
+      Citation  : S. Kumar, M. Hojamberdiev, A. Chakraborty, R. Mitra, R. Chaurasiya, M. Kwoka, C. S. Tiwary, K. Biswas, M. Kumar, ACS Applied Materials and Interfaces Vol. 16, 13, pp. 16687-16698, March 2024
+      Publisher : ACS Applied Materials and Interfaces
+      URL       : https://www.amrita.edu/publication/quasicrystal-nanosheet-%ce%b1-fe2o3-heterostructure-based-low-power-no2-sensors-experimental-and-dft-studies/
+
+  [5] A single‐phase, thermally stable and color-tunable white light emitting Na2Ca1-x-yCexMnyP2O7 phosphors for white light emitting diodes via energy transfer
+      Citation  : M. L. Meena, S. Som, R. Chaurasiya, S. D. Lin, and C. H. Lu. "A single‐phase, thermally stable and color-tunable white light emitting Na2Ca1-x-yCexMnyP2O7 phosphors for white light emitting diodes via energy transfer." Ceramics International Vol. 49, 10 pp. 15700-15709 May 2023
+      Publisher : Ceramics International
+      URL       : https://www.amrita.edu/publication/a-singlephase-thermally-stable-and-color-tunable-white-light-emitting-na2ca1-x-ycexmnyp2o7-phosphors-for-white-light-emitting-diodes-via-energy-transfer/
+
+  [6] Strain engineered thermodynamic stability, electronic and thermoelectric characteristics of TiB2 and ZrB2 monolayers
+      Citation  : S. Tyagi, R. Chaurasiya, N. Singh, and A. Dixit. "Strain engineered thermodynamic stability, electronic and thermoelectric characteristics of TiB2 and ZrB2 monolayers." Physica E: Low-dimensional Systems and Nanostructures Vol. 145 pp. 115477 Jan. 2023
+      Publisher : Physica E: Low-dimensional Systems and Nanostructures
+      URL       : https://www.amrita.edu/publication/strain-engineered-thermodynamic-stability-electronic-and-thermoelectric-characteristics-of-tib2-and-zrb2-monolayers/
+
+  [7] Photovoltaic Characteristics of Ultrathin Cs2CuBiCl6 Halide Double Perovskite based Solar Cell: Theoretical Studies
+      Citation  : A. J. Kale, R. Chaurasiya, and A. Dixit. "Photovoltaic Characteristics of Ultrathin Cs2CuBiCl6 Halide Double Perovskite based Solar Cell: Theoretical Studies." Optik Vol. 281 pp. 170820 June 2023
+      Publisher : Optik
+      URL       : https://www.amrita.edu/publication/photovoltaic-characteristics-of-ultrathin-cs2cubicl6-halide-double-perovskite-based-solar-cell-theoretical-studies/
+
+  [8] Nanocomposites of Quasicrystal Nanosheets and MoS2 Nanoflakes for NO2 Gas Sensors
+      Citation  : S. Kumar, R. Chaurasiya, S. S. Mishra, P. Kumbhakar, G. Meng, C. S. Tiwary, K. Biswas, and M. Kumar. "Nanocomposites of Quasicrystal Nanosheets and MoS2 Nanoflakes for NO2 Gas Sensors." ACS Applied Nano Materials, Vol. 6, 7, pp. 5952-5962 March 2023
+      Publisher : ACS Applied Nano Materials
+      URL       : https://www.amrita.edu/publication/nanocomposites-of-quasicrystal-nanosheets-and-mos2-nanoflakes-for-no2-gas-sensors/
+
+  [9] 1T and 2H Mixed Phase WS2 Nanoflakes decorated with Quasicrystal Nanosheets for NO2 Sensors
+      Citation  : S. Kumar, M. A. Khan, S. S. Mishra, R. Chaurasiya, N. Sharma, G. Meng, C. S. Tiwary, K. Biswas, M. Kumar. 1T and 2H Mixed Phase WS2 Nanoflakes decorated with Quasicrystal Nanosheets for NO2 Sensors. Journal of Materials Chemistry C, Vol. 11, 43, pp.  15119-15129, October 2023
+      Publisher : Journal of Materials Chemistry C
+      URL       : https://www.amrita.edu/publication/1t-and-2h-mixed-phase-ws2-nanoflakes-decorated-with-quasicrystal-nanosheets-for-no2-sensors/
+
+  [10] Bilayered Oxide Heterostructure‐Mediated Capacitance‐Based Neuroplasticity Modulation for Neuromorphic Classification
+      Citation  : P. E. Lin, K.T. Chen, R. Chaurasiya, H. H. Le, C. H. Cheng, D. D. Lu, and J.S. Chen, Bilayered Oxide Heterostructure‐Mediated Capacitance‐Based Neuroplasticity Modulation for Neuromorphic Classification. Advanced Functional Materials, Vol. 33, 52, pp.2307961, September 2023
+      Publisher : Advanced Functional Materials
+      URL       : https://www.amrita.edu/publication/bilayered-oxide-heterostructuremediated-capacitancebased-neuroplasticity-modulation-for-neuromorphic-classification/
+
+  [11] Emerging higher-order memristors for bio-realistic neuromorphic computing: A review
+      Citation  : R. Chaurasiya, L. C. Shih, K. T. Chen and J. S. Chen, Emerging higher-order memristors for bio-realistic neuromorphic computing: A review, Materials Today Vol 68, pp. 356-376, September. 2023
+      Publisher : Materials Today
+      URL       : https://www.amrita.edu/publication/emerging-higher-order-memristors-for-bio-realistic-neuromorphic-computing-a-review/
+
+  [12] Segmented highly reversible thermochromic layered perovskite [(CH2)2(NH3)2]CuCl4 crystal coupled with an inverse magnetocaloric effect
+      Citation  : S. Dutta, D. S. K Vishnu, S. Som, R. Chaurasiya, D. K. Patel, K. Moovendaran, C. C. Lin, C. W. Chen, and R. Sankar. "Segmented highly reversible thermochromic layered perovskite [(CH2)2(NH3)2]CuCl4 crystal coupled with an inverse magnetocaloric effect." ACS Applied Electronic Materials Vol. 4, 1, pp. 521-530 January 2022
+      Publisher : ACS Applied Electronic Materials
+      URL       : https://www.amrita.edu/publication/segmented-highly-reversible-thermochromic-layered-perovskite-ch22nh32cucl4-crystal-coupled-with-an-inverse-magnetocaloric-effect/
+
+  [13] Strain-Induced Band-Edge Modulation in Lead-Free Antimony-Based Double Perovskite for Visible-Light Absorption
+      Citation  : A. Singh, R. Chaurasiya, A. Bheemaraju, J. S. Chen, and S. Satapathi. "Strain-Induced Band-Edge Modulation in Lead-Free Antimony-Based Double Perovskite for Visible-Light Absorption." ACS Applied Energy Materials Vol. 5, 4, pp. 3926-3932 February 2022
+      Publisher : ACS Applied Energy Materials
+      URL       : https://www.amrita.edu/publication/strain-induced-band-edge-modulation-in-lead-free-antimony-based-double-perovskite-for-visible-light-absorption/
+
+  [14] Highly efficient and thermally stable Eu3+ activated phosphate based phosphors for wLEDs: An experimental and DFT study
+      Citation  : M. L. Meena, C. H. Lu, S. Som, R. Chaurasiya, and S. D. Lin. "Highly efficient and thermally stable Eu3+ activated phosphate based phosphors for wLEDs: An experimental and DFT study." Journal of Alloys and Compounds Vol. 895, pp. 162670 February (2022)
+      Publisher : Journal of Alloys and Compounds
+      URL       : https://www.amrita.edu/publication/highly-efficient-and-thermally-stable-eu3-activated-phosphate-based-phosphors-for-wleds-an-experimental-and-dft-study/
+
+  [15] Synaptic Emulation via Ferroelectric P (VDF-TrFE) Reinforced Charge Trapping/Detrapping in Zinc–Tin Oxide Transistor
+      Citation  : C. K. Shen, R. Chaurasiya, K. T. Chen, and J. S. Chen. "Synaptic Emulation via Ferroelectric P (VDF-TrFE) Reinforced Charge Trapping/Detrapping in Zinc–Tin Oxide Transistor." ACS Applied Materials & Interfaces Vol. 14, 14, pp. 16939-16948 March 2022
+      Publisher : ACS Applied Materials & Interfaces
+      URL       : https://www.amrita.edu/publication/synaptic-emulation-via-ferroelectric-p-vdf-trfe-reinforced-charge-trapping-detrapping-in-zinc-tin-oxide-transistor/
+
+  [16] A multilevel nonvolatile visible light photomemory based on charge transfer in conformal zinc–tin oxide/Au nanoparticle heterostructures
+      Citation  : L. C. Shih, S. R. Lin, R. Chaurasiya, P. Y. Kung, S. S. Jhang, B. H. Liu, Y. H. Su, and J. S. Chen. "A multilevel nonvolatile visible light photomemory based on charge transfer in conformal zinc–tin oxide/Au nanoparticle heterostructures." Journal of Materials Chemistry C Vol. 10, 21 pp. 8181-8191 May 2022
+      Publisher : Journal of Materials Chemistry C
+      URL       : https://www.amrita.edu/publication/a-multilevel-nonvolatile-visible-light-photomemory-based-on-charge-transfer-in-conformal-zinc-tin-oxide-au-nanoparticle-heterostructures/
+
+  [17] Spectroscopic, optical properties and ab-initio calculation of thermally stable Na2Ca1-xP2O7:xEu3+ phosphors for wLEDs
+      Citation  : M. L. Meena, S. Som, R. Chaurasiya, S. D. Lin, and C. H. Lu. "Spectroscopic, optical properties and ab-initio calculation of thermally stable Na2Ca1-xP2O7:xEu3+ phosphors for wLEDs." Ceramics International Vol. 48, 14, pp. 20940-20947 July 2022
+      Publisher : Ceramics International
+      URL       : https://www.amrita.edu/publication/spectroscopic-optical-properties-and-ab-initio-calculation-of-thermally-stable-na2ca1-xp2o7xeu3-phosphors-for-wleds/
+
+  [18] Low-Temperature Highly Robust Hydrogen Sensor Using Pristine ZnO Nanorods with Enhanced Response and Selectivity
+      Citation  : C. Prakash, R. Chaurasiya, A. J. Kale, and A. Dixit. "Low-Temperature Highly Robust Hydrogen Sensor Using Pristine ZnO Nanorods with Enhanced Response and Selectivity." ACS omega Vol. 7, 32, pp. 28206-28216 August 2022
+      Publisher : ACS omega
+      URL       : https://www.amrita.edu/publication/low-temperature-highly-robust-hydrogen-sensor-using-pristine-zno-nanorods-with-enhanced-response-and-selectivity/
+
+  [19] Bandgap engineering and modulation of thermodynamic, and optical properties of III-N monolayers XN (X= In, Ga & Al) by mutual alloying
+      Citation  : N. Kumar, R. Chaurasiya, F. Karlicky, and A. Dixit. "Bandgap engineering and modulation of thermodynamic, and optical properties of III-N monolayers XN (X= In, Ga & Al) by mutual alloying." Physica Scripta Vol. 97, 9 pp. 095806 August 2022
+      Publisher : Physica Scripta
+      URL       : https://www.amrita.edu/publication/bandgap-engineering-and-modulation-of-thermodynamic-and-optical-properties-of-iii-n-monolayers-xn-x-in-ga-al-by-mutual-alloying/
+
+  [20] Enhancement of H2S sensing performance of rGO decorated CuO thin films: experimental and DFT studies
+      Citation  : S. Kumar, R. Chaurasiya, M. A. Khan, G. Meng, J. S. Chen, and M. Kumar. "Enhancement of H2S sensing performance of rGO decorated CuO thin films: experimental and DFT studies." Journal of Physics: Condensed Matter Vol. 35, 6, pp. 064001 December 2022
+      Publisher : Journal of Physics: Condensed Matter
+      URL       : https://www.amrita.edu/publication/enhancement-of-h2s-sensing-performance-of-rgo-decorated-cuo-thin-films-experimental-and-dft-studies/
+
+  [21] Interfacial traps and band offset enabled charge separation facilitating current/capacitance hysteresis in dual-oxide layered structure
+      Citation  : C. H. Lyu, R. Chaurasiya, B. R. Lai, K. T. Chen, and J. S. Chen. "Interfacial traps and band offset enabled charge separation facilitating current/capacitance hysteresis in dual-oxide layered structure." Applied Physics Letters Vol. 121, 18, pp. 183505 October 2022
+      Publisher : Applied Physics Letters
+      URL       : https://www.amrita.edu/publication/interfacial-traps-and-band-offset-enabled-charge-separation-facilitating-current-capacitance-hysteresis-in-dual-oxide-layered-structure/
+
+  [22] First-principles simulation of neutral and charged oxygen vacancies in m-ZrO2: an origin of filamentary type resistive switching
+      Citation  : R. Chaurasiya, P. E. Lin, C. H. Lyu, K. T. Chen, L. C. Shih and J. S. Chen, First-principles simulation of neutral and charged oxygen vacancies in m-ZrO2: an origin of filamentary type resistive switching, Nanotechnology Vol. 33, 34, pp. 345203 June 2022
+      Publisher : Nanotechnology
+      URL       : https://www.amrita.edu/publication/first-principles-simulation-of-neutral-and-charged-oxygen-vacancies-in-m-zro2-an-origin-of-filamentary-type-resistive-switching/
+
+  [23] CH3NH3Pb1−xCoxBr3−2xCl2x Perovskite Quantum Dots for Wide-Color Backlighting
+      Citation  : R. K. Singh, P. Sharma, R. Kumar, S. Som, S. Dutta, N. Jain, R. Chaurasiya, M. Meena, J. S. Ho, S. W. Dai, J. Singh, C. H. Lu, H. W. Lin, CH3NH3Pb1−xCoxBr3−2xCl2x Perovskite Quantum Dots for Wide-Color Backlighting, ACS Applied Nano Materials, Vol. 4, 1, pp. 717–728, January 2021
+      Publisher : ACS Applied Nano Materials
+      URL       : https://www.amrita.edu/publication/ch3nh3pb1xcoxbr32xcl2x-perovskite-quantum-dots-for-wide-color-backlighting/
+
+  [24] Inorganic Lead‐Free Cs2AuBiCl6 Perovskite Absorber and Cu2O Hole Transport Material Based Single‐Junction Solar Cells with 22.18% Power Conversion Efficiency
+      Citation  : A. J. Kale, R. Chaurasiya A. Dixit, Inorganic Lead‐Free Cs2AuBiCl6 Perovskite Absorber and Cu2O Hole Transport Material Based Single‐Junction Solar Cells with 22.18% Power Conversion Efficiency, Advanced theory and Simulations, Vol. 4, 3, pp. 2000224, February 2021
+      Publisher : Advanced Theory and Simulations
+      URL       : https://www.amrita.edu/publication/inorganic-leadfree-cs2aubicl6-perovskite-absorber-and-cu2o-hole-transport-material-based-singlejunction-solar-cells-with-22-18-power-conversion-efficiency/
+
+  [25] Experimental and numerical simulation of Samarium ion doped Cu(In,Ga)Se2 thin film prepared via non-vacuum process
+      Citation  : C.Y Ou, S. Som, K. K. Gupta, C.H. Lu and R. Chaurasiya, “Experimental and numerical simulation of Samarium ion doped Cu(In,Ga)Se2 thin film prepared via non-vacuum process” Journal of Alloys and Compounds, Vol. 881, pp. 160337 November 2021
+      Publisher : Journal of Alloys and Compounds
+      URL       : https://www.amrita.edu/publication/experimental-and-numerical-simulation-of-samarium-ion-doped-cuingase2-thin-film-prepared-via-non-vacuum-process/
+
+  [26] Strain tailored thermodynamic stability, electronic transitions, and optoelectronic properties of III (In, Ga and Al)-nitride monolayers
+      Citation  : N. Kumar, R. Chaurasiya, and A. Dixit. "Strain tailored thermodynamic stability, electronic transitions, and optoelectronic properties of III (In, Ga and Al)-nitride monolayers." Nanotechnology Vol. 33, 4, pp. 1045202 November 2021
+      Publisher : Nanotechnology
+      URL       : https://www.amrita.edu/publication/strain-tailored-thermodynamic-stability-electronic-transitions-and-optoelectronic-properties-of-iii-in-ga-and-al-nitride-monolayers/
+
+  [27] Nickel oxide for perovskite photovoltaic cells
+      Citation  : H. Park, R. Chaurasiya, B. H. Jeong, P. Sakthivel, and H. J. Park. "Nickel oxide for perovskite photovoltaic cells." Advanced Photonics Research, Vol. 2, 8, pp. 2000178, August 2021
+      Publisher : Advanced Photonics Research
+      URL       : https://www.amrita.edu/publication/nickel-oxide-for-perovskite-photovoltaic-cells/
+
+  [28] Enhancing thermoelectric properties of Janus WSSe monolayer by inducing strain mediated valley degeneracy
+      Citation  : R. Chaurasiya, S. Tyagi, N. Singh, S. Auluck, A. Dixit, Enhancing thermoelectric properties of Janus WSSe monolayer by inducing strain mediated valley degeneracy, Journal of Alloys and Compounds, Vol. 855, 1, pp. 157304, February2021
+      Publisher : Journal of Alloys and Compounds
+      URL       : https://www.amrita.edu/publication/enhancing-thermoelectric-properties-of-janus-wsse-monolayer-by-inducing-strain-mediated-valley-degeneracy/
+
+  [29] Heterostructure AZO/WSeTe/W(S/Se)2 as an Efficient Single Junction Solar Cell with Ultrathin Janus WSeTe Buffer Layer
+      Citation  : R. Chaurasiya, G. K. Gupta and A. Dixit, Heterostructure AZO/WSeTe/W(S/Se)2 as an Efficient Single Junction Solar Cell with Ultrathin Janus WSeTe Buffer Layer, Journal of Physical Chemistry C, Vol. 125, 8, pp. 4355–4362, February 2021
+      Publisher : Journal of Physical Chemistry C
+      URL       : https://www.amrita.edu/publication/heterostructure-azo-wsete-ws-se2-as-an-efficient-single-junction-solar-cell-with-ultrathin-janus-wsete-buffer-layer/
+
+  [30] Multisite-Occupancy-Driven Intense Narrow-Band Blue Emission from Sr5SiO4Cl6:Eu2+ Phosphor with Excellent Stability and Color Performance
+      Citation  : S. Dutta, S. Som, M. Meena, R. Chaurasiya, and T. M. Chen, Multisite-Occupancy-Driven Intense Narrow-Band Blue Emission from r5SiO4Cl6:Eu2+ Phosphor with Excellent Stability and Color Performance, Inorganic Chemistry, Vol. 59, 3, pp. 1928, January 2020
+      Publisher : Inorganic Chemistry
+      URL       : https://www.amrita.edu/publication/multisite-occupancy-driven-intense-narrow-band-blue-emission-from-sr5sio4cl6eu2-phosphor-with-excellent-stability-and-color-performance/
+
+  [31] 1T-Phase Titanium Disulfide Nanosheets for Sensing H2S and O2
+      Citation  : N. Sakhuja, R. K. Jha, R. Chaurasiya, A. Dixit, and N. Bhat, 1T-Phase Titanium Disulfide Nanosheets for Sensing H2S and O2, ACS Applied Nano Materials, Vol. 3, 4, pp. 3382-3394, February2020
+      Publisher : ACS Applied Nano Materials
+      URL       : https://www.amrita.edu/publication/1t-phase-titanium-disulfide-nanosheets-for-sensing-h2s-and-o2/
+
+  [32] Defects and light elements (Li, Be, B, C, O and F) driven d0 magnetism in InN monolayer
+      Citation  : N. Kumar, R. Chaurasiya, A. Dixit, Defects and light elements (Li, Be, B, C, O and F) driven d0 magnetism in InN monolayer,Vacuum, Vol. 181, pp. 109720, November 2020
+      Publisher : Vacuum
+      URL       : https://www.amrita.edu/publication/defects-and-light-elements-li-be-b-c-o-and-f-driven-d0-magnetism-in-inn-monolayer/
+
+  [33] Ultrahigh sensitivity with excellent recovery time for NH3 and NO2 in pristine and defect mediated Janus WSSe monolayers
+      Citation  : R. Chaurasiya and A. Dixit, Ultrahigh sensitivity with excellent recovery time for NH3 and NO2 in pristine and defect mediated Janus WSSe monolayers, Physical Chemistry Chemical Physics, Vol. 22, 25, pp. 13903-13922, May 2020
+      Publisher : Physical Chemistry Chemical Physics
+      URL       : https://www.amrita.edu/publication/ultrahigh-sensitivity-with-excellent-recovery-time-for-nh3-and-no2-in-pristine-and-defect-mediated-janus-wsse-monolayers/
+
+  [34] Thermodynamic stability and optoelectronic properties of Cu(Sb/Bi)(S/Se)2 ternary chalcogenides: Promising ultrathin photoabsorber semiconductors
+      Citation  : G. K. Gupta, R. Chaurasiya, A. Dixit, Thermodynamic stability and optoelectronic properties of Cu(Sb/Bi)(S/Se)2 ternary chalcogenides: Promising ultrathin photoabsorber semiconductors, Solar Energy, Vol. 177,  pp. 679-689, January 2019
+      Publisher : Solar Energy
+      URL       : https://www.amrita.edu/publication/thermodynamic-stability-and-optoelectronic-properties-of-cusb-bis-se2-ternary-chalcogenides-promising-ultrathin-photoabsorber-semiconductors/
+
+  [35] Strain-driven thermodynamic stability and electronic transitions in ZnX (X = O, S, Se, and Te) monolayers
+      Citation  : R. Chaurasiya, A. Dixit and R. Pandey, Strain-driven thermodynamic stability and electronic transitions in ZnX (X = O, S, Se, and Te) monolayers, Journal of Applied Physics, Vol. 125, 8, pp. 082540, February 2019
+      Publisher : Journal of Applied Physics
+      URL       : https://www.amrita.edu/publication/strain-driven-thermodynamic-stability-and-electronic-transitions-in-znx-x-o-s-se-and-te-monolayers/
+
+  [36] Strain Modulated Optoelectronic Properties of CdO Monolayer
+      Citation  : R. Chaurasiya, R. Raman, S. Tyagi, and A. Dixit, Strain Modulated Optoelectronic Properties of CdO Monolayer, Journal of Electronic Materials, Vol. 48, 6, pp. 3963-3969, April 2019
+      Publisher : Journal of Electronic Materials
+      URL       : https://www.amrita.edu/publication/strain-modulated-optoelectronic-properties-of-cdo-monolayer/
+
+  [37] Defect engineered MoSSe Janus monolayer as a promising two dimensional material for NO2 and NO gas sensing
+      Citation  : R. Chaurasiya, A. Dixit, Defect engineered MoSSe Janus monolayer as a promising two dimensional material for NO2 and NO gas sensing, Applied Surface Science, Vol. 490, pp. 204-219, October 2019
+      Publisher : Applied Surface Science
+      URL       : https://www.amrita.edu/publication/defect-engineered-mosse-janus-monolayer-as-a-promising-two-dimensional-material-for-no2-and-no-gas-sensing/
+
+  [38] Ultrathin Janus WSSe buffer layer for W(S/Se)2 absorber based solar cells: A hybrid, DFT and macroscopic, simulation studies
+      Citation  : R. Chaurasiya, G. K. Gupta, A. Dixit, Ultrathin Janus WSSe buffer layer for W(S/Se)2 absorber based solar cells: A hybrid, DFT and macroscopic, simulation studies, Solar Energy Materials and Solar cells, Vol. 201, pp. 110076, October 2019
+      Publisher : Solar Energy Materials and Solar cells
+      URL       : https://www.amrita.edu/publication/ultrathin-janus-wsse-buffer-layer-for-ws-se2-absorber-based-solar-cells-a-hybrid-dft-and-macroscopic-simulation-studies/
+
+  [39] Theoretical studies on structural, electronic and optical properties of kesterite and stannite Cu2ZnGe(S/Se)4 solar cell absorbers
+      Citation  : G. K. Gupta, R. Chaurasiya, A. Dixit, Theoretical studies on structural, electronic and optical properties of kesterite and stannite Cu2ZnGe(S/Se)4 solar cell absorbers, Computational Condensed Matter, Vol.19, pp. e00334, June 2019
+      Publisher : Computational Condensed Matter
+      URL       : https://www.amrita.edu/publication/theoretical-studies-on-structural-electronic-and-optical-properties-of-kesterite-and-stannite-cu2znges-se4-solar-cell-absorbers/
+
+  [40] Nanostructured zinc titanate wide band gap semiconductor as a photoelectrode material for quantum dot sensitized solar cells
+      Citation  : A. Sahu, R. Chaurasiya, K. Hiremath, A. Dixit, Nanostructured zinc titanate wide band gap semiconductor as a photoelectrode material for quantum dot sensitized solar cells, Solar Energy, Vol. 163, pp. 338-346, March 2018
+      Publisher : Solar Energy
+      URL       : https://www.amrita.edu/publication/nanostructured-zinc-titanate-wide-band-gap-semiconductor-as-a-photoelectrode-material-for-quantum-dot-sensitized-solar-cells/
+
+  [41] Cation modified A2(Ba, Sr and Ca) ZnWO6 cubic double perovskites: A theoretical study
+      Citation  : R. Chaurasiya, S. Auluck, A. Dixit, Cation modified A2(Ba, Sr and Ca) ZnWO6 cubic double perovskites: A theoretical study, Computational Condensed Matter, Vol. 14, pp. 27-35, March 2018
+      Publisher : Computational Condensed Matter
+      URL       : https://www.amrita.edu/publication/cation-modified-a2ba-sr-and-ca-znwo6-cubic-double-perovskites-a-theoretical-study/
+
+  [42] Strain-mediated stability and electronic properties of WS2, Janus WSSe and WSe2 monolayers
+      Citation  : R. Chaurasiya, A. Dixit, R. Pandey, Strain-mediated stability and electronic properties of WS2, Janus WSSe and WSe2 monolayers, Superlattices and Microstructures, Vol. 122, pp. 268-279, October 2018
+      Publisher : Superlattices and Microstructures
+      URL       : https://www.amrita.edu/publication/strain-mediated-stability-and-electronic-properties-of-ws2-janus-wsse-and-wse2-monolayers/
+
+  [43] Magnetism in zigzag and armchair CuO nanotubes: Ab-initio study
+      Citation  : S. Paudel, S. Dandeliya, R. Chaurasiya, A. Srivastava, G. C. Kaphle, Magnetism in zigzag and armchair CuO nanotubes: Ab-initio study, Journal of Magnetism and Magnetic Materials, Vol. 406, pp. 8-14, May 2016
+      Publisher : Journal of Magnetism and Magnetic Materials
+      URL       : https://www.amrita.edu/publication/magnetism-in-zigzag-and-armchair-cuo-nanotubes-ab-initio-study/
+
+  [44] NH3 and PH3 adsorption through single walled ZnS nanotube: First principle insight
+      Citation  : M. S. Khan, A. Srivastava, R. Chaurasiya, M. S. Khan, and P. Dua. "NH3 and PH3 adsorption through single walled ZnS nanotube: First principle insight." Chemical Physics Letters Vol. 636 pp. 103-109 September 2015
+      Publisher : Chemical Physics Letters
+      URL       : https://www.amrita.edu/publication/nh3-and-ph3-adsorption-through-single-walled-zns-nanotube-first-principle-insight/
+
+  [45] Structural and Electronic Properties of CdS Nanoparticles
+      Citation  : R. Chaurasiya, A. Srivastava, R. Kurchania, A. Anshul, and S. S. Amritphale. "Structural and Electronic Properties of CdS Nanoparticles." Advanced Science Letters Vol. 2, pp. 2841-2844 September 2015.
+      Publisher : Advanced Science Letters
+      URL       : https://www.amrita.edu/publication/structural-and-electronic-properties-of-cds-nanoparticles/
+
+  [46] Structural Electronic and Elastic Properties of ZnX (X= O, S and Se) Linear Nanowire: First Principles Study
+      Citation  : R. Chaurasiya, M. S. Khan, and A. Srivastava. "Structural Electronic and Elastic Properties of ZnX (X= O, S and Se) Linear Nanowire: First Principles Study." Advanced Science Letters Vol. 21, pp. 2744-2749 September 2015.
+      Publisher : Advanced Science Letters
+      URL       : https://www.amrita.edu/publication/structural-electronic-and-elastic-properties-of-znx-x-o-s-and-se-linear-nanowire-first-principles-study/
+
+  [47] Shape dependent structural stability, electronic and optical properties of CdO nanowire
+      Citation  : R. Chaurasiya, M. S. Khan, and A. Srivastava. "Shape dependent structural stability, electronic and optical properties of CdO nanowire." 2015 IEEE International Symposium on Nanoelectronic and Information Systems (iNIS), IEEE, pp. 252-256, December 2015
+      Publisher : IEEE International Symposium on Nanoelectronic and Information Systems, IEEE
+      URL       : https://www.amrita.edu/publication/shape-dependent-structural-stability-electronic-and-optical-properties-of-cdo-nanowire/
+
+  [48] Lead-Free Cs2BB′X6 (B:Ag/Au/Cu, B′:Bi/Sb/Tl, and X:Br/Cl/I) Double Perovskites and Their Potential in Energy Conversion Applications
+      Citation  : A. J. Kale, R. Chaurasiya, and A. Dixit. "Lead-Free Cs2BB′X6 (B:Ag/Au/Cu, B′:Bi/Sb/Tl, and X:Br/Cl/I) Double Perovskites and Their Potential in Energy Conversion Applications." ACS Applied Energy Materials Vol. 5, 9, pp. 10427-10445 August 2022
+      Publisher : ACS Applied Energy Materials
+      URL       : https://www.amrita.edu/publication/lead-free-cs2bbx6-bag-au-cu-bbi-sb-tl-and-xbr-cl-i-double-perovskites-and-their-potential-in-energy-conversion-applications/
+
+──────────────────────────────────────────────────────────────────────
+  TEXT BOOKS AUTHORED
+──────────────────────────────────────────────────────────────────────
+Awards/Achievements/Fellowships
+Best Research Award in ARISE program (2024)held at Amrita Vishwa Vidyapeetham Chennai campus
+Qualified GATE Exam (2012, 2014, 2016) in Electronics and Communication Engineering.
+Qualified UGC-NET Exam in Electronic science
+Awarded TEEP Fellowship by Ministry of Education Taiwan
+Awarded MOST Fellowship by Ministry of Science and Technology Taiwan for Post Doctoral.
+
+
+──────────────────────────────────────────────────────────────────────
+  ACHIEVEMENTS & AWARDS
+──────────────────────────────────────────────────────────────────────
+Teaching
+Basic Electrical and Electronics Engineering
+Electronic Devices and Circuits
+Solid State Devices
+Analog Electronics
+CMOS Digital Integrated Circuits
+
+
+
+══════════════════════════════════════════════════════════════════════

@@ -1,0 +1,102 @@
+══════════════════════════════════════════════════════════════════════
+  DR. K. ASHWINI
+══════════════════════════════════════════════════════════════════════
+  Assistant Professor, Computer Science Engineering, School of Computing, Chennai
+
+  Email      : k_ashwini@ch.amrita.edu
+  Profile    : https://www.amrita.edu/faculty/dr-k-ashwini/
+  Photo      : https://webfiles.amrita.edu/2023/05/L0yebwB4-ashwini.jpg
+
+  Qualification     : Ph.D
+  Research Interests: Compressive Sensing, IoT, Machine Learning, Steganography
+
+
+──────────────────────────────────────────────────────────────────────
+  BIOGRAPHY
+──────────────────────────────────────────────────────────────────────
+Bio Dr. K. Ashwini currently serves as the Assistant Professor, in the Department of Computer Science and Engineering, Amrita School of Computing, Amrita Vishwa Vidyapeetham, Chennai. Dr. K. Ashwini, has 2 years of teaching experience and 5 years of research experience. She earned her PhD degree in Compressive sensing (Image compression and encryption) under the faculty of information and communication engineering, Anna University, Chennai. Her core research areas include Image compression, Image encryption, Stegnography, IOT and machine learning. She has guided many UG and PG projects in various domains. She is also a reviewer for Journal of Engineering Science and Technology, Taylor university. She is a life time member of IAENG and IETE professional bodies. Professional Appointments 2 years of teaching experience and in reputed Engineering Colleges/ University Certification Courses Completed Name of the Course Organization Programming for everybody (Getting Started with Python) Coursera EDA tool for circuit design, simulation, analysis and PCB design SWAYAM (Spoken Tutorial) Technology Enabled Learning & Life-Long Self Learning NITTTR Student Assessment and Evaluation NITTTR CCNA Module 1 and 2 CISCO Embedded systems VI Microsytems Major Research Interests Signal processing Computer Vision Stegnography Machine Learning IOT
+
+
+──────────────────────────────────────────────────────────────────────
+  QUALIFICATIONS
+──────────────────────────────────────────────────────────────────────
+Education
+Degree
+Specialization
+Year of Graduation
+Institution
+Ph. D.
+Information and Communication Engineering
+2020
+Sri Siva Subramaniya Nadar College of Engineering, Anna University
+M. E.
+Communication Systems
+2013
+Sri Siva Subramaniya Nadar College of Engineering
+B. E.
+Electronics and Communication Engineering
+2010
+RMK Engineering College
+
+
+──────────────────────────────────────────────────────────────────────
+  EXPERIENCE
+──────────────────────────────────────────────────────────────────────
+Experience
+Organization
+Designation
+Years
+Amrita School of Computing, Amrita Vishwa Vidyapeetham, Chennai
+Assistant Professor
+August 2022 – Till date
+Sri Venkateswara college of Engineering, Sripermbudur
+Assistant Professor
+1.8
+SSN College of Engineering, Kalavakkam
+Junior Research Fellow
+1.2
+SSN College of Engineering, Kalavakkam
+Research Fellow
+3.3
+
+
+──────────────────────────────────────────────────────────────────────
+  JOURNAL ARTICLES  (4 total)
+──────────────────────────────────────────────────────────────────────
+
+  [1] Compressive Sensing Based Recognition of Human Upper Limb Motions with Kinect Skeletal data
+      Citation  : K. Ashwini and R. Amutha, “Compressive Sensing Based Recognition of Human Upper Limb Motions with Kinect Skeletal data,” Multimedia tools and applications, pp. 10839-10857, Vol. 80 (7), Jan 2021.
+      Publisher : Springer
+      URL       : https://www.amrita.edu/publication/compressive-sensing-based-recognition-of-human-upper-limb-motions-with-kinect-skeletal-data/
+
+  [2] Sparse based image fusion using Compact Sub-dictionaries
+      Citation  : K. Ashwini and R. Amutha, “Sparse based image fusion using Compact Sub-dictionaries”, Journal of Engineering Science and Technology, pp. 1231 - 1247, Vol. 14(3), June 2019.
+      URL       : https://www.amrita.edu/publication/sparse-based-image-fusion-using-compact-sub-dictionaries/
+
+  [3] Fast and secured cloud assisted recovery scheme for compressively sensed signals using new chaotic system
+      Citation  : K. Ashwini and R. Amutha, "Fast and secured cloud assisted recovery scheme for compressively sensed signals using new chaotic system," Multimedia Tools and Applications, pp.31581-31606, Vol. 77(24), Dec 2018.
+      Publisher : Springer
+      URL       : https://www.amrita.edu/publication/fast-and-secured-cloud-assisted-recovery-scheme-for-compressively-sensed-signals-using-new-chaotic-system/
+
+  [4] Compressive sensing based simultaneous fusion and compression of multi-focus images using learned dictionary
+      Citation  : K. Ashwini and R. Amutha, "Compressive sensing based simultaneous fusion and compression of multi-focus images using learned dictionary," Multimedia Tools and Applications, pp. 25889- 25904, Vol. 77(19), Oct 2018.
+      Publisher : Springer
+      URL       : https://www.amrita.edu/publication/compressive-sensing-based-simultaneous-fusion-and-compression-of-multi-focus-images-using-learned-dictionary/
+
+──────────────────────────────────────────────────────────────────────
+  TEXT BOOKS AUTHORED
+──────────────────────────────────────────────────────────────────────
+Courses Taught
+Business Analytics
+Design and analysis of algorithms
+Computer Networks
+Digital Electronics
+Electromagnetic fields and Waves
+Control System Engineering
+Wireless Communication
+Signals and Systems
+
+
+
+
+══════════════════════════════════════════════════════════════════════

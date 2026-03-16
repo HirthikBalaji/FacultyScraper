@@ -1,0 +1,82 @@
+══════════════════════════════════════════════════════════════════════
+  DR. S. UDHAYA KUMAR
+══════════════════════════════════════════════════════════════════════
+  Associate Professor, Department of Computer Science and Engineering,School of Computing, Chennai | Program Chair, Department of Computer Science and Engineering,School of Computing, Chennai
+
+  Email      : s_udhayakumar@ch.amrita.edu<br> progheadcys@ch.amrita.edu
+  Profile    : https://www.amrita.edu/faculty/dr-s-udhayakumar/
+  Photo      : https://www.amrita.edu/wp-content/themes/amrita/images/avatar.jpg
+
+
+
+──────────────────────────────────────────────────────────────────────
+  BIOGRAPHY
+──────────────────────────────────────────────────────────────────────
+Bio Dr. S. Udhaya Kumar currently serves as Associate Professor & Program Chair in the Department of Computer Science and Engineering, Amrita School of Computing, Amrita Vishwa Vidyapeetham, Chennai Campus. He completed his Ph.D in the domain of Trusted Cloud Computing in 2017 at B.S.Abdur Rahman Crescent Institute of Science and Technology, Chennai and completed his Masters (M.E – Multimedia Technology (CSE)) at College of Engineering (CEG Main Campus), Anna University in 2003. He did his graduate (B.E Electronic and Communication Engineering) at R.M.K. Engineering College, University of Madras. He has around 20 years of experience in teaching and research. His research interest includes, Secure Cloud Computing, DevOps, and Data Analytics. He has been the Guest Faculty for Training the Staffs of Wipro Technologies and Verizon. Conducted workshops in various institutions in the domain of Cloud Computing, Cloud Security, DevOps and Cyber Forensics. He has published around 24 International Scopus Indexed research papers and more than 52 International Conference presentations across prestigious Universities of India. Has an h-index of 4, Reviewer for 4 Scopus indexed journals, and chaired 5 International conferences. He is presently the Member of the Board of Studies at Sri Manakula Vinayagar Engineering College, Pondicherry
+
+
+──────────────────────────────────────────────────────────────────────
+  QUALIFICATIONS
+──────────────────────────────────────────────────────────────────────
+Awards
+Awards & Achivements
+Certificate of Appreciation, in participating at the Second IDRBT Doctoral Colloquium, Institute for Development and Research in Banking Technology, Government of India, Hyderabad, Dec 2012. https://www.idrbt.ac.in//idc2.html and presenting my Doctoral research work titled “Trusted Computing Model with Adaptive Attestation to Assure Security in Infrastructure Cloud”
+Best Teacher Award in recognition of outstanding efforts and values added to the college achievement in the field of teaching-learning at Vel Tech and Dhaanish Ahmed College of Engineering.
+Best Paper Award for the paper “Cloud Integrated Route Optimization based on Pollution Intensity” at The International Conference on Knowledge Discovery and Computational Intelligence (ICKDCI 2017), April 2017.
+Best Paper Award for the paper “An Enhanced Firmware for Mobile Device Security Using e-SIM Technology” at The International Conference on Operating System Security, (ICOSS 2017) SASTRA University, Thanjavur, March 2017.
+Best Paper Award for the paper “Mobile Integrated Smart Irrigation Management and Monitoring System Using IoT”, 7th IEEE International Conference on Communication and Signal Processing, (ICCSP 2017), Aadhiparasakthi Engineering College, April 2017. (IEEE DOI: 10.1109/ICCSP.2017.8286792)
+Best Paper Award for the paper “Power Aware Zone Based Routing In A Pervasive Irrigation Management System”, International Conference On Computing Communication & Networking Technologies, 2012, SNS Engineering College, Coimbatore, DOI: 10.1109/ICCCNT.2012.6395953.
+
+
+──────────────────────────────────────────────────────────────────────
+  EXPERIENCE
+──────────────────────────────────────────────────────────────────────
+Academics
+Professional Interactions
+As Member of the Board of Studies at
+Sri Manakula Vinayagar Engineering College, Pondicherry (Since 2019 to till Date)
+Saveetha School of Engineering, SIMATS (2017)
+Key Note address
+at National conference in Saveetha School of Engineering, SIMAT (2019)
+Invited as Session Chair
+for International conferences at, VIT Chennai, Vel Tech, SIMATS, St.Peters University, RIT, and BSARIST
+
+
+──────────────────────────────────────────────────────────────────────
+  TEXT BOOKS AUTHORED
+──────────────────────────────────────────────────────────────────────
+Workshops
+Organized a One Day National Level Hands-on Workshop on “Android Mobile App Development” as convener and coordinator at Rajalakshmi Engineering College.
+Organized a Hands-on Workshop on “Networking Tools and Routers Configuration” as convener and coordinator at Rajalakshmi Engineering College.
+Organized a Hands-on Workshop on “Microsoft Azure” as coordinator at Saveetha School of Engineering.
+Organized a Hands-on Workshop on “Angular and React JavaScript” as coordinator at Saveetha School of Engineering.
+
+
+──────────────────────────────────────────────────────────────────────
+  ACHIEVEMENTS & AWARDS
+──────────────────────────────────────────────────────────────────────
+Courses Taught
+Cloud Computing and Big Data Analytics
+Cyber Forensics
+Cryptography and Network Security
+Web Technology
+DevOps
+Multimedia Technology
+Computer Networks
+Mobile App Development for Android
+Mobile Computing
+Artificial Intelligence
+
+
+──────────────────────────────────────────────────────────────────────
+  CONFERENCES ORGANIZED
+──────────────────────────────────────────────────────────────────────
+Resource Person
+Conducted One Day Hand-on Workshop as Resource Person
+Demystifying Micro Services and Introduction on Virtualization, Dockers and Kubernetes
+, at SRM Institute of Science and Technology, Vadapalani Campus, August 2019
+Cloud Computing and AWS,
+at C. Abdul Hakeem College of Engineering & Technology, 2017
+
+
+══════════════════════════════════════════════════════════════════════

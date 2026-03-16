@@ -1,0 +1,98 @@
+══════════════════════════════════════════════════════════════════════
+  NIVETHITHA V.
+══════════════════════════════════════════════════════════════════════
+  Assistant Professor (OC), Department of Computer Science and Engineering, School of Computing, Amrita Vishwa Vidyapeetham, Chennai
+
+  Email      : v_nivethitha@ch.amrita.edu
+  Profile    : https://www.amrita.edu/faculty/nivethitha-v/
+  Photo      : https://webfiles.amrita.edu/2023/03/j1x8lq5b-nivethitha.jpg
+
+  Qualification     : BE, M.E
+  Research Interests: Optical Communication, Machine Learning, Photonics
+
+
+──────────────────────────────────────────────────────────────────────
+  BIOGRAPHY
+──────────────────────────────────────────────────────────────────────
+Bio Nivethitha V currently serves as the Assistant Professor on Contract, in the Department of Computer Science and Engineering, School of Computing, Amrita Vishwa Vidyapeetham, Chennai. She pursuing her Doctoral Research at VIT Chennai Campus, Master’s Degree (M.E-CS) from Anna University, and Bachelor’s degree (B.E-ECE) from Anna University, Coimbatore. She has served in different reputed academic institutes for more than 10 years and she has participated and organized a number of STTP’s & Workshops. She has filed 1 Patent and 5 Publications in Journals and various Int./National, Conferences. She holds online certification in Reinforcement Learning, AI for Everyone, Smart Mobile Communications, IoT courses from NPTEL & Coursera streams. She is an active researcher in the field of Optical Communication in 5G and Machine Learning. Professional Appointments: 10 years of teaching experience in reputed engineering colleges/ University. Certification Courses Completed Diploma in .NET Framework Course NIIT Embedded System Accel IT Academy
+
+
+──────────────────────────────────────────────────────────────────────
+  QUALIFICATIONS
+──────────────────────────────────────────────────────────────────────
+Education
+Degree
+Specialization
+Year of Graduation
+Institution
+PhD Pursuing
+Optical Communication
+2019
+VIT University Chennai
+ME
+Communication System
+2015
+Loyola Institute of Technology, Chennai
+BE
+Electrical and Electronics Engineering
+2011
+Dr.Mahalingam College of Engineering & Technology
+
+
+──────────────────────────────────────────────────────────────────────
+  EXPERIENCE
+──────────────────────────────────────────────────────────────────────
+Experience
+15/4/2022
+21/2/2023
+Asst. Prof., Cyber Security and Digital Forensics, SCSE, VIT University, Bhopal Campus
+10/1/2020
+22/3/2022
+Asst. Prof., SENSE, VIT University, Chennai Campus
+15/5/2015
+30/11/2016
+Asst. Prof., ECE, Loyola Institute of Tech., Chennai
+06/6/ 2011
+14/08/2013
+Lecturer, ECE, Loyola Institute of Tech., Chennai
+9/1/2017
+3/1/2020
+Corporate Manager, IT Sector, HDFC, Chennai
+
+
+──────────────────────────────────────────────────────────────────────
+  JOURNAL ARTICLES  (4 total)
+──────────────────────────────────────────────────────────────────────
+
+  [1] Intensification and Interpretation of Performance in 5G adopting Millimeter Wave: A Survey & Future Research Direction
+      Citation  : Nivethitha.V, Dr.Sivasubramanian A –“Intensification and Interpretation of Performance in 5G adopting Millimeter Wave: A Survey & Future Research Direction” International Arab Journal of Information Technology, will be published in Volume 20, No. 4, July 2023.
+      URL       : https://www.amrita.edu/publication/intensification-and-interpretation-of-performance-in-5g-adopting-millimeter-wave-a-survey-future-research-direction/
+
+  [2] Design a Demultiplexer using photonic crystal ring resonator with high quality factor and less footprint for DWDM Application
+      Citation  : Nivethitha.V, Dr.Sivasubramanian A –“Design a Demultiplexer using photonic crystal ring resonator with high quality factor and less footprint for DWDM Application”Optical and Quantum Electronics, Springer, SCIE, Vol. 54, Issue 8, Aug 2022
+      Publisher : Springer
+      URL       : https://www.amrita.edu/publication/design-a-demultiplexer-using-photonic-crystal-ring-resonator-with-high-quality-factor-and-less-footprint-for-dwdm-application/
+
+  [3] Design and Performance Analysis of Ring Resonator based on the Different Coupling Length
+      Citation  : Nivethitha.V, Dr.Sivasubramanian A–“ Design and Performance Analysis of Ring Resonator based on the Different Coupling Length” Virtual international conference on futuristiccommunication and network technologies, (VICFCNT-2021), December 10-11, 2021
+      URL       : https://www.amrita.edu/publication/design-and-performance-analysis-of-ring-resonator-based-on-the-different-coupling-length/
+
+  [4] Real Time Sectionalization of Enhanced Sharpness Video using FPGA
+      Citation  : Nivethitha.V, M.Bhavithra – “Real Time Sectionalization of Enhanced Sharpness Video using FPGA” Published in Elysium Journal of Engineering Research and Management, Volume 3, Issue 4, Page No. 23 - 26, August-2016. ISSN: 2347-4408
+      URL       : https://www.amrita.edu/publication/real-time-sectionalization-of-enhanced-sharpness-video-using-fpga/
+
+──────────────────────────────────────────────────────────────────────
+  TEXT BOOKS AUTHORED
+──────────────────────────────────────────────────────────────────────
+Courses Taught
+Digital Logic
+Cyber Fraud Management
+Computer Architecture
+Digital electronics
+Human Computer Interaction
+Electronics circuit
+
+
+
+
+══════════════════════════════════════════════════════════════════════

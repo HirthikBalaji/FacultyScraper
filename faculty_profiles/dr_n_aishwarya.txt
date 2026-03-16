@@ -1,0 +1,99 @@
+══════════════════════════════════════════════════════════════════════
+  DR. N. AISHWARYA
+══════════════════════════════════════════════════════════════════════
+  Assistant Professor (Sr. Gr.), Department of Electronics and Communication Engineering, School of Engineering, Chennai
+
+  Email      : n_aishwarya@ch.amrita.edu
+  Profile    : https://www.amrita.edu/faculty/dr-n-aishwarya/
+  Photo      : https://webfiles.amrita.edu/2026/03/dr-aishwarya-n-assistant-professor-ece-chennai.webp
+
+  Qualification     : M.E, Ph.D
+  Research Interests: Signal and Image Processing, Machine Learning, Deep Learning, Sparse representation
+
+
+──────────────────────────────────────────────────────────────────────
+  BIOGRAPHY
+──────────────────────────────────────────────────────────────────────
+Bio Dr. Aishwarya N, currently serves as an Assistant Professor (Sl. Gr) in the Department of Electronics and Communication Engineering, Amrita School of Engineering, Amrita Vishwa Vidyapeetham, Chennai campus. Dr. Aishwarya N is the Program Chair of Computer and Communication Engineering and an Assistant Professor (Selection Grade) in the Department of Electronics and Communication Engineering at the Chennai Campus. She earned her B.E. in Electronics and Communication Engineering and M.E. in Communication Systems, both with first-class distinction and a university rank at the postgraduate level. She completed her doctoral degree at Anna University, Chennai. With around 13 years of experience in teaching and research, Dr. Aishwarya has authored over 35 research papers in reputed international journals and conferences. She has also contributed book chapters to the Springer book series, which have garnered significant attention from researchers worldwide. In addition, she has completed several certification courses from NPTEL, Coursera, Udemy, and Great Learning, focusing on image processing with deep learning. Dr. Aishwarya’s research interests include applied artificial intelligence and signal processing for healthcare, agriculture, and aquaculture. She works on deep learning, computer vision and sensor analytics with an emphasis on lightweight models and edge AI deployment. She is an active reviewer for journals such as Infrared Physics and Technology, Biomedical Signal Processing and Control, Scientific Reports, and Signal, Image and Video Processing. She is also a life member of various professional bodies, including the Indian Society of Technical Education (ISTE).
+
+
+──────────────────────────────────────────────────────────────────────
+  QUALIFICATIONS
+──────────────────────────────────────────────────────────────────────
+Academic Qualifications
+Ph.D., Anna University, December 2019
+Dissertation:
+Performance Analysis of Dictionary Learning Techniques for Sparse Representation Based Image Fusion
+2013 : M.E., Communication Systems
+SSN College of Engineering, Affiliated to Anna University
+,
+University Rank Holder-10
+th
+place
+2010 : B.E., ECE
+R.M.K Engineering College, Affiliated to Anna University
+First Class with Distinction Department Rank Holder-3
+rd
+place
+2007 : Diploma in ECE
+Sri Durga Devi Polytechnic College, DOTE
+First Class with Distinction State Rank Holder-13
+th
+place
+
+
+──────────────────────────────────────────────────────────────────────
+  EXPERIENCE
+──────────────────────────────────────────────────────────────────────
+Academic Experience
+Assistant Professor (Senior Grade)
+at Amrita Vishwa Vidyapeetham, Amrita School of Engineering, Chennai June 2021-Present
+Assistant Professor
+at R.M.K College of Engineering and Technology June 2018-May 2021
+Assistant Professor
+at St. Joseph’s Institute of Technology July 2013-March 2015
+
+
+──────────────────────────────────────────────────────────────────────
+  JOURNAL ARTICLES  (1 total)
+──────────────────────────────────────────────────────────────────────
+
+  [1] Smart farming for detection and identification of tomato plant diseases using light weight deep neural network
+      Citation  : Aishwarya N, Praveena NG, Priyanka S and Pramod J, “Smart farming for detection and identification of tomato plant diseases using light weight deep neural network”, Springer-Multimedia tools and applications, November 2022, pp. 1-12, (SCIE, Impact Factor: 3.6).
+      Publisher : Springer
+      URL       : https://www.amrita.edu/publication/smart-farming-for-detection-and-identification-of-tomato-plant-diseases-using-light-weight-deep-neural-network/
+
+──────────────────────────────────────────────────────────────────────
+  BOOKS  (1 total)
+──────────────────────────────────────────────────────────────────────
+
+  [1] Adaptive dictionary-based fusion of multi-modal images for health care applications
+      Citation  : Aishwarya N, Bennila Thangammal C and Gladis Pushparathi, “Adaptive dictionary-based fusion of multi-modal images for health care applications”, The Internet of Medical Things: Enabling technologies and emerging applications, IET Digital Library, Book
+      Publisher : IET Digital Library
+      URL       : https://www.amrita.edu/publication/adaptive-dictionary-based-fusion-of-multi-modal-images-for-health-care-applications/
+
+──────────────────────────────────────────────────────────────────────
+  TEXT BOOKS AUTHORED
+──────────────────────────────────────────────────────────────────────
+Workshop Organized
+Organized a Hands-on workshop “Deep Dive into Image Processing using Python” in Amrita School of Engineering (Guest Speaker Dr. Karthik Seemakurthy-University of Lincoln, UK)
+
+
+──────────────────────────────────────────────────────────────────────
+  ACHIEVEMENTS & AWARDS
+──────────────────────────────────────────────────────────────────────
+Teaching
+Major Courses Taught
+Signals and Systems
+Digital Electronics
+Digital Signal Processing
+Image Processing
+Multi rate Signal Processing
+Machine Learning
+Deep Learning
+Pattern recognition
+Analog circuits
+
+
+
+══════════════════════════════════════════════════════════════════════

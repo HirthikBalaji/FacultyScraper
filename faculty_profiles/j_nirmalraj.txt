@@ -1,0 +1,115 @@
+══════════════════════════════════════════════════════════════════════
+  J. NIRMALRAJ
+══════════════════════════════════════════════════════════════════════
+  Assistant Professor (OC), Department of Computer Science and Engineering, School of Computing, Chennai
+
+  Profile    : https://www.amrita.edu/faculty/j-nirmalraj/
+  Photo      : https://webfiles.amrita.edu/2025/06/nirmalraj-j-assistant-professor-oc-dept-cs-computing-chennai.jpg
+
+  Qualification     : B.E., M.E.
+  Research Interests: Artificial Intelligence & Data Science , Process Optimization, Cyber Security in IoT
+
+
+──────────────────────────────────────────────────────────────────────
+  BIOGRAPHY
+──────────────────────────────────────────────────────────────────────
+Bio J. Nirmalraj currently serves as Assistant Professor in the Department of Computer Science Engineering, Amrita School of Computing ,Amrita Vishwa Vidyapeetham,Chennai Campus. He has extensive teaching and academic leadership experience, having served in various roles including Academic In-Charge at Maharishi Vidya Mandir and Assistant Professor in the at Jawahar Engineering College and Sri Ram Engineering College. He has also contributed to educational entrepreneurship through Roshen Academy for Excellence, focusing on computer science and mathematics education. His research interests include artificial intelligence, data science, computer science applications, industrial engineering, and environmental science, particularly in the areas of Cyber security and Optimization. Mr. Nirmalraj has published research articles in peer-reviewed journals and presented at several international and national conferences. He has been actively involved in coordinating quality improvement programs, developing academic tools, and supporting both academic and non-academic student activities.
+
+
+──────────────────────────────────────────────────────────────────────
+  QUALIFICATIONS
+──────────────────────────────────────────────────────────────────────
+Academic Qualifications
+2025– Till Date
+(Ph.D.)
+Amrita Vishwa Vidyapeetham,Chennai
+Research Title:
+AI driven Intrusion Detection System in IoT Environment.
+2007 – 2010
+M. E. Quality Engineering & Management)
+CEG Campus, Anna University,Chennai
+2001 – 2005
+B.E (Computer Science & Engineering)
+Sriram Engineering College,Chennai.
+
+
+──────────────────────────────────────────────────────────────────────
+  EXPERIENCE
+──────────────────────────────────────────────────────────────────────
+Professional Appointments
+June 2025 to Present
+Assistant Professor(OC),
+Amrita School of Computing, Chennai Campus
+June 2024 – May 2025
+Associate Professor
+Chennai Institute of Technology,Chennai
+July 2022 – June 2024
+Academic In-Charge
+Maharishi Vidya Mandir,Chennai
+September 2018 – July 2022
+Entrepreneur
+Roshen Academy for Excellence,Chennai
+April 2012 – August 2018
+Assistant Professor
+Jawahar Engineering College,Chennai
+February 2008 – April 2012
+Lecturer
+Sriram Engineering College,Chennai
+June 2006 – February 2008
+Programmer
+Unichem Consultancy Pvt. Ltd,Chennai
+June 2005 – June 2006
+Trainee cum Programmer
+Sri Kalki Multimedia Pvt. Ltd.,Chennai
+
+
+──────────────────────────────────────────────────────────────────────
+  JOURNAL ARTICLES  (1 total)
+──────────────────────────────────────────────────────────────────────
+
+  [1] Airline Emission Forecast Through Empirical Analysis of Its Contributing Factors
+      Citation  : J. Nirmalraj, P. Malliga, Airline Emission Forecast Through Empirical Analysis of Its Contributing Factors, International Journal of Environmental Science and Development, EJournal Publishing, 2011, https://doi.org/10.7763/ijesd.2011.v2.89
+      Publisher : EJournal Publishing
+      URL       : https://www.amrita.edu/publication/airline-emission-forecast-through-empirical-analysis-of-its-contributing-factors/
+
+──────────────────────────────────────────────────────────────────────
+  TEXT BOOKS AUTHORED
+──────────────────────────────────────────────────────────────────────
+Technical Skills
+Programming: VB, MS-Access,Java,C++,C.
+Web Development: PHP,CSS
+Data Analysis using Tableau
+
+
+──────────────────────────────────────────────────────────────────────
+  ACHIEVEMENTS & AWARDS
+──────────────────────────────────────────────────────────────────────
+Courses Taught
+Operating System
+Java Programming
+Database Management System
+Object Oriented Programming Language
+Operational Research
+Machine Learning
+Deep Learning
+
+
+──────────────────────────────────────────────────────────────────────
+  CONFERENCES ORGANIZED
+──────────────────────────────────────────────────────────────────────
+Workshops / Training Programs Attended
+National Workshop on Software Quality Engineering at SRM University in association with SPIN Chennai in December 2009.
+National Seminar on Emerging Trends in Wireless Technologies at Sriram Engineering College, sponsored by Science City Chennai, in March 2010.
+2nd Indian Youth Science Congress at SRM University in June 2010.
+Deep Drive Faculty Enablement Program by Infosys Technologies Limited at Mahindra City DC in February 2011.
+FDP on Data Warehousing & Data Mining, organized by the Centre for Faculty Development, Anna University, in May 2011.
+National Seminar on Ozone Depletion and Global Warming at Prathyusha Institution of Technology and Management, sponsored by CSIR, in November 2011.
+ISTE Workshop on Writing Effective Conference Papers, organized by the National Mission on Education through ICT (MHRD, Govt. of India) and conducted by IIT Bombay at Anna University in February 2012.
+Cyber Safety and Security workshop conducted online by CBSE in March 2024.
+AI for ALL (Basic & Advanced) workshop conducted online by CBSE in March 2024.
+Cyber Club workshop conducted online by CBSE in March 2024.
+FDP on Generative AI by Imarticus in association with SkillIndia & NSDC in June 2024.
+FDP on Innovation Ambassador Training – Advanced Level, organized by MoE’s Innovation Cell & AICTE in May 2025.
+
+
+══════════════════════════════════════════════════════════════════════

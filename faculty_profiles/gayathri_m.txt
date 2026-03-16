@@ -1,0 +1,94 @@
+══════════════════════════════════════════════════════════════════════
+  GAYATHRI M.
+══════════════════════════════════════════════════════════════════════
+  Assistant Professor, Department of Electronics and Communication Engineering, Amrita School of Engineering, Chennai
+
+  Email      : m_gayathri@ch.amrita.edu
+  Profile    : https://www.amrita.edu/faculty/gayathri-m/
+  Scopus     : https://www.scopus.com/authid/detail.uri?authorId=57214302830
+  Photo      : https://www.amrita.edu/wp-content/themes/amrita/images/avatar.jpg
+
+  Qualification     : BE, M.E
+
+
+──────────────────────────────────────────────────────────────────────
+  BIOGRAPHY
+──────────────────────────────────────────────────────────────────────
+Bio Dr. Gayathri M currently serves as an Assistant Professor in the Department of Electronics and Communication Engineering at Amrita School of Engineering, Amrita Vishwa Vidyapeetham, Chennai Campus. She completed her Bachelor’s degree in Electronics and Instrumentation Engineering with First Class with Distinction, followed by a Master’s degree in Applied Electronics with First Class. She earned her Doctoral degree in Electronics and Communication Engineering from SRM Institute of Science and Technology in 2023, where she pursued full-time research. Dr. Gayathri M has more than five years of teaching experience and three years of full-time research experience. Her doctoral research focused on secure routing protocols and trust-based authentication schemes for Vehicular Ad Hoc Networks (VANETs). She has published research articles in SCI and Scopus indexed journals, contributed book chapters, and presented papers at several national and international conferences. Her research interests include Vehicular Ad Hoc Networks, Internet of Things, Wireless Sensor Networks, Advanced Driver Assistance Systems, Machine Learning, and Intelligent Transportation Systems. She is currently involved in research related to vehicle platooning, edge-based systems, and autonomous traffic solutions.
+
+
+──────────────────────────────────────────────────────────────────────
+  QUALIFICATIONS
+──────────────────────────────────────────────────────────────────────
+Academic Qualifications
+Ph.D. in Electronics and Communication Engineering
+,
+SRM Institute of Science and Technology, 2023
+M.E. in Applied Electronics
+,
+St. Peter’s University, 2014 – First Class
+B.E. in Electronics and Instrumentation Engineering
+,
+Adhiyamaan College of Engineering (Autonomous), Hosur, 2011 – First Class with Distinction
+
+
+──────────────────────────────────────────────────────────────────────
+  EXPERIENCE
+──────────────────────────────────────────────────────────────────────
+Academic Experience
+December 2020 to June 2024
+Full-Time Research Scholar, SRM Institute of Science and Technology,Chennai
+June 2019 to December 2020.
+Assistant professor in Jaya Engineering College, Thiruninravur
+January 2017 to June 2017.
+Assistant professor in Arignar Anna Institute of Science and Technology
+July 2014 to December 2016.
+Assistant professor in Jaya College of Engineeringand Technology, Thiruninravur
+
+
+──────────────────────────────────────────────────────────────────────
+  JOURNAL ARTICLES  (4 total)
+──────────────────────────────────────────────────────────────────────
+
+  [1] Design of CSKAS-VANET model for stable clustering and authentication scheme using RBMA and signcryption
+      Citation  : Gayathri M and Gomathy C (2024) Design of CSKAS-VANET model for stable clustering and authentication scheme using RBMA and signcryption. Front. Comput. Sci. 6:1384515
+      Publisher : Front. Comput. Sci.
+      URL       : https://www.amrita.edu/publication/design-of-cskas-vanet-model-for-stable-clustering-and-authentication-scheme-using-rbma-and-signcryption/
+
+  [2] The social media sentiment analysis framework: deep learning for sentiment analysis on social media
+      Citation  : Rangarajan, P. K., Gurusamy, B. M., Muthurasu, G., Mohan, R., Pallavi,G.,Vijayakumar, S., & Altalbe, A. (2024). The social media sentiment analysis framework: deep learning for sentiment analysis on social media. International Journal of Electrical and Computer Engineering (IJECE), 14(3), 1-1x
+      Publisher : International Journal of Electrical and Computer Engineering (IJECE)
+      URL       : https://www.amrita.edu/publication/the-social-media-sentiment-analysis-framework-deep-learning-for-sentiment-analysis-on-social-media/
+
+  [3] AI-TASFIS: An Approach to Secure Vehicle-to-Vehicle Communication
+      Citation  : Gayathri, M., & Gomathy, C. (2022). AI-TASFIS: An Approach to Secure Vehicle-to-Vehicle Communication. Applied Artificial Intelligence, 36(1).
+      Publisher : Applied Artificial Intelligence
+      URL       : https://www.amrita.edu/publication/ai-tasfis-an-approach-to-secure-vehicle-to-vehicle-communication/
+
+  [4] A deep survey on types of cyber-attacks in VANET
+      Citation  : 7.	Gayathri, M., & Gomathy, C. (2021). A deep survey on types of cyber-attacks in VANET. Journal of Critical Review, 8(01), 1029-1039
+      URL       : https://www.amrita.edu/publication/a-deep-survey-on-types-of-cyber-attacks-in-vanet/
+
+──────────────────────────────────────────────────────────────────────
+  TEXT BOOKS AUTHORED
+──────────────────────────────────────────────────────────────────────
+Major Courses Thought
+Cryptography and Network Security
+Embedded System
+Industrial Instrumentation
+Medical Electronics
+Transducers
+Soft Computing
+Wireless Communication
+
+
+──────────────────────────────────────────────────────────────────────
+  ACHIEVEMENTS & AWARDS
+──────────────────────────────────────────────────────────────────────
+Literary Copyright/Patent
+Literary work entitled “An Overview of Wireless Networks, Security Mechanisms and Research Challenges in VANET” with a diary number 10124/2022-CO/L and RoC Number L-117472/2022 have been granted a Literary Copyright by Government of India.
+Patent work titled “Secure Energy Oriented Multi-Objective Optimization Technique for WSN” with an application number 202341049110 in the field of communication provided by the office of the controller General of Patents, Design and Trade marks.
+
+
+
+══════════════════════════════════════════════════════════════════════

@@ -1,0 +1,127 @@
+══════════════════════════════════════════════════════════════════════
+  DR. A. K. HEMNATH
+══════════════════════════════════════════════════════════════════════
+  Assistant Professor, Department of Mechanical Engineering, Amrita School of Engineering, Chennai
+
+  Profile    : https://www.amrita.edu/faculty/hemnath/
+  Scopus     : https://www.scopus.com/authid/detail.uri?authorId=57203996981
+  Photo      : https://webfiles.amrita.edu/2024/10/dr-hemnath-amrita-faculty-image.jpg
+
+  Qualification     : BE, M.E, Ph.D
+  Research Interests: Additive Manufacturing, Advanced manufacturing technology, Finite element modelling and simulation
+
+
+──────────────────────────────────────────────────────────────────────
+  BIOGRAPHY
+──────────────────────────────────────────────────────────────────────
+Bio Dr. A. K. Hemnath currently serves as an assistant professor in the Department of Mechanical Engineering, Amrita School of Engineering, Amrita Vishwa Vidyapeetham, Chennai Campus.
+
+
+──────────────────────────────────────────────────────────────────────
+  QUALIFICATIONS
+──────────────────────────────────────────────────────────────────────
+Education
+2023: Ph.D. (Mechanical Design and Manufacturing)
+: Indian Institute of Information Technology, Design and Manufacturing, Kancheepuram, Chennai.
+2015 – 2023: Ph.D. (Mechanical Design and Manufacturing)
+: Indian Institute of Information Technology, Design and Manufacturing, Kancheepuram, Chennai.
+2013 – 2015: M. E (Computer Integrated Manufacturing)
+: College of Engineering Guindy, Anna University.
+2009
+–
+2013
+:
+B. E
+(Manufacturing Engineering)
+: College of Engineering Guindy, Anna University.
+
+
+──────────────────────────────────────────────────────────────────────
+  EXPERIENCE
+──────────────────────────────────────────────────────────────────────
+Professional Appointments
+May. 2022 – July 2023
+Faculty Associate, Amrita School of Engineering, Chennai Campus
+July 2023 – till date
+Assistant Professor, Amrita School of Engineering, Chennai Campus
+
+
+──────────────────────────────────────────────────────────────────────
+  JOURNAL ARTICLES  (4 total)
+──────────────────────────────────────────────────────────────────────
+
+  [1] Femtosecond Laser-Based Additive Manufacturing: Current Status and Perspectives
+      Citation  : Kaligar, A.B.; Kumar, H.A.; Ali, A.; Abuzaid, W.; Egilmez, M.; Alkhader, M.; Abed, F.; Alnaser, A.S. Femtosecond Laser-Based Additive Manufacturing: Current Status and Perspectives. Quantum Beam Sci. 2022, 6, 5.
+      Publisher : Quantum Beam Sci.
+      URL       : https://www.amrita.edu/publication/femtosecond-laser-based-additive-manufacturing-current-status-and-perspectives/
+
+  [2] Faster temperature prediction in the powder bed fusion process through the development of a surrogate model.
+      Citation  : Kumar, H. A., Kumaraguru, S., Paul, C. P., & Bindra, K. S. (2021). Faster temperature prediction in the powder bed fusion process through the development of a surrogate model. Optics & Laser Technology, 141, 107122.
+      Publisher : Optics & Laser Technology
+      URL       : https://www.amrita.edu/publication/faster-temperature-prediction-in-the-powder-bed-fusion-process-through-the-development-of-a-surrogate-model/
+
+  [3] Distortion in Metal Additive Manufactured Parts
+      Citation  : Kumar, H. A., & Kumaraguru, S. (2019). Distortion in Metal Additive Manufactured Parts. In 3D Printing and Additive Manufacturing Technologies (pp. 281-295). Springer, Singapore.
+      Publisher : Springer
+      URL       : https://www.amrita.edu/publication/distortion-in-metal-additive-manufactured-parts/
+
+  [4] Data-Driven Prediction Of Distortion In Inconel 625 Lattice Structures Fabricated Using Powder Bed Fusion Process
+      Citation  : Hemnath Anandan Kumar, and Senthilkumaran Kumaraguru."Data-Driven Prediction Of Distortion In Inconel 625 Lattice Structures Fabricated Using Powder Bed Fusion Process " (Under review).
+      URL       : https://www.amrita.edu/publication/data-driven-prediction-of-distortion-in-inconel-625-lattice-structures-fabricated-using-powder-bed-fusion-process/
+
+──────────────────────────────────────────────────────────────────────
+  CONFERENCE PROCEEDINGS  (3 total)
+──────────────────────────────────────────────────────────────────────
+
+  [1] Design and analysis of gradient lattice structures for light weight applications
+      Citation  : Udayan. Y, A. K. Hemnath, Design and analysis of gradient lattice structures for light weight applications, AIMTDR 2023, IIT BHU, Varanasi.
+      URL       : https://www.amrita.edu/publication/design-and-analysis-of-gradient-lattice-structures-for-light-weight-applications/
+
+  [2] A New Method for Part Consolidation and Functional Integration
+      Citation  : Jayakrishnan. J., A. K. Hemnath, Kumaraguru, S. and Varadharajan, S., A New Method for Part Consolidation and Functional Integration, AIMTDR 2023, IIT BHU, Varanasi.
+      URL       : https://www.amrita.edu/publication/a-new-method-for-part-consolidation-and-functional-integration/
+
+  [3] Assessment of Shape Descriptors for Distortion Prediction in Powder Bed Fusion Process
+      Citation  : Hemnath Anandan Kumar, and Senthilkumaran Kumaraguru, Assessment of Shape Descriptors for Distortion Prediction in Powder Bed Fusion Process, International Manufacturing Science and Engineering Conference (Vol. 85802, p. V001T01A044),2022.
+      URL       : https://www.amrita.edu/publication/assessment-of-shape-descriptors-for-distortion-prediction-in-powder-bed-fusion-process/
+
+──────────────────────────────────────────────────────────────────────
+  TEXT BOOKS AUTHORED
+──────────────────────────────────────────────────────────────────────
+Awards & Recognitions
+Received MHRD scholarship from 2015 to 2020 for pursuing PhD degree at IIITDM Kancheepuram, Chennai, Tamilnadu
+
+
+──────────────────────────────────────────────────────────────────────
+  ACHIEVEMENTS & AWARDS
+──────────────────────────────────────────────────────────────────────
+Technical skills
+Modelling and analysis: Autodesk Inventor, Fusion 360, Creo, Solidworks, Autocad, ANSYS (Workbench & APDL coding).
+Python Programming and Microsoft Office Suite.
+Software used for 3D printing like Ultimaker CURA, Simplify3D, Autodesk Netfabb, Materialise MAGICS, Autodesk Generative Design, Cloud compare, Simufact Additive.
+DFMA, Granta Design, Moldflow Adviser, Inspire cast (Basic)
+Hands on experience with FFF 3D printers like MOJO, ENDER3, ULTIMAKER Extended 2+, Makerbot Replicator Z18, custom PBF machine
+Reverse engineering: Next Engine 3D Scanner
+
+
+──────────────────────────────────────────────────────────────────────
+  CONFERENCES ORGANIZED
+──────────────────────────────────────────────────────────────────────
+Courses Taught
+Additive Manufacturing
+Introduction to Digital Manufacturing
+Introduction to data science
+Lean Manufacturing
+Sustainable manufacturing
+Engineering graphics
+Supply chain management
+Total quality management
+Lab Teaching Assistance
+Manufacturing practice lab
+Manufacturing process I and II
+Computer Aided Drafting
+Machine drawing
+Engineering graphics Material testing and Metallurgy
+
+
+══════════════════════════════════════════════════════════════════════

@@ -1,0 +1,159 @@
+══════════════════════════════════════════════════════════════════════
+  DR. MUTHUSELVAN. K
+══════════════════════════════════════════════════════════════════════
+  Assistant Professor, School of Engineering, Amrita Vishwa Vidyapeetham, Chennai.
+
+  Email      : k_muthuselvan@ch.amrita.edu
+  Profile    : https://www.amrita.edu/faculty/muthuselvan-k/
+  Photo      : https://webfiles.amrita.edu/2024/12/muthuselvan-k-amrita-faculty.jpg
+
+  Qualification     : BSc, MSc, Ph.D
+  Research Interests: Fractional Differential Equations,Control Theory,Fixed Point Theory,Differentiation,Signal Analysis, Filter System,MATLAB Simulation
+
+
+──────────────────────────────────────────────────────────────────────
+  BIOGRAPHY
+──────────────────────────────────────────────────────────────────────
+Bio Dr. Muthuselvan. K is currently serving as an Assistant Professor of Mathematics in the Department of Science and Humanities, School of Engineering, Amrita Vishwa Vidyapeetham, Chennai Campus. He obtained his PhD in “New Techniques on Controllability of Fractional Differential Equations” at Alagappa University, Karaikudi. He obtained his Master of Science (M.Sc.) in Mathematics from Alagappa University, Karaikudi. He completed his Bachelor of Science (B.Sc.) in Mathematics from The American College (Autonomous), Madurai. He has over five years of research experience. He was a Junior Research Fellow (JRF) and Senior Research Fellow (SRF) under the DST-INSPIRE Scheme by the Department of Science and Technology, India. He is honored with the Shri. V. E. Ramanathan Smt. Umayal Ramanathan Sastiapthapoorthi Endowment “Gold Medal,” for securing University First Rank at the M.Sc. examinations. International Research Collaborators: Saudi Arabia Thailand United States of America Algeria
+
+
+──────────────────────────────────────────────────────────────────────
+  QUALIFICATIONS
+──────────────────────────────────────────────────────────────────────
+Education
+SI.No
+Degree
+Specialization
+Year of Graduation
+Institution
+1.
+Ph.D.
+Fractional Differential Equation and Control Theory
+2024
+Alagappa University, Karaikudi.
+2.
+M.Sc.
+Mathematics
+2019
+Alagappa University, Karaikudi.
+3.
+B.Sc.
+Mathematics
+2017
+The American College (Autonomous), Madurai.
+4.
+HSC
+Maths, Physics, Chemistry, Computer Science
+2014
+Mary Matha MHSS,Theni
+5.
+SSLC
+Maths, Science, Social Science
+2012
+Hindu HSS, Jakkampatti, Andipatti, Theni.
+
+
+──────────────────────────────────────────────────────────────────────
+  EXPERIENCE
+──────────────────────────────────────────────────────────────────────
+Research
+Paper Presentations:
+Presented a research paper titled
+“Existence and uniqueness results for nonlocal condition of Hilfer fractional neutral functional integro-differential equation by topological degree method”
+in the International Conference on Mathematical Modelling and Emerging Trends in Computing, School of Technology, Woxsen University, Hyderabad (In collaboration with APTSMS), India during June 23-25, 2023.
+Presented a research paper titled
+“An interpretation of topological degree method for impulsive fractional differential equation”
+in the International Conference on Recent Development and Techniques in Pure and Applied Mathematics, School of Mathematics, Alagappa University, Karaikudi, Tamil Nadu, India during March 23-24, 2023.
+Presented a research paper titled
+“An iterative process of nonlocal control lability exploration for Hilfer neutral impulsive fractional integro-differential equations”
+in the International Conference on “Fractional Calculus: Theory, Applications and Numerics, organized by Department of Mathematics, NIT, Karaikal, Puducherry, India through virtually held during January 27- 29, 2023.
+Presented a research paper titled
+“Topological degree method on nonlocal condition for impulsive fractional functional integro-differential equation”
+in the National Conference on Recent Developments in Fractional Calculus and its Applications, School of Arts, Sciences, Humanities and Education, SASTRA Deemed to be University, Thanjavur, Tamil Nadu, India during November 18-19, 2022.
+Presented a research paper titled
+“Existence, uniqueness and controllability on impulsive fractional integro-differential equations with state delay and nonlocal condition”
+in the National Conference on Numerical Analysis and Applications, Department of Mathematics, National Institute of Technology (NIT), Karaikal, Puducherry, India during January 06-07, 2022.
+Presented a research paper titled
+“Non-Instantaneous impulsive fractional integro-differential equation-Relative controllability interpretation”
+in the National Conference on Mathematical Theory of Control Jointly organized by National Institute of Technology (NIT) Puducherry and Indian Institute of Space Science and Technology (IIST) Trivandrum, India during December 10-12, 2020.
+Presented a research paper titled
+“Relative controllability of fractional differential equations with non-instantaneous impulse”
+in the First Online Conference on Modern Fractional Calculus and Its Applications, Biruni University, Istanbul, Turkey during December 04-06, 2020.
+Journal Reviewer:
+Advances in Science, Technology and Engineering Systems Journal.
+Journal of Emerging Technologies and Innovative Research.
+Journal of Advances in Mathematics and Computer Science.
+
+
+──────────────────────────────────────────────────────────────────────
+  JOURNAL ARTICLES  (7 total)
+──────────────────────────────────────────────────────────────────────
+
+  [1] A new effective technique of nonlocal controllability criteria for state delay with impulsive fractional integro-differential equation
+      Citation  : K.S. Nisar, K. Muthuselvan, A new effective technique of nonlocal controllability criteria for state delay with impulsive fractional integro-differential equation, Results in Applied Mathematics, 21 2024, 100437.
+      Publisher : Elsevier
+      URL       : https://www.amrita.edu/publication/a-new-effective-technique-of-nonlocal-controllability-criteria-for-state-delay-with-impulsive-fractional-integro-differential-equation/
+
+  [2] A numerical computational technique for solving controllability of impulsive Hilfer fractional integro-differential equation with order  𝜗 𝜖 𝜗   𝜖  (1,2)
+      Citation  : K. Muthuselvan, B. Sundaravadivoo, K.S. Nisar, F. S. Alshammari, A numerical computational technique for solving controllability of impulsive Hilfer fractional integro-differential equation with order 𝜗 𝜖 𝜗 𝜖 (1,2), Partial Differential Equations in Applied Mathematics, 11 (2024), 100778.
+      Publisher : Elsevier
+      URL       : https://www.amrita.edu/publication/a-numerical-computational-technique-for-solving-controllability-of-impulsive-hilfer-fractional-integro-differential-equation-with-order-%f0%9d%9c%97-%f0%9d%9c%96-%f0%9d%9c%97-%f0%9d%9c%96-12/
+
+  [3] New technique for solving the numerical computation of neutral fractional functional integro-differential equation based on the Legendre wavelet method
+      Citation  : K. Muthuselvan, B. Sundaravadivoo, K.S. Nisar, F. S. Alshammari, New technique for solving the numerical computation of neutral fractional functional integro-differential equation based on the Legendre wavelet method, AIMS Mathematics, 9(6) (2024) 14288–14309.
+      URL       : https://www.amrita.edu/publication/new-technique-for-solving-the-numerical-computation-of-neutral-fractional-functional-integro-differential-equation-based-on-the-legendre-wavelet-method/
+
+  [4] Discussion on Iterative process of Nonlocal Controllability Exploration for Hilfer Neutral Impulsive Fractional Integro-Differential equation
+      Citation  : K. Muthuselvan, B. Sundaravadivoo, K.S. Nisar, S. Alsaeed, Discussion on Iterative process of Nonlocal Controllability Exploration for Hilfer Neutral Impulsive Fractional Integro-Differential equation, AIMS Mathematics, 8(7) (2023), 16846-16863.
+      URL       : https://www.amrita.edu/publication/discussion-on-iterative-process-of-nonlocal-controllability-exploration-for-hilfer-neutral-impulsive-fractional-integro-differential-equation/
+
+  [5] New Interpretation on Topological Degree Method of Hilfer Fractional Neutral Functional Integro-Differential Equation with Nonlocal Condition
+      Citation  : K. Muthuselvan, B. Sundaravadivoo, S. Alsaeed, K.S. Nisar, New Interpretation on Topological Degree Method of Hilfer Fractional Neutral Functional Integro-Differential Equation with Nonlocal Condition, AIMS Mathematics, 8(7) (2023), 17154-17170.
+      URL       : https://www.amrita.edu/publication/new-interpretation-on-topological-degree-method-of-hilfer-fractional-neutral-functional-integro-differential-equation-with-nonlocal-condition/
+
+  [6] Results on nonlocal controllability for impulsive fractional functional integro-differential equations via degree theory
+      Citation  : K. Muthuselvan, B. Sundaravadivoo, K.S. Nisar, S.R. Munjam, W. Albalawi, A.H. Abdel-Aty, Results on nonlocal controllability for impulsive fractional functional integro-differential equations via degree theory, Results in Physics, 51(3) 2023, 106698.
+      Publisher : Elsevier
+      URL       : https://www.amrita.edu/publication/results-on-nonlocal-controllability-for-impulsive-fractional-functional-integro-differential-equations-via-degree-theory/
+
+  [7] Analyze existence, uniqueness and controllability of impulsive fractional functional differential equations
+      Citation  : K. Muthuselvan, B. Sundaravadivoo, Analyze existence, uniqueness and controllability of impulsive fractional functional differential equations, Advanced Studies: Euro-Tbilisi Mathematical Journal, 10 (2022), 171-190.
+      URL       : https://www.amrita.edu/publication/analyze-existence-uniqueness-and-controllability-of-impulsive-fractional-functional-differential-equations/
+
+──────────────────────────────────────────────────────────────────────
+  TEXT BOOKS AUTHORED
+──────────────────────────────────────────────────────────────────────
+Invited Talks
+Invited as a chair person and delivered a talk on “How to prepare CSIR-NET and other competitive exams for Mathematical Sciences” on October 17, 2021 in the Universal Intellectuals Trust (UIT)”, Villupuram-605 001, Tamil Nadu, India.
+Invited as a chair person and delivered a talk on “Common University Entrance Test: Preparation, Tips and Tricks on Mathematics” on June 12, 2022 in the Universal Intellectuals Trust (UIT)”, Villupuram-605 001, Tamil Nadu, India.
+
+
+──────────────────────────────────────────────────────────────────────
+  ACHIEVEMENTS & AWARDS
+──────────────────────────────────────────────────────────────────────
+Programs
+Training Programs/ Certificate Courses
+Mathematics Training Talent Search (MTTS) (Level 2) Programme at SSN College of Engineering, Chennai held during May 21- June 16, 2018.
+Mathematics Training Talent Search (MTTS) (Level 0) Programme at Shiv Nadar University, Greater Noida, Delhi held during May 30-June 25, 2016.
+Mini-Mathematics Training Talent Search (MTTS) Programme at Yadava College, Madurai held during November 28-December 3, 2016.
+Successfully completed the training for “National Service Scheme (NSS)” Volunteer in The American College, Madurai from June 2014– April 2016.
+Leadership Camp for students in Theni conducted by Centre for Continuing Professional Development (CCPD), Kristu Jayanti College, Bangalore held during April 3-4, 2013.
+Internship Science Camp (INSPIRE) in CPA College Bodi, Theni held during December 26-30, 2012.
+Successfully completed the course in the following Module “Writing a persuasive cover letter for your manuscript” organized by Researcher Academy, ELSEVIER on June 29, 2020.
+
+
+──────────────────────────────────────────────────────────────────────
+  CONFERENCES ORGANIZED
+──────────────────────────────────────────────────────────────────────
+Awards
+Received the “Bronze Award” for presenting a paper in the Two-Day International Conference on Recent Development and Techniques on Pure and Applied Mathematics and Alagappa University Karaikudi.
+Award of DST-INSPIRE Research Fellow-SRF under MHRD, New Delhi.
+Award of DST-INSPIRE Research Fellow-JRF under MHRD, New Delhi.
+Shri. V. E. Ramanathan Smt. Umayal Ramanathan Sastiapthapoorthi Endowment “Gold Medal” having secured First Rank in M.Sc. examinations.
+“The Best Student of Alagappa University” in 2017-18. Attended the Independence Day celebration at Raj Bhavan and was honored by the Governor of Tamil Nadu, Chennai.
+Secured the
+“Second Prize in State Level Quiz Competition”
+conducted by Kalesswari College, Sivakasi, in 2016.
+
+
+══════════════════════════════════════════════════════════════════════

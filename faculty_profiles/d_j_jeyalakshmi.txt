@@ -1,0 +1,210 @@
+══════════════════════════════════════════════════════════════════════
+  D. J. JEYALAKSHMI
+══════════════════════════════════════════════════════════════════════
+  Assistant Professor(Sl.Gd), Department of Computer Science and Engineering, School of Computing, Chennai.
+
+  Email      : j_jeyalakshmi@ch.amrita.edu
+  Profile    : https://www.amrita.edu/faculty/j-jeyalakshmi/
+  Photo      : https://webfiles.amrita.edu/2023/11/gGzjCA7x-dr-jayalekshmi.jpg
+
+  Qualification     : B. Tech., M.Tech., Ph.D
+  Research Interests: Data Mining, Machine Learning, Deep Learning, Social Media Analytics, Healthcare Analytics, Sentiment Analysis, Quantum Computing, CUDA/GPU Computing, Data Science, Big Data Analytics, Bio Informatics, Generative Chatbots.
+
+
+──────────────────────────────────────────────────────────────────────
+  BIOGRAPHY
+──────────────────────────────────────────────────────────────────────
+Bio Dr J Jeyalakshmi currently serves as the Assistant Professor(Sl.Gd), in the Department of Computer Science and Engineering, Amrita School of Computing, Amrita Vishwa Vidyapeetham, Chennai.
+
+
+──────────────────────────────────────────────────────────────────────
+  QUALIFICATIONS
+──────────────────────────────────────────────────────────────────────
+Education
+Degree
+Specialization
+Year of Graduation
+Institution
+B.Tech
+Information Technology
+2005
+Kamaraj College of Engg and Tech, Affiliated to Anna Univ, Virudhunagar
+M.Tech
+Information Technology
+2009
+Sathyabama University
+Ph.D
+Information and Communication Engineering
+2023
+Anna University
+Professional Appointments
+: 17 years of teaching experience and in reputed Engineering Colleges/University.
+
+
+──────────────────────────────────────────────────────────────────────
+  EXPERIENCE
+──────────────────────────────────────────────────────────────────────
+Certification Courses
+Name of the Course
+Organization
+Deep Learning Specialization Certificate
+Coursera
+Feature Engineering, Data Science Foundations, Introduction to R, Exploratory Data Analysis
+Great Learning Certification in Data Science
+Programming Fundamentals using Python – Part 1, Programming Fundamentals using Python – Part 2, Introduction to Python
+Infosys Springboard
+Red Hat Enterprise Linux 5 , Red Hat Certified Technician Red Hat Enterprise Linux 5
+Red Hat Certified System Administrator
+Programming Data Structures and Algorithms using Python
+NPTEL
+
+
+──────────────────────────────────────────────────────────────────────
+  JOURNAL ARTICLES  (11 total)
+──────────────────────────────────────────────────────────────────────
+
+  [1] Metadata Analysis to Get Insight into Drug Resistant Ovarian Cancer
+      Citation  : Sujata Roy, Jeyalakshmi Jeyabalan, Saikat Gochhait, Poonkuzhali Sugumaran, M. Michael Gromiha, “Metadata Analysis to Get Insight into Drug Resistant Ovarian Cancer”, (IIETA ISI)Ingénierie des Systèmes d’Information, Vol.28, No.2, April 2023, pp. 309 – 314, 2023(SCOPUS)
+      Publisher : IIETA
+      URL       : https://www.amrita.edu/publication/metadata-analysis-to-get-insight-into-drug-resistant-ovarian-cancer/
+
+  [2] A Deep Transfer Learning Approach  For Iot/Iiot Cyber Attack Detection Using Telemetry Data
+      Citation  : S.Poonkuzhali , M.Shobana, J.Jeyalakshmi, ”A Deep Transfer Learning Approach  For Iot/Iiot Cyber Attack Detection Using Telemetry Data”,Neural Network World, vol.4,pp. 225-244, 2023, Impact Factor-1.48, SCI INDEXED , ANNA UNIVERSITY ANNEXURE – I , Q4
+      URL       : https://www.amrita.edu/publication/a-deep-transfer-learning-approach-for-iotiiot-cyber-attack-detection-using-telemetry-data/
+
+  [3] Prescriptive Analytics of Constraint Optimisation of Diabetes Diet Exhortation by using Information Systems
+      Citation  : S.Poonkuzhali, J.Jeyalakshmi, “Prescriptive Analytics of Constraint Optimisation of Diabetes Diet Exhortation by using Information Systems”,  published in vol. 22,no. 6, pp- 2672–2681 Journal of Environmental Protection and Ecology, 2021(SCI INDEXED , ANNA UNIVERSITY ANNEXURE – I , Impact Factor-0.657) – Q4
+      Publisher : SCIBULCOM LTD
+      URL       : https://www.amrita.edu/publication/prescriptive-analytics-of-constraint-optimisation-of-diabetes-diet-exhortation-by-using-information-systems/
+
+  [4] Study of Diabetes Mellitus Patients for Thyroid Related Co-Morbidities Using Data Analytics
+      Citation  : S.Poonkuzhali, J.Jeyalakshmi,“Study of Diabetes Mellitus Patients for Thyroid related co-morbidities using Data Analytics”, Basic & Clinical Pharmacology & Toxicology, Wiley Publication, Vol. 124, No. S3, pp.19,2019 (SCI INDEXED , ANNA UNIVERSITY ANNEXURE – I , Impact Factor-2.651) doi: 10.1111/bcpt.13217 - Q2
+      Publisher : WILEY
+      URL       : https://www.amrita.edu/publication/study-of-diabetes-mellitus-patients-for-thyroid-related-co-morbidities-using-data-analytics/
+
+  [5] Streaming Classification Hoeffding Tree of Diabetes Mellitus using  Boosting
+      Citation  : Jeyalakshmi J, Poonkuzhali S, Sree Subha S and Mohana E, ”Streaming Classification Hoeffding Tree of Diabetes Mellitus using  Boosting “, International Journal of Pure and Applied Mathematics, Feb-2018, Vol.118, No.18, pp: 1857-1865. ( IF : 0.635) (SCOPUS) ISSN: 1311-8080 (printed version); ISSN: 1314-3395 (on-line version)
+      Publisher : IJPAM
+      URL       : https://www.amrita.edu/publication/streaming-classification-hoeffding-tree-of-diabetes-mellitus-using-boosting/
+
+  [6] Big data in visual analytics to supplement digital image processing using Hadoop
+      Citation  : G.S. Ganesh, Yazhini Samyukkktha Ramanikaran, M.Sindhuja, G. Rajesh Kannan, J. Jeyalakshmi, “Big data in visual analytics to supplement digital image processing using Hadoop”, Journal of Chemical and Pharmaceutical Sciences,JCHPS., Special Issue 9,pp.54-56,Dec,2016.(SCOPUS) ISSN: 0974-2115
+      URL       : https://www.amrita.edu/publication/big-data-in-visual-analytics-to-supplement-digital-image-processing-using-hadoop/
+
+  [7] Intelligent Data Analytics System to Predict Diabetes using Artificial Neural Network
+      Citation  : Poonkuzhali S, Deepika N, Sindhuja M, Jeyalakshmi J and Sreeshuba S, “ Intelligent Data Analytics System to Predict Diabetes using Artificial Neural Network” International Conference on Engineering Digital Green Era”, March 2016 published in Journal of Chemical and Pharmaceutical Sciences  -  S. Poonkuzhali, N. Deepika, J. Jeyalakshmi, S. Sreeshuba, “Intelligent Data Analytics System to Predict Diabetes using Artificial Neural Network”, Journal of Chemical and Pharmaceutical Sciences, JCHPS, Special Issue 9,pp-32- 36,Dec 2016 (SCOPUS) ISSN: 0974-2115
+      URL       : https://www.amrita.edu/publication/intelligent-data-analytics-system-to-predict-diabetes-using-artificial-neural-network/
+
+  [8] Sentiment Analysis for improving healthcare system for Women
+      Citation  : J.Jeyalakshmi,K.Poornimathi,S.Sreesubha,M.Sindhuja,J.Anitha, “Sentiment Analysis for improving healthcare system for Women”, IOSR journal of Computer Engineering (IOSR-JCE), vol.17,no.6,pp.01-09,Nov,2015. e-ISSN: 2278-0661,p-ISSN: 2278-8727
+      Publisher : IOSR Journals
+      URL       : https://www.amrita.edu/publication/sentiment-analysis-for-improving-healthcare-system-for-women/
+
+  [9] Efficient Clinical Data Analysis Using Internet of Things
+      Citation  : K.Poornimathi,J.Jeyalakshmi,S.Sreesubha,M.Sindhuja,J.Anitha,”Efficient Clinical Data Analysis Using Internet of Things”, International journal of Advanced Technology in Engineering and Science., vol.3,no.1, pp.362-368, Nov,2015.
+      URL       : https://www.amrita.edu/publication/efficient-clinical-data-analysis-using-internet-of-things/
+
+  [10] Effective prevention of reverse engineering  attacks on software
+      Citation  : J.Jeyalakshmi,L.Priya,S.Sreesubha,” Effective prevention of reverse engineering  attacks on software”, ARPN Journal of Engineering and Applied Sciences., vol.10,no.17, pp.7412- 7415, Sep,2015.(SCOPUS)
+      URL       : https://www.amrita.edu/publication/effective-prevention-of-reverse-engineering-attacks-on-software/
+
+  [11] A Hybrid Model for VANET Information Dissemination
+      Citation  : J.Jeyalakshmi, S.Sreesubha,”A Hybrid Model for VANET Information Dissemination,International Journal of Computer Application.,vol. 80,no.17,pp.31-36, 2013.doi: 10.5120/13970-1876
+      Publisher : Foundation of Computer Science
+      URL       : https://www.amrita.edu/publication/a-hybrid-model-for-vanet-information-dissemination/
+
+──────────────────────────────────────────────────────────────────────
+  TEXT BOOKS AUTHORED
+──────────────────────────────────────────────────────────────────────
+Experience
+Organization
+Designation
+Years
+Amrita School of Engineering, Chennai Campus
+Assistant Professor(SG)
+4 Months
+Rajalakshmi Engineering College, Affiliated to Anna University, Chennai
+Assistant Professor(SG)
+17 Years
+
+
+──────────────────────────────────────────────────────────────────────
+  ACHIEVEMENTS & AWARDS
+──────────────────────────────────────────────────────────────────────
+Workshop
+S.No
+Type of Programme  (Workshop/ FDP/ Seminar)
+Title of the Programme
+Duration
+Date
+1
+Workshop
+Digital Teaching Techniques by ICT Academy
+1 week
+27 December 2021 to 31 December 2021
+2
+Workshop
+Artificial Intelligence in Diabetes and Heart Diseases: A Technology Driven Progress in Healthcare
+2 days
+22 – 23, September 2021
+
+
+──────────────────────────────────────────────────────────────────────
+  CONFERENCES ORGANIZED
+──────────────────────────────────────────────────────────────────────
+Guest Lectures
+S.No
+Topic(s)
+Institution
+Date(s)
+1
+Big data Analytics
+Rajalakshmi Engineering College
+2016
+2.
+Big data Analytics Tools and Techniques
+Rajalakshmi Engineering College
+2016
+3
+Hadoop Pig and Hive
+Rajalakshmi Engineering College
+2017
+4
+Data Science and Big Data Analytics
+Rajalakshmi Engineering College
+2018
+5
+Invited Talk on “Case Studies in Application of Data Analytics in Healthcare” at DST Sponsored Two Weeks Training Programme on Big Data Analytics
+Rajalakshmi Engineering College
+2016
+6
+Introduction to R Programming
+Shankarlal Sundarbai Shasun Jain College for Women
+2016
+7
+Prediction Methods – Using R Programming
+Rajalakshmi Institute of Technology
+2017
+8
+Sentiment Analysis and Topic Modeling on COVID Travel History based Text
+Rajalakshmi Engineering College
+2021
+9
+Delivered content for Faculty UpSkilling in Machine Learning Level 1 : Pre-Processing, Sentiment Analysis, Reinforcement Learning, Time Series Forecasting
+Rajalakshmi Engineering College
+2021
+10
+Delivered content for Faculty UpSkilling in Machine Learning Level 2: CNN,RNN, Auto Encoders, GAN
+Rajalakshmi Engineering College
+2022
+11
+Internship on Machine Learning: Numpy, Feature Engineering, Data Wrangling
+Rajalakshmi Engineering College
+2023
+12
+Worldline Training : Docker Containers and Kubernetes
+Rajalakshmi Engineering College
+2023
+
+
+══════════════════════════════════════════════════════════════════════

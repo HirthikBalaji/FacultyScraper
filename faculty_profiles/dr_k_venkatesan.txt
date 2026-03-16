@@ -1,0 +1,240 @@
+══════════════════════════════════════════════════════════════════════
+  DR. K. VENKATESAN
+══════════════════════════════════════════════════════════════════════
+  Assistant Professor, Department of Computer Science and Engineering, School of Computing, Amrita Vishwa Vidyapeetham, Chennai
+
+  Email      : k_venkatesan@ch.amrita.edu
+  Profile    : https://www.amrita.edu/faculty/k-venkatesan/
+  Photo      : https://www.amrita.edu/wp-content/themes/amrita/images/avatar.jpg
+
+  Qualification     : Ph.D
+  Research Interests: Machine learning, Artificial intelligence-based DWDM design, Optical system design, Embedded and IoT Systems., Nonlinearities in fiber optic system, Blockchain security, Consensus Algorithms, Cybersecurity for IoT Devices.
+
+
+──────────────────────────────────────────────────────────────────────
+  BIOGRAPHY
+──────────────────────────────────────────────────────────────────────
+Bio Dr. K. Venkatesan currently serves as an Assistant Professor, in the Department of Computer Science and Engineering, School of Computing, Amrita Vishwa Vidyapeetham, Chennai.
+
+
+──────────────────────────────────────────────────────────────────────
+  QUALIFICATIONS
+──────────────────────────────────────────────────────────────────────
+Education
+Degree
+Specialization
+Year of Graduation
+Institution
+Ph.D.
+Investigations on Design of Knowledge-Driven DWDM System For FWM Mitigation
+2022
+Anna University
+M.E
+Embedded system and Technologies
+2011
+Anna University
+B.E
+Electronics & Communication Engineering
+2007
+Anna University
+
+
+──────────────────────────────────────────────────────────────────────
+  EXPERIENCE
+──────────────────────────────────────────────────────────────────────
+Professional Appointment
+Name of the College / Industry
+Designation
+Date of Joining
+Date of Relieving
+National Defence University of Malaysia (UPNM), Kem, Sungai Besi, 57000 Kuala Lumpur.
+Post-Doctoral Researcher
+01-07-2023
+30-06-2024
+St.Joseph’s College of Engineering, Jeppiaar Nagar, OMR, Chennai.
+Assistant Professor
+13-06-12
+30-04-2023
+Dhanalakshmi College of Engineering, Near Tambaram, Chennai.
+Assistant Professor
+1-06-11
+10-05-12
+P.B.College of Engineering, Irungattukottai, Chennai.
+Lecturer
+17-06-07
+6-05-09
+Certification Courses Completed:
+Introduction to Cloud Computing
+GCP Architect
+AWS Technical Essentials
+Microsoft-Azure Administrator AZ104
+AWS Solution Architect SAA C02
+Advance Diploma in “ Internet of Things”
+Microsoft-AZURE Fundamentals
+Internet of Things
+
+
+──────────────────────────────────────────────────────────────────────
+  JOURNAL ARTICLES  (9 total)
+──────────────────────────────────────────────────────────────────────
+
+  [1] Comparison Analysis: Chest X-ray Images based Pneumonia Detection using VGG16 and ResNet50 Convolution Neural Network Model
+      Citation  : Nur Izdihara , Syarifah Bahiyah Rahayua,b,* K.Venkatesana “Comparison Analysis: Chest X-ray Images based Pneumonia Detection using VGG16 and ResNet50 Convolution Neural Network Model" –Got best paper Award- Accepted for publication in International Journal on Informatics Visualization (JoIV) (Q3-Accepted for Publication)
+      URL       : https://www.amrita.edu/publication/comparison-analysis-chest-x-ray-images-based-pneumonia-detection-using-vgg16-and-resnet50-convolution-neural-network-model/
+
+  [2] Blockchain security enhancement: an approach towards hybrid consensus algorithms and machine learning techniques
+      Citation  : Venkatesan, K., Rahayu, S.B. Blockchain security enhancement: an approach towards hybrid consensus algorithms and machine learning techniques. Scientific Reports 14, 1149 (2024). https://doi.org/10.1038/s41598-024-51578-7". Nature publisher. (Q1-4.6)
+      URL       : https://www.amrita.edu/publication/blockchain-security-enhancement-an-approach-towards-hybrid-consensus-algorithms-and-machine-learning-techniques/
+
+  [3] Intrinsic and Extrinsic Approaches to Mitigate FWM
+      Citation  : Dr.R.Avudaiammal a, Dr. J.Madhavan b, Dr.K.Venkatesan.c* Dr. Syarifah Bahiyah Rahayuc “Intrinsic and Extrinsic Approaches to Mitigate FWM” Journal of Optoelectronics and Advanced Materials, Rapid Communications Vol. 17, No. 11-12, November-December 2023, p. 490-501 (Q3-0.441) (Annexure-I).
+      URL       : https://www.amrita.edu/publication/intrinsic-and-extrinsic-approaches-to-mitigate-fwm/
+
+  [4] Green channel DWDM design using Optimized CFBG
+      Citation  : K. VENKATESAN, A. CHANDRASEKAR, P. G. V. RAMESH, “Green channel DWDM design using Optimized CFBG”, Optoelectronics and Advanced Materials - Rapid Communications. Vol. 16, No. 5-6, May-June 2022 pp.200-208 (Q3-0.441)
+      URL       : https://www.amrita.edu/publication/green-channel-dwdm-design-using-optimized-cfbg/
+
+  [5] On-demand DWDM design using machine learning
+      Citation  : Venkatesan. K., Chandrasekar, A. & Ramesh, P.G.V. "On-demand DWDM design using machine learning". Soft Comput 26, 6577–6589 (2022). https://doi.org/10.1007/s00500-022-07181-x (Q2-3.643)
+      URL       : https://www.amrita.edu/publication/on-demand-dwdm-design-using-machine-learning/
+
+  [6] Smart Industrial Pollution Monitoring and Controlling
+      Citation  : VENKATESAN.K, Dhayapraveen.R, Sanjay.S, "Smart Industrial Pollution Monitoring and Controlling" International Journal of Advanced Research in Electrical, Electronics and Instrumentation Engineering (IJAREEIE) 2021/3 Volume 10 Issue 3 Pages 868-874 DOI:10.15662/IJAREEIE.2021.1003055.
+      URL       : https://www.amrita.edu/publication/smart-industrial-pollution-monitoring-and-controlling/
+
+  [7] Theoretical investigation for optimization of FWM effects for 1Tb/s ultra-band DWDM system
+      Citation  : K. VENKATESAN, A. CHANDRASEKAR, P. G. V. RAMESH, C. SELVAKUMAR, “Theoretical investigation for optimization of FWM effects for 1Tb/s ultra-band DWDM system”, Optoelectronics and Advanced Materials - Rapid Communications, 15, 3-4, March-April 2021, pp.148-156 (2021). (Q3-0.441
+      URL       : https://www.amrita.edu/publication/theoretical-investigation-for-optimization-of-fwm-effects-for-1tb-s-ultra-band-dwdm-system/
+
+  [8] Supervised regression modeling for mitigation of four-wave mixing in dense wavelength-division multiplexing systems
+      Citation  : VENKATESAN.K, Chandrasekhar A., and Ramesh P. G. V. “Supervised regression modeling for mitigation of four-wave mixing in dense wavelength-division multiplexing systems”. Ukr.J.Phys.Opt. 22: 12 – 30. Doi: 10.3116/16091833/22/1/12/2021 (2021). (Q3-1.97)
+      URL       : https://www.amrita.edu/publication/supervised-regression-modeling-for-mitigation-of-four-wave-mixing-in-dense-wavelength-division-multiplexing-systems/
+
+  [9] DWDM reconstruction using supervised and unsupervised learning approaches
+      Citation  : K. VENKATESAN, A. CHANDRASEKAR, P. G. V. RAMESH, “DWDM reconstruction using supervised and unsupervised learning approaches”, Optoelectronics and Advanced Materials - Rapid Communications, 15, 9-10, September-October 2021, pp.459-470 (2021). (Q3-0.441)
+      URL       : https://www.amrita.edu/publication/dwdm-reconstruction-using-supervised-and-unsupervised-learning-approaches/
+
+──────────────────────────────────────────────────────────────────────
+  CONFERENCE PROCEEDINGS  (3 total)
+──────────────────────────────────────────────────────────────────────
+
+  [1] An Exploration of Robotic Process Automation in all Spans of Corporate Considerations
+      Citation  : S. Balakrishnan, M. S. S. Hameed, K. Venkatesan and G. Aswin, "An Exploration of Robotic Process Automation in all Spans of Corporate Considerations," 2021 7th International Conference on Advanced Computing and Communication Systems (ICACCS), 2021, pp. 1881-1884, doi: 10.1109/ICACCS51430.2021.9441996.
+      Publisher : IEEE
+      URL       : https://www.amrita.edu/publication/an-exploration-of-robotic-process-automation-in-all-spans-of-corporate-considerations/
+
+  [2] Interaction of Spatial Computing In Augmented Reality
+      Citation  : S. Balakrishnan, M. S. S. Hameed, K. Venkatesan and G. Aswin, "Interaction of Spatial Computing In Augmented Reality," 2021 7th International Conference on Advanced Computing and Communication Systems (ICACCS), 2021, pp. 1900-1904, doi: 10.1109/ICACCS51430.2021.9442010.
+      URL       : https://www.amrita.edu/publication/interaction-of-spatial-computing-in-augmented-reality/
+
+  [3] An Embarking User-Friendly Palm print Biometric Recognition System with Topnotch Security
+      Citation  : S. Balakrishnan, Venkatesan. K. and M. S. S. Hameed, "An Embarking User-Friendly Palm print Biometric Recognition System with Topnotch Security," 2021 5th International Conference on Intelligent Computing and Control Systems (ICICCS), 2021, pp. 1028-1032, doi: 10.1109/ICICCS51141.2021.9432230.
+      URL       : https://www.amrita.edu/publication/an-embarking-user-friendly-palm-print-biometric-recognition-system-with-topnotch-security/
+
+──────────────────────────────────────────────────────────────────────
+  TEXT BOOKS AUTHORED
+──────────────────────────────────────────────────────────────────────
+Invited Talk
+Keynote Address/Invited Talk/Panel Membership/Workshop Organized
+Delivered an Expert Talk on “
+Hybrid Consensus Algorithms and Machine Learning Integration
+” at the 11-day
+International Workshop on Cyber Security
+held at the
+Department of Data Science, Dwarka Doss Goverdhan Doss Vaishnav College, Chennai.
+Delivered an expert talk as a Keynote speaker on
+“Blockchain and its future Directions”
+at the International Conference on Blockchain and Artificial Intelligence (ICBCAI-2024) on
+23-24 January 2024
+held at the Department of Information Technology and BCA, Dwarka Doss Goverdhan Doss Vaishnav College, Chennai.
+
+
+──────────────────────────────────────────────────────────────────────
+  ACHIEVEMENTS & AWARDS
+──────────────────────────────────────────────────────────────────────
+Workshop/ Seminar
+Workshop/ Seminar Organized
+S.No
+Type of Programme organized (Workshop/ FDP/ Seminar)
+Title of the Programme
+Duration
+Date
+1.
+National Level Workshop
+Image Processing and Machine learning using Python
+2 days
+07-03-2019 & 08-03-2019
+2.
+Guest lecture
+Electric Vehicles: Indian Perspective and R&D Opportunities
+1 day
+26.07.2019
+3.
+Guest lecture
+Benefits towards society
+1 day
+24-02- 2020
+4.
+National Workshop
+“Research Scopes in Remote Sensing”
+2 days
+24.06.2020 to 26.06.2020
+5.
+National Level Online School event
+Seek Fun
+2 days
+25.07.2020 and 26.07.2020.
+6.
+Online National level school event
+“young talent”
+1 day
+10.06.2020.
+7.
+Conducted Virtual Workshop on “Conducted from for faculties and research scholar.
+Pragmatic Way of Understanding ANN & Fuzzy Control
+2 days
+29.04.2021 to 30.04.2021
+8.
+online Guest Lecture
+IoT in Healthcare and Automobile Industry”
+1 day
+14-06-2021
+9.
+online Guest Lecture
+“Industry trends in cloud computing Application IoT in Healthcare and Automobile Industry”
+1 day
+25-06-2021
+10.
+Online Guest Lecture
+“Trends and Opportunities in Autonomous Vehicle
+1 day
+15-07-2021
+11.
+Virtual Workshop
+“INDUSTRY 4.0”
+2 days
+28th & 31st August 2021
+12.
+Workshop
+Cyber Day
+2 days
+15/11/2023 & 16/11/2023
+
+
+──────────────────────────────────────────────────────────────────────
+  CONFERENCES ORGANIZED
+──────────────────────────────────────────────────────────────────────
+Courses Taught
+Optical Communication
+Embedded and Real-Time Systems.
+Digital signal processing,
+Wireless Communication
+Signals & system,
+Principles of Management
+Advanced Digital signal processing
+Electronic devices and circuits
+Internet of Things
+Cybersecurity essentials
+
+
+══════════════════════════════════════════════════════════════════════

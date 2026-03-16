@@ -1,0 +1,632 @@
+══════════════════════════════════════════════════════════════════════
+  DR. NATARAJAN SOMASUNDARAM
+══════════════════════════════════════════════════════════════════════
+  Associate Professor, Department of Computer Science and Engineering (Computer Technology), School of Computing, Amrita VishwaVidyapeetham, Chennai.
+
+  Email      : s_natarajan@ch.amrita.edu
+  Profile    : https://www.amrita.edu/faculty/natarajan-somasundaram/
+  Photo      : https://webfiles.amrita.edu/2023/03/W9nZib4l-natarajan-s.jpg
+
+  Qualification     : BE, Diploma, M.E, Ph.D
+
+
+──────────────────────────────────────────────────────────────────────
+  BIOGRAPHY
+──────────────────────────────────────────────────────────────────────
+Bio Dr. Natarajan Somasundaram is currently serves as an Associate Professor, Department of Computer Science and Engineering (Computer Technology), School of Computing Amrita Vishwa Vidyapeetham, Chennai. Technical Skills CPU Architectures : 8051, X86, ARM, Nios II Cross-development Tools : Keil, Eclipse Real-Time Operating Systems : RTX51, mCLinux, mC/OS-II, FreeRTOS Algorithm Development Tools :Assembly Language, C, MATLAB SoC Architectures :PSoC, FPGA, FPAA System Simulation Tools :Modelsim, PSoC Express, Xilinx Vivado, Altera Quartus, Proteus VLSI Development Tools : Mentor Graphics EDA,Tanner EDA, TCAD Communication Protocols :I2C, CAN, SPI, RS232, Ethernet, Light Communication
+
+
+──────────────────────────────────────────────────────────────────────
+  QUALIFICATIONS
+──────────────────────────────────────────────────────────────────────
+Education
+2012 : Post Doctoral Research
+College of Electronics and Information Engineering, Chosun University, Gwangju, South Korea
+Bio-Inspired Reconfigurable Fault Tolerant Architecture
+Investigator:
+Dr.Jeong-A Lee
+2009 : Ph.D.
+College of Engineering, AnnaUniversity-Chennai, India
+New Algorithms for Gray Scale Image Compression
+Supervisor:
+Dr. Y.V.Ramana Rao
+2005 : M.E. Embedded System Technologies (Gold Medalist)
+College of Engineering, AnnaUniversity -Chennai, India
+Self-modifiable Mixed-signal SoCArchitecture for Embedded Applications
+Supervisor:
+Dr. B.UmaMaheswari
+2002 : Diploma in VLSI Design (A Grade)
+2002 : B.E. Electronics and Communication Engineering (First Class)
+Amrita Institute of Technology and Science, Coimbatore, India
+Design and Implementation of Spironet using VLSI
+Supervisor:
+Dr. M.Nirmala Devi
+Online Education
+2021 : Problem Based Learning(Course)
+An Introductory Course on Problem Based Learning in Higher Education :
+Aalborg Centre for Problem Based Learning in Engineering Science and Sustainability under the auspices of UNESCO On 29-04-2021, through Moodle
+PBL and Sustainability :
+Aalborg Centre for Problem Based Learning in Engineering Science and Sustainability under the auspices of UNESCO On 14-05-2021, through Moodle
+Problems in PBL
+: Aalborg Centre for Problem Based Learning in Engineering Science and Sustainability under the auspices of UNESCO On 14-05-2021, through Moodle
+On-line Resources for Supervision :
+Aalborg Centre for Problem Based Learning in Engineering Science and Sustainability under the auspices of UNESCO On 14-05-2021, through Moodle
+2020 : An Introduction to Programming the Internet of Things (IOT) (Specialization)
+Interfacing with the Arduino :
+University of California, Irvine On 02-07-2020, through Coursera
+The Arduino Platform and C Programming :
+University of California, Irvine, On 22-05-2020, through Coursera
+Introduction to the Internet of Things and Embedded Systems :
+University of California, Irvine On 21-05-2020, through Coursera
+2020 : Embedding Sensors and Motors (Specialization)
+Sensor Manufacturing and Process Control :
+University of Colarado Boulder On 17-05-2020, through Coursera
+Motors and Motor Control Circuits :
+University of Colarado Boulder On 08-05-2020, through Coursera
+Pressure, Force, Motion, and Humidity Sensors
+: University of Colarado Boulder On 02-05-2020, through Coursera
+Sensors and Sensor Circuit Design :
+University of Colarado Boulder On 27-04-2020, through Coursera
+2020 : Introduction and Programming with IoT Boards,
+Pohang University of Science and Technology On 17-05-2020, through Coursera
+2020 : Programming Fundamentals,
+Duke University on 02-05-2020, through Coursera
+2020 : Learning How to Learn: Powerful mental tools to help you master tough subjects,
+McMaster University and University of California San Diego On 19-04-2020, through Coursera
+2019 : MATLAB Onramp,
+MathWorks on 29-06-2019
+2018 : Mobile Robotics,
+Swinburne University of Technology on 31-07-2018, through Open2Study
+
+
+──────────────────────────────────────────────────────────────────────
+  EXPERIENCE
+──────────────────────────────────────────────────────────────────────
+Research
+Research Supervisor Recognition
+2017 : VelTechRangarajanDr.Sagunthala R&D Institute of Science and Technology
+, Chennai
+Research Supervisor Recognition No.12004.EC.17 Supervisor recognition for Ph.D.
+2012 :
+Anna University, Chennai (Ref.No. 1940213)
+Lr.No.: SUPR/19
+th
+RB/AR3, dtd.:06-August-2012
+(Old Ref.No. 19.459.03)
+Supervisor recognition for Ph.D./M.S. (By Research)
+Research Funding
+Characterizing and Prototyping Light Communication
+Seed Funding, Awarded by VelTechRangarajanDr.Sagunthala R&D Institute of Science and Technology, Chennai, a Research Grant of Rs.1,00,000, on 13-10-2017.
+Camera Payload with Visible Light Communication in VelTech Nano Satellite
+Awarded by VelTechRangarajanDr.Sagunthala R&D Institute of Science and Technology, Chennai,a Grant of Rs.11,35,000 from Vel Tech Nano Satellite Budget in 2017. (Called off)
+FPGA based Embedded System Design Workshop
+Organizing Funding, Awarded by IEEE India Electron Devices Society chapter a fund of Rs.10,000 on 21-12-2015.
+ASIC Design Workshop
+Organizing Funding, Awarded by Karpagam College of Engineering, Coimbatore,a fund of Rs.1,200 on 18-08-2015.
+Development of Bio-Inspired Fault Tolerant Reconfigurable Embedded Architectures for use in Nuclear Power Plant (Application ID: 1-1405001802)
+Research Promotion Scheme Funding, Awarded by All India Council for Technical Education, Government of India, a Research Grant of Rs.22,55,000 on 16-03-2013 for 3 Years from 2012-2013 to 2015-2016.
+Design and Implementation of Embedded Unit for Vehicle Tracking and Automobile Accident Mitigation
+Research Project Funding, Awarded by S.S.M. College of Engineering, Komarapalayam, a Research Grant of Rs.20,000 on 09-07-2012.
+Research and Professional Experience
+Amrita VishwaVidyaPeetham
+, Chennai, India (01/12/2022 – till date)
+Associate Professor, CSE
+Taught courses for B.Tech. students.
+VelTechRangarajanDr.Sagunthala R&D Institute of Science and Technology
+, Chennai, India (11/05/2017 – 21/11/2022)
+Professor, ECE
+(5 Years &7 Months)
+Taught courses for B.Tech. students of Electronics and Communication Engineering department, Mechanical Engineering department, M.Tech. Embedded Systems and Technologies students and for Ph.D. scholars.
+Carried out industrial consultancy works.
+Assisted in NAAC, ABET and NBA process.
+Involved in Curriculum development.
+Involved in Question paper setting and valuation.
+Organized various Seminars and Workshops.
+Karpagam College of Engineering
+, Coimbatore, India (14/05/2015 – 03/04/2017)
+Professor and Head, Center of Excellence in VLSI Design and Embedded Systems, ECE
+(1 Year & 11 Months)
+Taught courses for B.E. students of Electronics and Communication Engineering department and Electronics and Instrumentation Engineering department and for M.E. VLSI Design and M.E. Communication Systems students.
+Carried out industrial consultancy works.
+Assisted in NBA and NAAC process.
+Involved in Curriculum development.
+Organized various Seminars and Workshops.
+United Institute of Technology
+, Coimbatore, India (02/05/2014 – 13/05/2015)
+Professor &
+Dean – Electrical Sciences (R&D) /
+Head – R&D Centre
+(1 Year)
+Taught courses for B.E. students of Electronics and Communication Engineering department and for M.E. VLSI Design and M.E. Computer Science and Engineering students.
+Project Coordinator for M.E. and B.E. students.
+Carried out industrial consultancy works.
+Organized various Seminars, Workshops and National Conference.
+SSM College of Engineering
+, Komarapalayam, India (01/01/2013 – 30/04/2014)
+Professor, ECE / Research Committee Head
+(1 Year & 4 Months)
+Taught courses for B.E. students of Electronics and Communication Engineering department and for M.E. Applied Electronics students.
+Head of the Research Committee for the Institution.
+Prepared the VLSI Design Laboratory manual for B.E. students of Electronics and Communication Engineering.
+Project Coordinator for M.E. and B.E. students.
+Carried out industrial consultancy works.
+Chosun University
+, Gwangju, South Korea (29/01/2012 – 30/04/2013)
+Visiting Researcher
+(1 Year & 3 Months)
+Extended the Scalable Error Detection Coding (SEDC) algorithm for designing self-checking ALU circuits.
+SSM College of Engineering
+, Komarapalayam, India (05/03/2012 – 31/12/2012)
+Associate Professor, ECE / Research Coordinator
+(10 Months)
+Handled course on Professional Diploma in Embedded System Design in connection with MoU with OUM, Malaysia.
+Taught courses for B.E. students of Electronics and Communication Engineering department and for M.E. Applied Electronics students.
+Project Coordinator for M.E. and B.E. students.
+Carried out industrial consultancy works.
+Chosun University
+, Gwangju, South Korea (13/06/2011 – 29/01/2012)
+Post Doctoral Researcher, Department of Computer Engineering / Computer Systems Lab
+(7 Months)
+Investigator: Dr. Jeong-A Lee
+Invented the Scalable Error Detection Coding (SEDC) algorithm for designing self-checking reconfigurable circuits.
+Deriving inspirations from biological cells and integrating it with SEDC algorithm for experimental design of fault-tolerant reconfigurable embedded systems.
+Bannari Amman Institute of Technology
+, Sathyamangalam, India   03/05/2010 – 23/05/2011
+Assistant Professor, ECE / Professor In-charge of M.E. Embedded Systems
+(1 Year & 1 Month)
+Taught courses for B.E. students of Electronics and Communication Engineering department and for M.E. Embedded System students.
+Supervised M.E. and B.E. student projects.
+Established the Embedded Design Laboratory.
+Carried out industrial consultancy works.
+Department Head of Industry-Institute Partnership Cell (IIPC).
+Framed the M.E. Embedded System curriculum and syllabi.
+Sri Krishna College of Engineering & Technology
+, Coimbatore, India 01/08/2009 – 30/04/2010
+Assistant Professor, ECE / Microprocessor and Microcontroller Laboratory
+(9 Months)
+Taught courses for B.E. students of Electronics and Communication Engineering department.
+Supervised B.E. student projects.
+Developed course material for Microprocessor Architecture.
+Executed real-time projects.
+Sri Krishna College of Engineering & Technology
+, Coimbatore, India (01/01/2009 – 31/07/2009)
+Senior Lecturer, ECE / Electronics Laboratory
+(7 Months)
+Taught courses for B.E. students of Electronics and Communication Engineering department.
+Supervised B.E. student projects.
+Executed real-time projects.
+Coordinated grading and labs with a team of a lecturer and a lab assistant.
+College of Engineering, Anna
+University – Chennai
+, India (02/01/2006 – 31/12/2008)
+Ph.D. Research Scholar / Senior Research Fellowship
+(3 Years)
+Supevisor: Dr. Y.V.Ramana Rao
+Developed four new gray scale image compression algorithms.
+Implemented and tested these new algorithms in FPGA.
+Amrita VishwaVidyapeetham
+, Coimbatore, India (13/06/2005 – 12/12/2005)
+Lecturer, ECE/
+Project Coordinator
+of B.E.
+Electronics and Communication
+(6 Months)
+Taught courses for B.E. students of Electronics and Communication Engineering department.
+Supervised B.E. student projects.
+College of Engineering, Anna University – Chennai
+, India (09/07/2003 – 31/05/2005)
+Professional Assistant, ECE / Microprocessor and Microcontroller Laboratory
+(1 Year & 11 Months)
+Supervised Microcontroller-based System Design Laboratory.
+Executed real-time projects.
+College of Engineering, Anna University – Chennai
+, India (01/03/2002 – 30/06/2003)
+Junior Scientist
+(1 Year & 4 Months)
+Worked with Dr. A.P.J. Abdul Kalam
+Partially modeled theBrainChip as a replacement for lost functionality in human brain.
+Partially completed the simulation of artificially-induced dreaming.
+Developed a prototype model of electronic neuron network.
+Thesis Details
+Ph.D. Thesis
+Title:
+New Algorithms for Gray Scale Image Compression
+In this thesis, following four new image compression algorithms were proposed: DWT-JPEG based hybrid algorithm, state-based dynamic arithmetic coding, ratio-modified BTC and modified Log-Exp transform based algorithm.Discrete Wavelet Transforms (DWT) – Joint Photographic Expert Group (JPEG) standard based hybrid image compression algorithm uses 1-level DWT decomposition with a procedure for choosing the wavelet coefficients based on energy from the three detail subbands. State-based dynamic multi-alphabet arithmetic coding algorithm adapts efficiently to the locally occurring symbol statistics. In Ratio-Modified Block Truncation Coding (RMBTC) the ratio of pixel average and block average is encoded. Lastly, Logarithmic-Exponential (Log-Exp) transform based image compression algorithm offering high CR compared to that of JPEG standard is proposed. These algorithms were also implemented and tested in FPGA.
+M.E. (Embedded System Technologies)Thesis
+Title:
+Self-modifiable Mixed-signal SoC Architecture for Embedded
+Applications
+In this thesis, coarse-grain SoC architecture has been proposed.The proposed architecture addresses on-chip adaptation and self-modification through real-time circuit modification algorithms by combining a mixed-signal dynamically reconfigurable hardware with a microcontroller. It is targeted at high-throughput and temporal constrained embedded systems.
+B.E. (Electronics and Communication Engineering) Thesis
+Title:
+Design and Implementation of Spironet using VLSI
+The simulation of Spirometer, a device to calculate lung parameter for diagnosis and management of respiratory disorders, was implemented using VLSI technique. It is extremely complex to estimate the reference values of lung parameters obtained by Spirometry due to several potential source of variability ranging from individual characteristics to technical aspects. This project is concerned with the design of a Spironet, a neural network processor which implements back propagation algorithm to generate spirometric reference values providing more speed factor and accuracy in computation.
+Manual Publications
+“1152EC237Embedded Systems and Robotics Laboratory”, VelTechRangarajanDr.Sagunthala R&D Institute of Science and Technology, Chennai, February
+“1152EC255 Embedded C Programming Laboratory”, VelTechRangarajanDr.Sagunthala R&D Institute of Science and Technology, Chennai, November
+“2161EC207 Embedded Linux and Device Drivers Laboratory”, VelTechRangarajanDr.Sagunthala R&D Institute of Science and Technology, Chennai, February
+“1151EC217Embedded Operating System and Device Drivers Laboratory”, VelTechRangarajanDr.Sagunthala R&D Institute of Science and Technology, Chennai, January
+“1151EC302 Digital Electronics Laboratory”, VelTechRangarajanDr.Sagunthala R&D Institute of Science and Technology, Chennai, November
+“2161EC309 Real Time Operating System Laboratory”, VelTechRangarajanDr.Sagunthala R&D Institute of Science and Technology, Chennai, April
+“1151EC303 Microprocessor and Microcontroller Laboratory”, VelTechRangarajanDr.Sagunthala R&D Institute of Science and Technology, Chennai, April
+“1152EC214 Real Time Operating System Laboratory”, VelTechRangarajanDr.Sagunthala R&D Institute of Science and Technology, Chennai, April
+“14L513 Digital Signal Processing Laboratory”, Karpagam College of Engineering, Coimbatore, October
+“EC2357VLSI Design Laboratory”, SSM College of Engineering, Komarapalayam, January
+
+
+──────────────────────────────────────────────────────────────────────
+  JOURNAL ARTICLES  (35 total)
+──────────────────────────────────────────────────────────────────────
+
+  [1] Simple LASER Tracking Algorithm using Programmable System on Chip (PSoC) for Visible Light Communication (VLC)
+      Citation  : ShaherDwik, S.Natarajan, Tarek al Musalliand Mohammad Amaya, “Simple LASER Tracking Algorithm using Programmable System on Chip (PSoC) for Visible Light Communication (VLC)”, Optical Memory and Neural Networks,Vol. 31, No. 3, pp.296-308, September 2022
+      Publisher : Springer
+      URL       : https://www.amrita.edu/publication/simple-laser-tracking-algorithm-using-programmable-system-on-chip-psoc-for-visible-light-communication-vlc/
+
+  [2] A Compact MIMO Antenna with Electromagnetic Bandgap Structure for Isolation Enhancement
+      Citation  : 9.	R.Sanmugasundaram, S.Natarajan and R.Rajkumar, “A Compact MIMO Antenna with Electromagnetic Bandgap Structure for Isolation Enhancement”, Progress in Electromagnetics Research C, Vol. 107, pp.233-244, January 2021. (SCIE, Scopus)
+      URL       : https://www.amrita.edu/publication/a-compact-mimo-antenna-with-electromagnetic-bandgap-structure-for-isolation-enhancement/
+
+  [3] Device Driver Development of Home Automation using Raspberry Pi4
+      Citation  : Priyadharshini.S, S.Natarajan and S.Kavitha, “Device Driver Development of Home Automation using Raspberry Pi4”, International Journal of Advanced Research in Engineering and Technology, Vol. 12, No. 2, pp.261-266, February 2021. (Scopus)
+      URL       : https://www.amrita.edu/publication/device-driver-development-of-home-automation-using-raspberry-pi4/
+
+  [4] A high Isolation Multiband MIMO Antenna without Decoupling Structure for WLAN/WiMAX/5G Applications
+      Citation  : D.Dileepan, S.Natarajan and R.Rajkumar, “A high Isolation Multiband MIMO Antenna without Decoupling Structure for WLAN/WiMAX/5G Applications”, Progress in Electromagnetics Research C, Vol. 112, pp.207-219, May 2021. (SCIE, Scopus)
+      URL       : https://www.amrita.edu/publication/a-high-isolation-multiband-mimo-antenna-without-decoupling-structure-for-wlan-wimax-5g-applications/
+
+  [5] A Compact Decagon Ring-shaped Multiband Antenna forWLAN/WiMAX/WAVE/Satellite applications
+      Citation  : D.Dileepan, S.Natarajan and R.Rajkumar, “A Compact Decagon Ring-shaped Multiband Antenna forWLAN/WiMAX/WAVE/Satellite applications”, Journal of Applied Science and Engineering, Vol. 24, No. 5, pp.757-761, May 2021. (SCI, Scopus)
+      Publisher : ”, Journal of Applied Science and Engineering
+      URL       : https://www.amrita.edu/publication/a-compact-decagon-ring-shaped-multiband-antenna-forwlan-wimax-wave-satellite-applications/
+
+  [6] A Compact CPW-fed wideband antenna with circular fractal elements for multiband operations
+      Citation  : D.Dileepan, S.Natarajan and R.Rajkumar, “A Compact CPW-fed wideband antenna with circular fractal elements for multiband operations”, International Journal of Engineering Systems Modelling and Simulation, Vol. 12, No. 2/3, pp.120-126, May 2021. (SCI, Scopus)
+      URL       : https://www.amrita.edu/publication/a-compact-cpw-fed-wideband-antenna-with-circular-fractal-elements-for-multiband-operations/
+
+  [7] USB Device Driver Development of Image Processing using Raspberry Pi4 via Thingspeak
+      Citation  : Priyadharshini.S, S.Natarajan and S.Kavitha, “USB Device Driver Development of Image Processing using Raspberry Pi4 via Thingspeak”, SSRG International Journal of Electronics and Communication Engineering, Vol. 8, No. 6, pp.1-3, June 2021
+      URL       : https://www.amrita.edu/publication/usb-device-driver-development-of-image-processing-using-raspberry-pi4-via-thingspeak/
+
+  [8] A Compact Complementary Split Ring Resonator-based Notch Design for Wireless Access for Vehicular Environment/WLAN/ITU Band Application
+      Citation  : R.Sanmugasundaram, S.Natarajan and R.Rajkumar, “A Compact Complementary Split Ring Resonator-based Notch Design for Wireless Access for Vehicular Environment/WLAN/ITU Band Application”, Futuristic Communication and Network Technologies, Lecture Notes in Electrical Engineering, Springer, Vol. 792, pp.403-411, October 2021. (Scopus)
+      Publisher : Springer
+      URL       : https://www.amrita.edu/publication/a-compact-complementary-split-ring-resonator-based-notch-design-for-wireless-access-for-vehicular-environment-wlan-itu-band-application/
+
+  [9] Contactless Automated Hand Sanitizer
+      Citation  : S.Natarajan, Arjun Sarraf, Niraj Kumar and P.Rochis, “Contactless Automated Hand Sanitizer”, International Journal of Innovative Research in Engineering, Vol. 2, No. 6, pp.8-10, December 2021
+      URL       : https://www.amrita.edu/publication/contactless-automated-hand-sanitizer/
+
+  [10] Design and Implementation of an RGB LED Matrix Display for Embedded Applications
+      Citation  : S.Dwik, M.Amaya and S.Natarajan, “Design and Implementation of an RGB LED Matrix Display for Embedded Applications”, International Journal of Innovative Technology and Exploring Engineering, Vol. 9, No. 3, pp.2337-2343, January 2020
+      URL       : https://www.amrita.edu/publication/design-and-implementation-of-an-rgb-led-matrix-display-for-embedded-applications/
+
+  [11] Ultrawideband Notch Antenna with EBG Structures for WiMAX and Satellite Application
+      Citation  : R.Sanmugasundaram, S.Natarajan and R.Rajkumar, “Ultrawideband Notch Antenna with EBG Structures for WiMAX and Satellite Application”, Progress in Electromagnetics Research Letters, Vol. 91, pp.25-32, April 2020. (SCIE, Scopus)
+      URL       : https://www.amrita.edu/publication/ultrawideband-notch-antenna-with-ebg-structures-for-wimax-and-satellite-application/
+
+  [12] Low-Cost Interface for Light Communication Transceivers
+      Citation  : S.Natarajan andN.Ramadass, “Low-Cost Interface for Light Communication Transceivers”, Specialty Journal of Engineering and Applied Science, Vol. 4, No. 3, pp. 87 – 94, July 2019
+      URL       : https://www.amrita.edu/publication/low-cost-interface-for-light-communication-transceivers/
+
+  [13] Coplanar Waveguide fed MIMO RDR Antenna for ISM Band Frequencies
+      Citation  : D.Dileepan, R.Sanmugasundaram and S.Natarajan, “Coplanar Waveguide fed MIMO RDR Antenna for ISM Band Frequencies”, IOP Conference Series: Materials Science and Engineering, Vol. 590, pp.1-6, October 2019.(Scopus)
+      URL       : https://www.amrita.edu/publication/coplanar-waveguide-fed-mimo-rdr-antenna-for-ism-band-frequencies/
+
+  [14] Modelling and Simulation of Two-Dimensional Position Sensitive Detector (PSD) Sensor
+      Citation  : S.Dwik and S.Natarajan, “Modelling and Simulation of Two-Dimensional Position Sensitive Detector (PSD) Sensor”, International Journal of Innovative Technology and Exploring Engineering, Vol. 9, No. 1, pp.744-753, November 2019. (Scopus)
+      URL       : https://www.amrita.edu/publication/modelling-and-simulation-of-two-dimensional-position-sensitive-detector-psd-sensor/
+
+  [15] Orientation Independent Shape Detection using Tangential XOR Residue Method for Machine Vision
+      Citation  : S.Natarajan, N.Ramadass andY.V.Ramana Rao, “Orientation Independent Shape Detection using Tangential XOR Residue Method for Machine Vision”, International Journal of Imaging and Robotics, Vol. 18, No. 4, pp. 186 – 192, August 2018
+      URL       : https://www.amrita.edu/publication/orientation-independent-shape-detection-using-tangential-xor-residue-method-for-machine-vision/
+
+  [16] Design of CPW Antenna for Network Applications
+      Citation  : R.Sanmugasundaram, D.Dileepan andS.Natarajan, “Design of CPW Antenna for Network Applications”, International Journal of Engineering and Technology, Vol. 7, No. 4, pp. 2525 – 2527, September 2018.(Scopus)
+      URL       : https://www.amrita.edu/publication/design-of-cpw-antenna-for-network-applications/
+
+  [17] Automotive Vehicle to Everything (V2X) Communication using IoT
+      Citation  : Janani.P, Siddhant.V, A.K.Sinha and S.Natarajan, “Automotive Vehicle to Everything (V2X) Communication using IoT”,Springer Lecture Notes on Data Engineering and Communications Technologies, Vol. 26, pp. 283 – 291, December 2018.(Scopus)
+      Publisher : Springer
+      URL       : https://www.amrita.edu/publication/automotive-vehicle-to-everything-v2x-communication-using-iot/
+
+  [18] A Concurrent Error Detection Scheme for Totally Self-Checking FPGA Look-up Table
+      Citation  : S.Natarajan and V.Deepa, “A Concurrent Error Detection Scheme for Totally Self-Checking FPGA Look-up Table”, ICTACT Journal on Microelectronics, Vol. 1, No. 4, pp. 151 – 154, January 2016
+      URL       : https://www.amrita.edu/publication/a-concurrent-error-detection-scheme-for-totally-self-checking-fpga-look-up-table/
+
+  [19] Scalable Error Detection Codes (SEDC) for Unidirectional Errors
+      Citation  : S.Natarajan and N.Ramadass, “Scalable Error Detection Codes (SEDC) for Unidirectional Errors”, Inventi Rapid: Electronic Component, Vol. 2016, No. 2, pp. 1 – 6, February 2016
+      URL       : https://www.amrita.edu/publication/scalable-error-detection-codes-sedc-for-unidirectional-errors-2/
+
+  [20] Scalable Error Detection Codes (SEDC) for Unidirectional Errors
+      Citation  : S.Natarajan and N.Ramadass, “Scalable Error Detection Codes (SEDC) for Unidirectional Errors”, Inventi Impact: Electronic Component, Vol. 2016, No. 2, pp. 53 – 58, April 2016
+      URL       : https://www.amrita.edu/publication/scalable-error-detection-codes-sedc-for-unidirectional-errors/
+
+  [21] Evaluating Transient Errors in Electrical Circuits
+      Citation  : V.Sharmilaraj and S.Natarajan, “Evaluating Transient Errors in Electrical Circuits”, International Journal of Computational Research and Development, Vol. 1, No. 2, pp. 22 – 25, November 2016
+      URL       : https://www.amrita.edu/publication/evaluating-transient-errors-in-electrical-circuits/
+
+  [22] Subpixel based Image Scaling using Continuous Domain Analysis
+      Citation  : G.K.JakirHussain and S.Natarajan, “Subpixel based Image Scaling using Continuous Domain Analysis”, International Journal of Computational Research and Development, Vol. 1, No. 2, pp. 92 – 96, November 2016
+      Publisher : IEEE
+      URL       : https://www.amrita.edu/publication/subpixel-based-image-scaling-using-continuous-domain-analysis/
+
+  [23] Real Time kernel based Hot Spot Communication using Raspberry Pi
+      Citation  : K.Tamilselvan, A.Satheesh and S.Natarajan, “Real Time kernel based Hot Spot Communication using Raspberry Pi”, International Journal for Scientific Research and Development, Vol. 3, No. 2, pp. 273 – 276, May 2015
+      URL       : https://www.amrita.edu/publication/real-time-kernel-based-hot-spot-communication-using-raspberry-pi/
+
+  [24] Analysis of Redundant based Fault Tolerant Techniques for Embedded System
+      Citation  : V.Priyanga, V.UmaMaheswari, T.Venkatesh, S.Saravanan, P.Loganath and S.Natarajan, “Analysis of Redundant based Fault Tolerant Techniques for Embedded System”, International Journal of Applied Engineering Research, Vol. 10, No. 38, pp. 28896 – 28901, May 2015
+      URL       : https://www.amrita.edu/publication/analysis-of-redundant-based-fault-tolerant-techniques-for-embedded-system/
+
+  [25] Design and Implementation of Embedded Unit for Vehicle Tracking and Automobile Accident Mitigation
+      Citation  : G.Revathi and S.Natarajan, “Design and Implementation of Embedded Unit for Vehicle Tracking and Automobile Accident Mitigation”, National Conference on Computer, Communication and Signal Processing (NCCCSP‘13), pp. 49 – 52, April 2013
+      URL       : https://www.amrita.edu/publication/design-and-implementation-of-embedded-unit-for-vehicle-tracking-and-automobile-accident-mitigation/
+
+  [26] Totally Self-Checking(TSC) VLSI Circuits using Scalable Error Detection Coding (SEDC) Technique
+      Citation  : S.Natarajan, FarhadMehdipour, J.A.Lee, N.Ramadassand Y.V.Ramana Rao, “Totally Self-Checking(TSC) VLSI Circuits using Scalable Error Detection Coding (SEDC) Technique”, 5th Asian Symposium on Quality Electronic Design (asQED 2013), pp. 72 – 79, August 2013
+      Publisher : IEEE
+      URL       : https://www.amrita.edu/publication/totally-self-checkingtsc-vlsi-circuits-using-scalable-error-detection-coding-sedc-technique/
+
+  [27] Scalable Error Detection Coding© (SEDC) Algorithm for Totally Self-Checking (TSC) Circuits
+      Citation  : S.Natarajan, J.A.Lee, F.Mehdipour, N.Ramadass and Y.V.Ramana Rao, “Scalable Error Detection Coding© (SEDC) Algorithm for Totally Self-Checking (TSC) Circuits”, Consumer Electronics Times, Vol. 2, Issue 3, pp. 116 – 123, July 2013, [Special Invited Paper].
+      URL       : https://www.amrita.edu/publication/scalable-error-detection-coding-sedc-algorithm-for-totally-self-checking-tsc-circuits/
+
+  [28] Self-Checking Look-up Tables using Scalable Error Detection Coding (SEDC) Scheme
+      Citation  : S.Natarajan and J.A. Lee, “Self-Checking Look-up Tables using Scalable Error Detection Coding (SEDC) Scheme”, Journal of Semiconductor Technology and Science, Vol. 13, No. 5, pp. 415 – 422, October 2013. (SCIE, Scopus)
+      URL       : https://www.amrita.edu/publication/self-checking-look-up-tables-using-scalable-error-detection-coding-sedc-scheme/
+
+  [29] Ratio-Modified Block Truncation Coding Algorithms for Reduced Bitrates
+      Citation  : S.Natarajan and Y.V.Ramana Rao, “Ratio-Modified Block Truncation Coding Algorithms for Reduced Bitrates”, The Imaging Science Journal, Vol. 59, No. 1, pp. 25 – 31, February 2011. (SCIE, Scopus)
+      URL       : https://www.amrita.edu/publication/ratio-modified-block-truncation-coding-algorithms-for-reduced-bitrates/
+
+  [30] State-based Dynamic Multi-Alphabet Arithmetic Coding
+      Citation  : S.Natarajan, N.Ramadass and Y.V.Ramana Rao, “State-based Dynamic Multi-Alphabet Arithmetic Coding”, The Imaging Science Journal,  Vol. 57, No. 1, pp. 30 – 36, February 2009. (SCIE, Scopus)
+      URL       : https://www.amrita.edu/publication/state-based-dynamic-multi-alphabet-arithmetic-coding-2/
+
+  [31] Modified Log-Exp based Image Compression Algorithm
+      Citation  : S.Natarajan and Y.V.Ramana Rao, “Modified Log-Exp based Image Compression Algorithm”, International Journal of Computer Science and Network Security, Vol. 8, No. 9, pp. 179 – 184, September 2008
+      URL       : https://www.amrita.edu/publication/modified-log-exp-based-image-compression-algorithm/
+
+  [32] Dynamically Reconfigurable (Self-modifiable) architecture for Embedded System-on-Chip applications
+      Citation  : N.Ramadass, S.Natarajan and J.Raja Paul Perinbam, “Dynamically Reconfigurable (Self-modifiable) architecture for Embedded System-on-Chip applications”, Information Technology Journal, Vol. 6, No. 1, pp. 66 – 74, January 2007 (Scopus)
+      URL       : https://www.amrita.edu/publication/dynamically-reconfigurable-self-modifiable-architecture-for-embedded-system-on-chip-applications/
+
+  [33] DRESPA: An Integrated System for Reconfigurable High-speed Signal Processing Applications
+      Citation  : N.Ramadass, S.Natarajan and J.Raja Paul Perinbam, “DRESPA: An Integrated System for Reconfigurable High-speed Signal Processing Applications”, International Journal of Computer Science and Network Security, Vol. 7, No. 8, pp. 1 – 7, August 2007
+      URL       : https://www.amrita.edu/publication/drespa-an-integrated-system-for-reconfigurable-high-speed-signal-processing-applications/
+
+  [34] Dynamically Reconfigurable Embedded Architecture-An Alternative to Application-Specific Digital Signal Processing Architectures
+      Citation  : N.Ramadass, S.Natarajan and J.Raja Paul Perinbam, “Dynamically Reconfigurable Embedded Architecture-An Alternative to Application-Specific Digital Signal Processing Architectures”, Journal of Computer Science, Vol. 3, No. 10, pp. 823 – 828, October 2007
+      URL       : https://www.amrita.edu/publication/dynamically-reconfigurable-embedded-architecture-an-alternative-to-application-specific-digital-signal-processing-architectures/
+
+  [35] State-based Dynamic Multi-Alphabet Arithmetic Coding
+      Citation  : S.Natarajan, N.Ramadass and Y.V.Ramana Rao, “State-based Dynamic Multi-Alphabet Arithmetic Coding”, The Imaging Science Journal,  Vol. 57, No. 1, pp. 30 – 36, February 2009. (SCIE, Scopus)
+      URL       : https://www.amrita.edu/publication/state-based-dynamic-multi-alphabet-arithmetic-coding/
+
+──────────────────────────────────────────────────────────────────────
+  BOOKS  (4 total)
+──────────────────────────────────────────────────────────────────────
+
+  [1] Real Time Operating System Laboratory Manual
+      Citation  : S.Natarajan, “Real Time Operating System Laboratory Manual”, Nats Innovation Factory, ISBN: 978-93-5426-763-5, January2021
+      URL       : https://www.amrita.edu/publication/real-time-operating-system-laboratory-manual/
+
+  [2] Lecture Notes on Digital Electronics
+      Citation  : S.Natarajan, “Lecture Notes on Digital Electronics”, Nats Innovation Factory, ISBN: 978-93-5267-426-8, October 2019
+      URL       : https://www.amrita.edu/publication/lecture-notes-on-digital-electronics/
+
+  [3] New Algorithms for Gray Scale Image Compression
+      Citation  : S.Natarajan, Y.V.Ramana Rao, “New Algorithms for Gray Scale Image Compression”, Lambert Academic Publishing, ISBN: 978-613-9-88653-1, July2018
+      URL       : https://www.amrita.edu/publication/new-algorithms-for-gray-scale-image-compression/
+
+  [4] Lecture Notes on Digital Signal Processing
+      Citation  : S.Natarajan, “Lecture Notes on Digital Signal Processing”, Nats Innovation Factory, ISBN: 978-93-5267-425-1, November 2016
+      URL       : https://www.amrita.edu/publication/lecture-notes-on-digital-signal-processing/
+
+──────────────────────────────────────────────────────────────────────
+  TEXT BOOKS AUTHORED
+──────────────────────────────────────────────────────────────────────
+Honors and Awards
+2022 : Motor Control Innovation EEWeb Design Contest Winner,
+Awarded by EEWeb, Arduino, Altium, Amzonand Aspencore Network.
+2021 : Altium Designer Pro Licensee,
+Awarded by Altium with free 5-month license for EEWeb Design Contest.
+2021 : Top 5 in Level-1 of EEWeb Design Contest,
+Awarded by EEWeb.
+2021 : ARM Educator
+Awarded by ARM to access complete course materials for RTOS, Embedded Linux and Embedded Systems Design.
+2018 : ARM Educator
+Awarded by ARM to access complete course materials for RTOS & Programming and Embedded Linux.
+2018 : ARM Software Licensee
+Awarded by ARM with 100 licenses for Keil MDK Professional Version.
+2017 : Best paper
+Award Awarded by National Conference on Small Satellites Technology and Applications.
+2017 : MicriumμC/OS-III Authorized Maker Licensor
+Granted by Micrium Embedded Software, Silicon Labs.
+2017 : Best Idea Award
+Awarded by Maxim Integrated as one among the 17 Best ideas on the theme “Secure Embedded Systems”.
+2017 : Research Project Seed Funding
+Awarded by VelTechRangarajanDr.Sagunthala R&D Institute of Science and Technology, Chennai.
+2015 : National Level Two-Day Workshop Funding
+Awarded by IEEE India Electron Devices Society chapter.
+2015 : One-Day Workshop Funding
+Awarded by Karpagam College of Engineering, Coimbatore.
+2015 : Young Faculty Award
+Awarded by Venus International Foundationin Engineering/Electronics.
+2013 : Research Promotion Scheme Funding
+Awarded by All India Council for Technical Education, Government of India.
+2012 : Visiting Researcher
+Awarded by Computer System Lab, Chosun University, South Korea.
+2012 : Research Project Funding
+Awarded by S.S.M. College of Engineering, Komarapalayam.
+2011 : Post-Doctoral Fellowship
+Awarded by Computer System Lab, Chosun University, South Korea.
+2007 : Senior Research Fellowship
+Awarded byCouncil for Scientific and Industrial Research, Government of India.
+2005 : University Gold Medal
+, Awarded by AnnaUniversity-Chennai, India for M.E. degree.
+2003 : Scientist
+, Entitled by Dr.A.P.J.AbdulKalam.
+
+
+──────────────────────────────────────────────────────────────────────
+  ACHIEVEMENTS & AWARDS
+──────────────────────────────────────────────────────────────────────
+Industrial Consultancy Services
+Autocollimator Design
+(On Going, 2019)
+Prisms India Pvt. Ltd., Pondicherry, India
+Indigenous design and implementation of a positional sense detector based autocollimator.
+Embedded Digital Camera-based Surveillance System
+(6 Months, 2017)
+Work done at VelTechRangarajanDr.Sagunthala R&D Institute of Science and Technology, Chennai
+Implementation of an embedded digital camera with SD card storage for use in surveillance systems.
+Body Mass Index Measurement System
+(8 Months, 2015)
+Giri Brothers, Chennai, India
+Design and development of height measurement system using light technology.
+Embedded SD/MMC Card Interface
+(4 Months, 2014)
+Work done at United Institute of Technology, India
+Implementation of an embedded interface for SD/MMC card system for use in embedded systems.
+RF-based Home Appliance Control & Regulation
+(1 Month, 2013)
+WeeDoo Constructions, Gobichettypalayam, India
+Implementation of an embedded RF-based transmitting unit and receiving unit for controlling and regulating home appliances.
+Embedded Camera Interface
+(1 Month, 2013)
+Work done at SSM College of Engineering, India
+Implementation of an embedded interface for serial camera system for use in embedded systems.
+Vehicle Tracking and Location-based Accident Mitigation System
+(4 Months, 2012)
+Work doneat SSM College of Engineering, India
+Design and implementation of an embedded unit for vehicle tracking and accidentmitigation with custom designed application software. The server side software is also developed.
+Camera Device Driver
+(1 Month, 2012)
+Work done at SSM College of Engineering, India
+Implementation of a software driver for serial camera system for use in embedded systems.
+GSM (SMS) Emulator
+(2 Weeks, 2012)
+Work doneat SSM College of Engineering, India
+Implementation of a test platform for prototyping GSM-based projects. All the AT commands related to SMS is supported.
+GPS Emulator
+(2 Weeks, 2012)
+Work doneat SSM College of Engineering, India,
+Implementation of a test platform for prototyping GPS-based projects. The real-time data generated is in NMEA format and compatible with Google Earth and Google Maps also.
+Accident Mitigation System
+(3 Months, 2011)
+Work done at Bannari Amman Institute of Technology, India
+Designed a NXP ATOP Microcontroller-based accident detector and location indicator with custom designed application software.
+Webcam-basedEnglish-to-Tamil Translation System
+(2 Months, 2011)
+Work done at Bannari Amman Institute of Technology, India
+Designed and developed a PC-based image processing system for recognizing specific englishfonts and translating the recognized words to tamil.
+Detection of Missing Balls in Spindle-type Ball Bearing
+(3 Months, 2010)
+ISIRA, Chennai, India
+Designed and developed a PC-based image processing system with custom designed application.
+Touch Screen-based Embedded Device Control System
+(2 Months, 2010)
+V Tec Embedded and Software Solutions, Coimbatore, India,
+Designed and developed an 8051 Microcontroller-based device control system using touch screen interface.
+LorryWeight Monitoring System
+(2 Months, 2010)
+Giri Brothers, Chennai, India,
+Designed and developed an 8051 Microcontroller, load-cell and GSM-based system for detecting the weight change in lorriesand indicating via an SMS.
+Autoleveller for Textile Yarn Draw-Frame Machine
+(6 Months, 2010),
+Sheltronics, Coimbatore, India,
+Developed an algorithm and designed a real-time signal processing system for generating the evenness deviation spectrogram.
+Camera-assisted Robot Navigation System
+(3 Months, 2009)
+Work done at Sri Krishna College of Engineering and Technology, India,
+Designed and developed a PC and a centralized camera-based image processing system for assisting in the navigation of a robot.
+Short-Messaging Service (SMS)-based Cost Indication System
+(3 Months, 2009) ,
+Suguna Chickens, Coimbatore, India,
+Designed and developed an 8051 Microcontroller and GSM-based system for indicating the cost of poultry food to dealers, based on poultry farm data.
+GPS, GSM-based College Bus Location Identification System
+(5 Months, 2009),
+Work done at Sri Krishna College of Engineering and Technology, India,
+Designed and developed an 8051 Microcontroller, GPS and GSM-based system for indicating the location of college bus within the city.
+Hand-held Ration Shop Smart Card Reader
+(1 Months, 2006) ,
+Work done at
+College of Engineering, Anna
+University – Chennai
+, India,
+Tested and validated the proper working of the smart card reader to be implemented in ration shops by Government of Tamilnadu, India.
+Beverage Vending Machine
+(11 Months, 2005),
+Butterfly Enterprises, Chennai, India,
+Designed and developed an 8051-based beverage vending machine consisting of 3 tasks running concurrently.
+
+
+──────────────────────────────────────────────────────────────────────
+  CONFERENCES ORGANIZED
+──────────────────────────────────────────────────────────────────────
+Courses Taught
+VelTechRangarajanDr.Sagunthala R&D Institute of Science and Technology
+, India
+Real Time Systems with FPGA for Ph.D.
+Research Methodologies for Ph.D.
+Hardware Software CoDesign for Ph.D.
+Software Technologies for Embedded Systems for M.Tech. Embedded Systems and Technologies
+System on Chip Architecture for M.Tech. Embedded Systems and Technologies
+Embedded Operating System and Device Drivers for M.Tech. Embedded Systems and Technologies
+Real Time Operating System for M.Tech. Embedded Systems and Technologies
+Embedded Linux and Device Drivers for M.Tech. Embedded Systems and Technologies
+Embedded C Programming for B.Tech. Electronics &Communication Engineering
+Embedded Operating System and Device Drivers for B.Tech. Electronics &Communication Engineering
+Real Time Operating System for B.Tech. Electronics &Communication Engineering
+Embedded Operating System and Device Drivers for B.Tech. Electronics &Communication Engineering
+Microprocessor and Microcontroller Lab for B.Tech. Electronics &Communication Engineering
+Digital Electronics for B.Tech. Electronics &Communication Engineering
+Embedded System and Device Drivers for B.Tech. Mechanical Engineering
+Karpagam College of Engineering
+, India
+ASIC Design for M.E. VLSI Design
+VLSI Signal Processing for M.E. VLSI Design
+DSP Processor Architecture and  Programming for M.E. Communication Systems
+Embedded System Laboratory for B.E. Electronics and Instrumentation Engineering
+Digital Signal Processing for B.E. Electronics and Communication Engineering
+Digital Signal Processing Laboratory for B.E. Electronics and Communication Engineering
+Digital Signal Processing for B.E. Electronics and Instrumentation Engineering
+Micro Electro Mechanical Systems for B.E. Electronics and Communication Engineering
+United Institute of Technology
+, India
+Image Processing and Analysis for M.E. Computer Science and Engineering
+Linear Integrated Circuits for B.E. Electronics and Communication Engineering
+Signals and Systems for B.E. Electronics and Communication Engineering
+SSM College of Engineering
+, India
+Computer Architecture and Parallel Processing for M.E. Applied Electronics
+VLSI Signal Processing for M.E. Applied Electronics
+Embedded Systems for B.E. Electronics and Communication Engineering
+VLSI Design for B.E. Electronics and Communication Engineering
+Electric Circuits and Electron Devices for B.E. Electronics and Communication Engineering
+Bannari Amman Institute of Technology
+, India
+Embedded Real-time Systems for M.E. Embedded System
+Real-time Operating System for M.E. Embedded System
+Embedded System Design Laboratoryusing 8051 and FPGA for M.E. Embedded System
+RTOS Programming Laboratory using 8051 and mC/OS-II for M.E. Embedded System
+Basic VLSI Design for B.E. Electronics and Communication Engineering
+Creativity and Innovationfor B.E. Electronics and Communication Engineering
+Concepts of Electronic System Design for B.E. Electronics and Communication Engineering
+Sri Krishna College of Engineering and Technology
+, India
+Microprocessor Architecture for B.E. Electronics and Communication Engineering
+Microcontroller System Design for B.E. Electronics and Communication Engineering
+Signals and Systems for B.E. Electronics and Communication Engineering
+Digital Image Processing for B.E. Electronics and Communication Engineering
+Microprocessor and Microcontroller Laboratory forB.E. Electronics and Communication Engineering
+VLSI Design Laboratory using FPGA for B.E. Electronics and Communication Engineering
+Amrita VishwaVidyapeetham
+, India
+Real-time Operating System for B.E. Electronics and Communication Engineering
+Microprocessor and Microcontroller Laboratory for B.E. Electronics and Communication Engineering
+
+
+══════════════════════════════════════════════════════════════════════

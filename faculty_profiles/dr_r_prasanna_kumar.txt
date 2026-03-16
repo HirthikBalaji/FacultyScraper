@@ -1,0 +1,233 @@
+══════════════════════════════════════════════════════════════════════
+  DR. R. PRASANNA KUMAR
+══════════════════════════════════════════════════════════════════════
+  Associate Professor, Department of Computer Science and Engineering, School of Computing, Chennai
+
+  Email      : r_prasannakumar@ch.amrita.edu
+  Profile    : https://www.amrita.edu/faculty/prasanna-kumar/
+  Scopus     : https://www.scopus.com/authid/detail.uri?authorId=56027004200
+  Photo      : https://webfiles.amrita.edu/2022/01/prasanna-kumar.jpg
+
+  Qualification     : BE, M.Tech., Ph.D
+  Research Interests: Data Analytics, Machine Learning, Theory of Computation, Compiler Design and Python Programming.
+
+
+──────────────────────────────────────────────────────────────────────
+  BIOGRAPHY
+──────────────────────────────────────────────────────────────────────
+Bio Dr. R. Prasanna Kumar currently serves as the Associate Professor, at the School of Computing, Chennai. With 22 years of experience in the field of teaching, Dr. R. Prasanna Kumar has established himself as an expert in several areas of computer science. His interests span across Data Analytics, Machine Learning, Theory of Computation, Compiler Design, and Python Programming. Currently, Dr. Kumar is supervising 8 Ph.D. research scholars and has successfully guided 8 M.E projects. Additionally, he serves as a Doctoral Committee Member for 10 Ph.D. Research Scholars. He has been invited as a guest lecturer and resource person for Faculty Development Programs, and has also contributed as a program committee member and session chair in various national and international conferences. Acts as Board of Studies Member for the programs B. Tech CSE and B. Tech CSE – AIE in Amrita Vishwa Vidyapeetham and BOS member for Anna University affiliated college for the B. E CSE program. Major Research Interests: Machine Learning Time Series Analysis Natural Language Processing Computer Vision
+
+
+──────────────────────────────────────────────────────────────────────
+  QUALIFICATIONS
+──────────────────────────────────────────────────────────────────────
+Qualification
+Degree
+Specialization
+Year of Graduation
+Institution
+Ph. D.
+Data Mining
+2017
+Anna University
+M. Tech.
+Computer Science and Engineering
+2006
+Dr. M.G.R. Educational and Research Institute
+B. E.
+Computer Science and Engineering
+2001
+University of Madras
+Certifications
+Cisco Networking Academy Certification on “Introduction to Cyber Security course”.
+ORACLE academy certification on “Database Programming with PL/SQL”.
+Cisco Networking Academy Certification on MODULE – I in CCNA.
+
+
+──────────────────────────────────────────────────────────────────────
+  EXPERIENCE
+──────────────────────────────────────────────────────────────────────
+Projects
+Consultancy Work
+Worked as subject matter expert with Sakshi Automation Solutions Private Limited in developing course contents as well as video lectures for NIT, Manipur for the subjects Data Mining & Big Data, Operating Systems, Computer Organization and Architecture.
+Worked for M- Tutor as an external subject matter expert and helped them in preparing course contents for the subjects Compiler Design, Formal Languages and Automata, Artificial Intelligence.
+
+
+──────────────────────────────────────────────────────────────────────
+  JOURNAL ARTICLES  (16 total)
+──────────────────────────────────────────────────────────────────────
+
+  [1] A Review on Big data based Deep Neural Network Reinforcement Learning Algorithms
+      Citation  : R. Prasanna Kumar, Rithani M., "A Review on Big data based Deep Neural Network Reinforcement Learning Algorithms", IAES International Journal of Artificial Intelligence, 2023. (Accepted)
+      Publisher : IAES International Journal of Artificial Intelligence
+      URL       : https://www.amrita.edu/publication/a-review-on-big-data-based-deep-neural-network-reinforcement-learning-algorithms/
+
+  [2] A Cross Lingual Machine Translation an Analysis Model for Low Resource Languages
+      Citation  : R. Prasanna Kumar, Sri surya, "A Cross Lingual Machine Translation an Analysis Model for Low Resource Languages," Springer (Accepted), 2023.
+      Publisher : Springer
+      URL       : https://www.amrita.edu/publication/a-cross-lingual-machine-translation-an-analysis-model-for-low-resource-languages/
+
+  [3] A review on big data based on deep neural network approaches
+      Citation  : Rithani M., R. Prasanna Kumar & Srinath Doss, "A review on big data based on deep neural network approaches," Artificial Intelligence Review (2023). DOI: https://doi.org/10.1007/s10462-023-10512-5
+      URL       : https://www.amrita.edu/publication/a-review-on-big-data-based-on-deep-neural-network-approaches/
+
+  [4] Lattice abstraction-based content summarization using baseline abstractive lexical chaining progress
+      Citation  : G. Bharathi Mohan & R. Prasanna Kumar "Lattice abstraction-based content summarization using baseline abstractive lexical chaining progress",  International Journal of Information Technology volume 15, pages 369–378 (2023)
+      Publisher : Springer Nature
+      URL       : https://www.amrita.edu/publication/lattice-abstraction-based-content-summarization-using-baseline-abstractive-lexical-chaining-progress/
+
+  [5] A Semantic Hybrid Model for Text Summarization using Sentence Concept Mapping
+      Citation  : G. Bharathi Mohan, R. Prasanna Kumar, "A Semantic Hybrid Model for Text Summarization using Sentence Concept Mapping", International Journal of Electrical and Computer Engineering (IJECE), ISSN 2088-8708, e-ISSN 2722-2578, 2023
+      URL       : https://www.amrita.edu/publication/a-semantic-hybrid-model-for-text-summarization-using-sentence-concept-mapping/
+
+  [6] An empirical study on machine learning algorithms for heart disease prediction
+      Citation  : R. Prasanna Kumar, “An empirical study on machine learning algorithms for heart disease prediction”, IAES International Journal of Artificial Intelligence , 2021.
+      Publisher : IAES International Journal of Artificial Intelligence
+      URL       : https://www.amrita.edu/publication/an-empirical-study-on-machine-learning-algorithms-for-heart-disease-prediction/
+
+  [7] Sequential feature selection for heart disease detection using random forest
+      Citation  : R. Prasanna Kumar, “Sequential feature selection for heart disease detection using random forest”, Iraqi Journal of Science, 2021.
+      Publisher : Iraqi Journal of Science
+      URL       : https://www.amrita.edu/publication/sequential-feature-selection-for-heart-disease-detection-using-random-forest/
+
+  [8] Grammar rule based sentiment analysis techniques for Tamil tweets classification using machine learning
+      Citation  : R. Prasanna Kumar, “Grammar rule based sentiment analysis techniques for Tamil tweets classification using machine learning”, CNC- Computers, Materials & Continua, 2021.
+      Publisher : CNC- Computers, Materials & Continua
+      URL       : https://www.amrita.edu/publication/grammar-rule-based-sentiment-analysis-techniques-for-tamil-tweets-classification-using-machine-learning/
+
+  [9] Extractive summarization approach for news articles based on selective features
+      Citation  : R. P. Chiney and R. Prasanna Kumar, “Extractive summarization approach for news articles based on selective features”, International Journal of Advanced Science and Technology, vol. 29, pp. 8215-8224, 2020.
+      Publisher : International Journal of Advanced Science and Technology
+      URL       : https://www.amrita.edu/publication/extractive-summarization-approach-for-news-articles-based-on-selective-features/
+
+  [10] Land Cover Mapping for LISS IV Multispectral Satellite Images Using Self Attention Convolutional Neural Network
+      Citation  : T. .Vignesh and R. Prasanna Kumar, “Land Cover Mapping for LISS IV Multispectral Satellite Images Using Self Attention Convolutional Neural Network”, International Journal of Advanced Science and Technology, vol. 29, pp. 231 - 239, 2020.
+      Publisher : International Journal of Advanced Science and Technology
+      URL       : https://www.amrita.edu/publication/land-cover-mapping-for-liss-iv-multispectral-satellite-images-using-self-attention-convolutional-neural-network/
+
+  [11] A Survey on Real-Time Automated Gridlock Control System
+      Citation  : R. Prasanna Kumar, “A Survey on Real-Time Automated Gridlock Control System”, International Journal of Innovative Research in Engineering & Management (IJIREM) , vol. 4, no. 1, 2017.
+      Publisher : International Journal of Innovative Research in Engineering & Management (IJIREM)
+      URL       : https://www.amrita.edu/publication/a-survey-on-real-time-automated-gridlock-control-system/
+
+  [12] Hazardous Gas Detection and Alerting Using Sensor
+      Citation  : R. Prasanna Kumar, “Hazardous Gas Detection and Alerting Using Sensor”, International Journal of Innovative Research in Engineering & Management (IJIREM) , vol. 4, no. 1, 2017.
+      Publisher : International Journal of Innovative Research in Engineering & Management (IJIREM)
+      URL       : https://www.amrita.edu/publication/hazardous-gas-detection-and-alerting-using-sensor/
+
+  [13] Data Perturbation Techniques for Privacy Preservation in Association Rule Mining
+      Citation  : T. Ravi and R. Prasanna Kumar, “Data Perturbation Techniques for Privacy Preservation in Association Rule Mining”, Australian Journal of Basic and Applied Sciences, vol. 9, no. 20, pp. 220-227, 2015.
+      Publisher : Australian Journal of Basic and Applied Sciences
+      URL       : https://www.amrita.edu/publication/data-perturbation-techniques-for-privacy-preservation-in-association-rule-mining/
+
+  [14] A non synthetic data perturbation technique for privacy preservation in association rule mining
+      Citation  : T. Ravi, R. Prasanna Kumar, and Napa, K. Kumar, “A non synthetic data perturbation technique for privacy preservation in association rule mining”, International Journal of Applied Engineering Research, vol. 9, no. 24, pp. 24311-24320, 2014.
+      Publisher : International Journal of Applied Engineering Research
+      URL       : https://www.amrita.edu/publication/a-non-synthetic-data-perturbation-technique-for-privacy-preservation-in-association-rule-mining/
+
+  [15] Enhancing Parallelism for K-Nearest Neighbor Query Pro- cessing using Customized Greedy Perimeter Stateless Routing in Wireless Sensor Networks
+      Citation  : R. Prasanna Kumar, “Enhancing Parallelism for K-Nearest Neighbor Query Pro- cessing using Customized Greedy Perimeter Stateless Routing in Wireless Sensor Networks”, International Journal of Computer Science and Technology, vol. 2, no. 1, 2011.
+      Publisher : International Journal of Computer Science and Technology
+      URL       : https://www.amrita.edu/publication/enhancing-parallelism-for-k-nearest-neighbor-query-pro-cessing-using-customized-greedy-perimeter-stateless-routing-in-wireless-sensor-networks/
+
+  [16] Quality of Service Based Trust Management System A Review
+      Citation  : R. Prasanna Kumar, “Quality of Service Based Trust Management System A Review”, International Journal of Engineering Science and Technology , vol. 3, 2011.
+      Publisher : International Journal of Engineering Science and Technology
+      URL       : https://www.amrita.edu/publication/quality-of-service-based-trust-management-system-a-review/
+
+──────────────────────────────────────────────────────────────────────
+  CONFERENCE PROCEEDINGS  (1 total)
+──────────────────────────────────────────────────────────────────────
+
+  [1] A Comprehensive Survey on Topic Modeling in Text Summarization
+      Citation  : R. Prasanna Kumar, “A Comprehensive Survey on Topic Modeling in Text Summarization”, 5th International Conference on Micro-Electronics and Telecommunication Engineering, Springer book series on “Lecture Notes in Networks and Systems”. 2021.
+      Publisher : 5th International Conference on Micro-Electronics and Telecommunication Engineering, Springer book series on “Lecture Notes in Networks and Systems”.
+      URL       : https://www.amrita.edu/publication/a-comprehensive-survey-on-topic-modeling-in-text-summarization/
+
+──────────────────────────────────────────────────────────────────────
+  TEXT BOOKS AUTHORED
+──────────────────────────────────────────────────────────────────────
+Awards
+Best Teacher Award
+Honored as
+“BESTTEACHER EXCELLENCE AWARD”
+for the year 2022, by THE INTERNATIONAL ASSOCIATION OF LIONS CLUB, September 11,2022 believed that teaching is not just a profession, but a passion.
+WIPRO
+Wipro Mission 10X Technology Learning Center Awarded
+“Mission 10X AWARD”
+for the Pursuit of Excellence in Engineering Education through Innovation Teaching and Learning on july 8, 2009.
+
+
+──────────────────────────────────────────────────────────────────────
+  ACHIEVEMENTS & AWARDS
+──────────────────────────────────────────────────────────────────────
+Teaching
+Courses Taught
+Data Mining and Data Warehousing
+Problem Solving and Algorithmic Thinking
+Machine Learning
+Natural Language Processing
+Time Series Analysis
+Compiler Design
+Theory of Computation
+Mathematical foundations for Computer Science
+Data Preparation and Analysis
+Elements of Computing
+Foundations of Data Science
+Theory of Computation
+Big Data Analytics
+C, C++, Java
+Software Project Management
+Natural Language Processing
+Artificial Intelligence
+Machine Learning
+Deep Learning
+Doctoral Advisor
+Presently supervising ‘8’ PhD students
+Research Scholars
+G. Bharathi Mohan
+R. Shenbagaraj
+Showri Rayalu Bandanadam
+Rithani.M
+Gundala Pallavi
+Shiva Ramalingam
+Satya Mohan
+Haja Mohideen
+
+
+──────────────────────────────────────────────────────────────────────
+  CONFERENCES ORGANIZED
+──────────────────────────────────────────────────────────────────────
+Keynote Addresses/ Invited Talks/ Panel Memberships
+Delivered a lecture on “Python Programming” hosted by Velammal International school, Chennai on March 6, 2023.
+Represented as a Guest Lecturer on “Machine learning methods and tools” hosted by the  Department of Artificial Intelligence and data science, Vel Tech High Tech engineering college, March 11, 2023
+Delivered a talk as a Guest Lecturer on “AI and  its Applications  “,  hosted by  Amrita Vidhyalayam Kovur ,March 14,2023.
+Delivered a talk as a Guest Lecturer on “Quantum Computing for NLP”,  hosted by  Department of Computer Science and Engineering , Sri Venkateswara College of Engineering – Chennai, February 20
+th
+-24
+th
+, 2023.
+Delivered a talk as a Guest Lecturer on “AI and  its Applications  “,  hosted by  Amrita Vidhyalayam K.K Nagar ,February 28, 2023.
+“AI and its Applications ”  for school students of Kendriya Vidyalaya, HVF was conducted by the faculty of AIE department on January 24, 2023.
+Presented a talk, as a Guest Lecturer on “Reasoning with uncertain knowledge” , hosted by Department of Artificial Intelligence and Data science, Vel Tech High Tech engineering college , November 1,2022.
+Presented a talk, as a Guest Lecturer for the training Program on “Cyber Security in Work place”, hosted by Government of Tamil Nadu, Anna College on June 29,2022.
+Delivered a talk in the Webinar on “Time Series Analysis” for the students of Galgotias University Noida in the month of August 2021.
+Panelist in the TV talk show for Dainik Jagran on the topic “Essential 21st Century Skills for Future Engineers – Problem Solving, Critical Thinking, Collaboration etc” in the month of July 2021.
+Delivered a talk in the International Symposium AI for Social Good on the topic “AI for Human Comfort” hosted by Amrita School of Engineering, Amritapuri in the month of July 2021.
+Delivered a talk on “Artificial Intelligence for Governance” for the Tamil Nadu Government Employees in December 2020.
+Delivered a talk in the Webinar on “Insights in Computer Science” a session on “SIR a Time Series Model” hosted by Department of CSE, Amrita School of Engineering, Bengaluru in the month of May 2020.
+Delivered a guest Lecture on the topic “Theory of Computation” in Shadhan Women’s College of Engineering and Technology, Hyderabad on 08 December 2019.
+Acted as resource person for one day FDP on “Introduction to Python programming” in MGR Educational and Research Institute on 13 July 2018.
+Delivered a guest lecture on “ Enhancing cloud operations using Big Data Analytics” at School of Engineering, Saveetha Institute of Medical and Technical Sciences on 05 February 2018.
+Delivered a guest Lecture on the topic “Python Programming” at Rajalakshmi Institute of Technology on 24.11.2017.
+Delivered a guest lecture on the topic “Push down Automata” at JNN Institute of Engineering on 10.8.2017.
+Delivered a guest lecture on “Graph Theory and Applications” at TJS Engineering College on 23.7.2016.
+Delivered a guest lecture on the topic “Push down Automata and Turing machines” at TJS Engineering College on 10.9.2015.
+Acted as resource person for a session on Python programming in the National workshop on Python Programming conducted at SA Engineering College on 31 August 2017.
+Acted as a session chair in the National Conference on Emerging Trends in Mathematical Sciences (NCETMS 2016) held on 22nd December 2016 conducted by Department of Humanities and Science, SA Engineering College.
+Acted as a session chair in the National Conference on Computing Communication & Information Technology (N3CIT 16) held on 7th April 2016 conducted by Department of Computer Science and Engineering, TJS Engineering College.
+Acted as resource person for two days in the Anna University sponsored FDP on Theory of Computation at RMK Engineering College on 16,17th June 2014.
+Acted as resource person for a session in the AICTE sponsored SDP on Web Services and SOA and delivered a talk on Quality of Services in SOA at AVC College of Engineering on 13th May 2010.
+
+
+══════════════════════════════════════════════════════════════════════

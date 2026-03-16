@@ -1,0 +1,196 @@
+══════════════════════════════════════════════════════════════════════
+  DR. G. DEENADAYALAN
+══════════════════════════════════════════════════════════════════════
+  Assistant Professor (OC), Department of Mechanical Engineering, School of Engineering, Chennai
+
+  Profile    : https://www.amrita.edu/faculty/mr-g-deenadayalan/
+  Scopus     : https://www.scopus.com/authid/detail.uri?authorId=57201581413
+  Photo      : https://webfiles.amrita.edu/2024/10/deenadayalan-amrita-faculty.jpg
+
+  Qualification     : BE, M.Tech., MSc
+  Research Interests: Control Systems, Kinematics and Dynamics of Robots, Load Carrying Robots, Mechatronic systems, Mobile Robots
+
+
+──────────────────────────────────────────────────────────────────────
+  BIOGRAPHY
+──────────────────────────────────────────────────────────────────────
+Bio Mr. G. Deenadayalan currently serves as Assistant Professor on Contract in the Department of Mechanical Engineering, Amrita School of Engineering, Amrita Vishwa Vidyapeetham, Chennai Campus. He has more than Nine years of Teaching and Industrial Experiences. He has published 12+Research Articles in Peer-reviewed International Journals (SCIE, ESCI, and Scopus-indexed journals with the highest Impact Factor of 4.321. In addition to that, he has attended various International Conferences, Faculty Development programs, Workshops, and Training Programs.
+
+
+──────────────────────────────────────────────────────────────────────
+  QUALIFICATIONS
+──────────────────────────────────────────────────────────────────────
+Qualifications
+2014 – 2016
+M.Tech-(Mechatronics)
+Vellore Institute of Technology, Vellore
+2015 – 2016
+M.Sc- (Control Eng., Robotics and Applied Informatics)
+Ecole Centrale de Nantes, Nantes, France.
+2009 – 2013
+B.E- (Mechanical Engineering)
+Anna Universty, Chennai
+.
+
+
+──────────────────────────────────────────────────────────────────────
+  EXPERIENCE
+──────────────────────────────────────────────────────────────────────
+Professional Appointments
+May 2022 to Present
+Faculty Associate,
+Amrita School of Engineering, Chennai Campus.
+July 2017- April 2022
+Assistant Professor,
+Hindustan Institute of Technology and science, Chennai.
+February 2016- August 2016
+Research Intern
+, IRCCyN-Institut de Recherche en Communications et Cybernétique de Nantes, Nantes, France.
+August 2013 – May 2014
+Lecturer
+, Sree Krishna College of Engineering, Vellore.
+
+
+──────────────────────────────────────────────────────────────────────
+  JOURNAL ARTICLES  (11 total)
+──────────────────────────────────────────────────────────────────────
+
+  [1] Bio-fuel production from Martynia annua L. seeds using slow pyrolysis reactor and its effects on diesel engine performance, combustion and emission characteristics
+      Citation  : Kumar RS, Sivakumar S, Joshuva A, Deenadayalan G, Vishnuvardhan R. Bio-fuel production from Martynia annua L. seeds using slow pyrolysis reactor and its effects on diesel engine performance, combustion and emission characteristics. Energy. 2021 Feb 15;217:119327.
+      Publisher : Energy
+      URL       : https://www.amrita.edu/publication/bio-fuel-production-from-martynia-annua-l-seeds-using-slow-pyrolysis-reactor-and-its-effects-on-diesel-engine-performance-combustion-and-emission-characteristics/
+
+  [2] Design and Development of 6 DOF Bipedal Robot and Its Walking Gaits1
+      Citation  : Ramanathan KC, Ganapathy D, Dhanraj JA, Mohan M. Design and Development of 6 DOF Bipedal Robot and Its Walking Gaits1. International Journal of Robotics and Automation. 2021;36(1).
+      Publisher : International Journal of Robotics and AutomatioN
+      URL       : https://www.amrita.edu/publication/design-and-development-of-6-dof-bipedal-robot-and-its-walking-gaits1/
+
+  [3] An insight on VMD for diagnosing wind turbine blade faults using C4. 5 as feature selection and discriminating through multilayer perceptron
+      Citation  : Joshuva, A., Sathish Kumar, R., Sivakumar, S, Deenadayalan, G., & Vishnuvardhan, R. (2020). An insight on VMD for diagnosing wind turbine blade faults using C4. 5 as feature selection and discriminating through multilayer perceptron. Alexandria Engineering Journal, 59(5), 3863-3879
+      Publisher : Alexandria Engineering Journal
+      URL       : https://www.amrita.edu/publication/an-insight-on-vmd-for-diagnosing-wind-turbine-blade-faults-using-c4-5-as-feature-selection-and-discriminating-through-multilayer-perceptron/
+
+  [4] Implementing Rotation Forest for Wind Turbine Blade Fault Diagnosis
+      Citation  : Joshuva, A., Deenadayalan, G., Sivakumar, S., Sathish Kumar, R., & Vishnuvardhan, R. (2019). Implementing Rotation Forest for Wind Turbine Blade Fault Diagnosis. International Journal of Recent Technology and Engineering, 8(2S11), 185-192.
+      Publisher : International Journal of Recent Technology and Engineering
+      URL       : https://www.amrita.edu/publication/implementing-rotation-forest-for-wind-turbine-blade-fault-diagnosis/
+
+  [5] Implementation of Rule based Classifiers for Wind Turbine Blade Fault Diagnosis using Vibration Signals
+      Citation  : Joshuva, A., Vishnuvardhan, R., Deenadayalan, G., Sathish Kumar, R., & Sivakumar, S. (2019). Implementation of Rule based Classifiers for Wind Turbine Blade Fault Diagnosis using Vibration Signals. International Journal of Recent Technology and Engineering, 8(2S11), 320-331.
+      Publisher : International Journal of Recent Technology and Engineering
+      URL       : https://www.amrita.edu/publication/implementation-of-rule-based-classifiers-for-wind-turbine-blade-fault-diagnosis-using-vibration-signals/
+
+  [6] Logistic Model Tree Classifier for Condition Monitoring of Wind Turbine Blades
+      Citation  : Joshuva, A., Deenadayalan, G., Sivakumar, S., Sathish Kumar, R., & Vishnuvardhan, R. (2019). Logistic Model Tree Classifier for Condition Monitoring of Wind Turbine Blades. International Journal of Recent Technology and Engineering, 8(2S11), 202-209.
+      Publisher : International Journal of Recent Technology and Engineering
+      URL       : https://www.amrita.edu/publication/logistic-model-tree-classifier-for-condition-monitoring-of-wind-turbine-blades/
+
+  [7] Research on Hyper pipes and Voting Feature Intervals Classifier for Condition Monitoring of Wind Turbine Blades using Vibration Signals
+      Citation  : Joshuva, A., Sivakumar, S., Vishnuvardhan, R., Deenadayalan, G., & Sathish Kumar, R. (2019). Research on Hyper pipes and Voting Feature Intervals Classifier for Condition Monitoring of Wind Turbine Blades using Vibration Signals. International Journal of Recent Technology and Engineering, 8(2S11), 310-319.
+      Publisher : International Journal of Recent Technology and Engineering
+      URL       : https://www.amrita.edu/publication/research-on-hyper-pipes-and-voting-feature-intervals-classifier-for-condition-monitoring-of-wind-turbine-blades-using-vibration-signals/
+
+  [8] Fault Diagnosis of Wind Turbine Blades using Histogram Features through Nested Dichotomy Classifiers
+      Citation  : Joshuva, A., Sivakumar, S., Sathish Kumar, R., Deenadayalan, G., & Vishnuvardhan, R. (2019). Fault Diagnosis of Wind Turbine Blades using Histogram Features through Nested Dichotomy Classifiers. International Journal of Recent Technology and Engineering, 8(2S11), 193-201.
+      Publisher : International Journal of Recent Technology and Engineering
+      URL       : https://www.amrita.edu/publication/fault-diagnosis-of-wind-turbine-blades-using-histogram-features-through-nested-dichotomy-classifiers/
+
+  [9] Experimental Investigation on mechanical Properties and Vibration Damping Frequency Factor of Kenaf Fiber Reinforced Epoxy Composite
+      Citation  : Sathish Kumar Rajamanickam, Vishnuvardhan Ravichandran, Sivakumar Sattanathan, Deenadayalan Ganapathy, Joshuva Arockia Dhanraj (2019). Experimental Investigation on mechanical Properties and Vibration Damping Frequency Factor of Kenaf Fiber Reinforced Epoxy Composite. SAE Technical Paper, 2019-28-0167, 1-6.
+      Publisher : SAE Technical Paper
+      URL       : https://www.amrita.edu/publication/experimental-investigation-on-mechanical-properties-and-vibration-damping-frequency-factor-of-kenaf-fiber-reinforced-epoxy-composite/
+
+  [10] Data Set on Optimization of Ethyl Ester Production from Sapota Seed Oil
+      Citation  : Sathish Kumar, R., Sivakumar, S., Joshuva, A., Deenadayalan, G., & Vishnuvardhan, R. (2019). Data Set on Optimization of Ethyl Ester Production from Sapota Seed Oil. Data in Brief, 25, 1-5.
+      Publisher : Data in Brief
+      URL       : https://www.amrita.edu/publication/data-set-on-optimization-of-ethyl-ester-production-from-sapota-seed-oil/
+
+  [11] Fabrication and characterisation of B H G fiber with teak wood particles reinforced hybrid composite
+      Citation  : Deenadayalan, G., Sivakumar, S., Vishnuvardhan. & R. Sathish Kumar, R., (2018). Fabrication and characterisation of B H G fiber with teak wood particles reinforced hybrid composite. International Journal of Engineering & Technology, 7 (2.31) (2018) 208-211.
+      Publisher : International Journal of Engineering & Technology,
+      URL       : https://www.amrita.edu/publication/fabrication-and-characterisation-of-b-h-g-fiber-with-teak-wood-particles-reinforced-hybrid-composite/
+
+──────────────────────────────────────────────────────────────────────
+  CONFERENCE PROCEEDINGS  (2 total)
+──────────────────────────────────────────────────────────────────────
+
+  [1] Remote Controlled Pick and Place Robot
+      Citation  : Prabhakar M, Paulraj V, Kannappan DA, Dhanraj JA, Ganapathy D., Remote Controlled Pick and Place Robot.,InIOP Conference Series: Materials Science and Engineering 2021 Jan (Vol. 1012, No. 1, p. 012003). IOP Publishing.
+      Publisher : IOP Publishing.
+      URL       : https://www.amrita.edu/publication/remote-controlled-pick-and-place-robot/
+
+  [2] Automatic detection of flying bird species using computer vision techniques
+      Citation  : R.Vishnuvardhan, G.Deenadayalan., M.V.Vijaya Gopala Rao, Sheetal P Jadhav, Adithya Balachandran, Automatic detection of flying bird species using computer vision techniques.,International Conference on Physics and Photonics Processes in Nano Sciences Journal of Physics: Conference Series 1362 (2019) 012112 IOP Publishing
+      Publisher : IOP Publishing
+      URL       : https://www.amrita.edu/publication/automatic-detection-of-flying-bird-species-using-computer-vision-techniques/
+
+──────────────────────────────────────────────────────────────────────
+  TEXT BOOKS AUTHORED
+──────────────────────────────────────────────────────────────────────
+Awards & Recognitions
+Team Mentor for the “
+DART- (Drone Aviation and Reconnaissance Team)
+” Amrita School of Engineering, Amrita Vishwa Vidyapeetham, Chennai Campus, participated in 2
+nd
+Aut SAE- Autonomous Drone Development Competition 2024, in July 2024 and won the “
+Overall Performance Award
+”.
+Acted as an “
+Evaluator
+” for
+TOYCATHON 2021
+, Organized by Government of India, 2021.
+Received Letter of Appreciation and cash prize from Hindustan Institute of Technology and Science for publishing Scopus indexed journal papers on 26/01/2020.
+Team Mentor for the “
+HITS VEX ROBOTICS TEAM
+” participated in
+1st AUAP International Robotics Competition, Manila, Philippines
+, in Sep 2019 and won the “
+Design Excellence Award
+”.
+Team Mentor for the
+IMP-Innovation in Manufacturing Process
+conducted by
+INAE& IIT Hyderabad
+on 31st May 2021 and my team secured in
+top 5
+in overall
+South India
+for the project “
+Design and Development of 3D wire cutting Machine
+”
+Awarded
+Erasmus Mundus Scholarship
+for a 10-month Masters level mobility (2015-2016) at “Ecole Centrale de Nantes” in the framework of “
+The Erasmus Mundus Action 2 Heritage Project
+”.
+VIT-Merit Scholarship (2014-2015) and (2015-2016) for Excellent Academic Performance.
+
+
+──────────────────────────────────────────────────────────────────────
+  ACHIEVEMENTS & AWARDS
+──────────────────────────────────────────────────────────────────────
+Technical Skills
+AutoCAD
+Solid Works
+ADAMS
+ANSYS
+MATLAB
+
+
+──────────────────────────────────────────────────────────────────────
+  CONFERENCES ORGANIZED
+──────────────────────────────────────────────────────────────────────
+Courses Taught
+Mobile Robots
+Basic of Mechatronics
+Control Systems
+Industrial Robots
+Finite Element Analysis
+Robotics and Machine Vision Systems
+Sensors and Motion Control
+Mechanics of Machines
+Intelligent Robotics
+
+
+══════════════════════════════════════════════════════════════════════

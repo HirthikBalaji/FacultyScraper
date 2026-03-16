@@ -1,0 +1,101 @@
+══════════════════════════════════════════════════════════════════════
+  RAHUL RAJ M
+══════════════════════════════════════════════════════════════════════
+  Assistant Professor (OC), Department of Computer Science and Engineering, School of Computing, Chennai
+
+  Email      : m_rahulraj@ch.amrita.edu
+  Profile    : https://www.amrita.edu/faculty/rahul-raj-m/
+  Photo      : https://webfiles.amrita.edu/2026/02/rahul-raj-m-avv-chennai.jpg
+
+  Qualification     : B. Tech., M.Tech.
+  Research Interests: Natural Language Processing, Machine Learning, Text Summarization, Multilingual & Low-Resource Languages, Deep Learning, Transformer-based Models, Bioinformatics,  image processing
+
+
+──────────────────────────────────────────────────────────────────────
+  BIOGRAPHY
+──────────────────────────────────────────────────────────────────────
+Bio Rahul Raj M is a research-focused doctoral scholar in Computer Science at the College of Engineering Trivandrum (CET), specializing in Natural Language Processing (NLP). His work focuses on developing effective machine learning and deep learning–based summarization techniques for Malayalam and other low-resource languages. With strong academic credentials, teaching experience, and publications in reputed journals and conferences, he is committed to advancing language technologies and computer science education.
+
+
+──────────────────────────────────────────────────────────────────────
+  QUALIFICATIONS
+──────────────────────────────────────────────────────────────────────
+Qualifications
+Ph.D. in Computer Science (Pursuing)
+College of Engineering Trivandrum (CET)
+Specialization: Natural Language Processing
+Research Title: Enhanced Machine Learning Techniques for Automatic Summarization of Malayalam Language Text Documents
+M.Tech in Computer Science and Engineering
+Ilahia College of Engineering and Technology
+Focus Areas: Malayalam text summarization, graph-based methods, self-organizing maps, entity recognition
+B.Tech in Computer Science and Engineering
+Ilahia College of Engineering and Technology
+
+
+──────────────────────────────────────────────────────────────────────
+  EXPERIENCE
+──────────────────────────────────────────────────────────────────────
+Experience & Academic Roles
+Teaching Assistant, College of Engineering Trivandrum
+Supervised UG and PG projects in text mining and summarization
+Mentored students under the IDEA Summer Internship program
+Provided academic and research guidance
+Guest Lecturer, Cochin University of Science and Technology (CUSAT)
+Taught C++, Java, and DBMS
+Involved in assessment, examinations, and curriculum support
+
+
+──────────────────────────────────────────────────────────────────────
+  JOURNAL ARTICLES  (3 total)
+──────────────────────────────────────────────────────────────────────
+
+  [1] Social-sum-Mal: A Dataset for Abstractive Text Summarization in Malayalam
+      Citation  : Rahul Raj M, Dhanya S Pankaj, Social-sum-Mal: A Dataset for Abstractive Text Summarization in Malayalam, ACM Transactions on Asian and Low-Resource Language Information Processing, Association for Computing Machinery (ACM), 2024, https://doi.org/10.1145/3696107
+      Publisher : Association for Computing Machinery (ACM)
+      URL       : https://www.amrita.edu/publication/social-sum-mal-a-dataset-for-abstractive-text-summarization-in-malayalam/
+
+  [2] A novel extractive text summarization system with self-organizing map clustering and entity recognition
+      Citation  : M RAHUL RAJ, ROSNA P HAROON, N V SOBHANA, A novel extractive text summarization system with self-organizing map clustering and entity recognition, Sādhanā, Springer Science and Business Media LLC, 2020, https://doi.org/10.1007/s12046-019-1248-0
+      Publisher : Springer Science and Business Media LLC
+      URL       : https://www.amrita.edu/publication/a-novel-extractive-text-summarization-system-with-self-organizing-map-clustering-and-entity-recognition/
+
+  [3] Analysis of Computational Gene Prioritization Approaches
+      Citation  : M. Rahul Raj, A. Sreeja, Analysis of Computational Gene Prioritization Approaches, Procedia Computer Science, Elsevier BV, 2018, https://doi.org/10.1016/j.procs.2018.10.411
+      Publisher : Elsevier BV
+      URL       : https://www.amrita.edu/publication/analysis-of-computational-gene-prioritization-approaches/
+
+──────────────────────────────────────────────────────────────────────
+  TEXT BOOKS AUTHORED
+──────────────────────────────────────────────────────────────────────
+Research
+Research & Publications
+Published in reputed journals and conferences including:
+– ACM Transactions on Asian and Low-Resource Language Information Processing
+– Sādhanā
+– Procedia Computer Science
+– Multiple IEEE international conferences
+Research areas include extractive and abstractive summarization, dataset creation, and low-resource language processing for Malayalam.
+
+
+──────────────────────────────────────────────────────────────────────
+  ACHIEVEMENTS & AWARDS
+──────────────────────────────────────────────────────────────────────
+Activities
+Academic Activities
+Organized and participated in workshops, conferences, and FDPs on:
+NLP, Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), and LaTeX
+Reviewer, IEEE ICCC 2025
+
+
+──────────────────────────────────────────────────────────────────────
+  CONFERENCES ORGANIZED
+──────────────────────────────────────────────────────────────────────
+Recognitions
+Awards & Recognitions
+UGC NET JRF (2024)
+AICTE Doctoral Fellowship (ADF)
+GATE Qualified
+Best Project Award, ICFOSS Summer School on NLP
+
+
+══════════════════════════════════════════════════════════════════════

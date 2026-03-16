@@ -1,0 +1,110 @@
+══════════════════════════════════════════════════════════════════════
+  DR. G. SARANYA
+══════════════════════════════════════════════════════════════════════
+  Assistant Professor, Department of Computer Science and Engineering, Amrita School of Computing, Chennai Campus
+
+  Profile    : https://www.amrita.edu/faculty/g-saranya/
+  Photo      : https://www.amrita.edu/wp-content/themes/amrita/images/avatar.jpg
+
+  Qualification     : BSc, MCA, MSc, Ph.D
+  Research Interests: Software Engineering, Database Management Systems, Evolutionary Algorithms, Machine Learning, Secure Coding
+
+
+──────────────────────────────────────────────────────────────────────
+  BIOGRAPHY
+──────────────────────────────────────────────────────────────────────
+Bio Dr. G. Saranya currently serves as Assistant Professor in the Department of Computer Science and Engineering, Amrita School of Engineering, Amrita Vishwa Vidyapeetham, Chennai Campus. She completed herPh.D in the domain of Software Engineering in 2017 at College of Engineering Guindy, Anna University Chennai and completed her Masters (M.Sc – Mathematics)at Alagappa University in 2015 and Master of Computer Application at Quaid-E-Millath Govt. Arts College for WomenChennai (University of Madras) in 2009. She did her graduate (B.ScMathematics) at Jaya College of Arts and Science, University of Madras in 2006. She has around 4 years of teaching experience and 7 years of research experience. Herresearch interest includes Software Engineering, Database Management Systems, Evolutionary Algorithms, Machine Learning, and Secure Coding. She has published around 9 journals of which 4 are indexed in Scopus.She has an h-index of 4 and i10-index 3.
+
+
+──────────────────────────────────────────────────────────────────────
+  QUALIFICATIONS
+──────────────────────────────────────────────────────────────────────
+Academic Qualifications
+2017
+PhD
+Ramanujan Computing Centre, College of Engineering Guindy, Anna University, Chennai
+Dissertation Title:
+Code Smell Detection and Prioritization of Refactoring Operations to Enhance Software Maintainability
+2015
+M.Sc.Mathematics
+Alagappa University
+2009
+M.C.A
+Quaid – E -Millath Govt. Arts College of Women, Chennai, University of Madras
+2006
+B.Sc. Mathematics
+Jaya College of Arts and Science, Thiruninravur, University of Madras
+
+
+──────────────────────────────────────────────────────────────────────
+  EXPERIENCE
+──────────────────────────────────────────────────────────────────────
+Academic Experience
+July 2022 to Present
+Assistant Professor
+Department of Computer Science and Engineering,Amrita School of Engineering, Chennai Campus
+June 2018 to March 2022
+Assistant Professor
+Department of Computer Applications, DRBCCC Hindu College, Pattabiram, Chennai
+July 2010 to March 2017
+Full-Time Research Scholar,
+Ramanujan Computing Centre, College of Engineering Guindy, Anna University, Chennai
+
+
+──────────────────────────────────────────────────────────────────────
+  JOURNAL ARTICLES  (9 total)
+──────────────────────────────────────────────────────────────────────
+
+  [1] Detection and Classification of Brain Tumor on MR Imaging using Deep Neural Network based VGG-19 Architecture
+      Citation  : Saranya, G,&Venkateswaran H, (2022). Detection and Classification of Brain Tumor on MR Imaging using Deep Neural Network based VGG-19 Architecture. PERIODICO di MINERALOGIA, vol. 19, no. 4, pp.672-683
+      URL       : https://www.amrita.edu/publication/detection-and-classification-of-brain-tumor-on-mr-imaging-using-deep-neural-network-based-vgg-19-architecture/
+
+  [2] Model Level Code Smell Detection Using EGAPSO Based on Similarity Measures
+      Citation  : Saranya, G, Khanna Nehemiah, H & Kannan, A, (2018). Model Level Code Smell Detection Using EGAPSO Based on Similarity Measures, Alexandria Engineering Journal, Elsevier, vol.57, no.3, pp.1631-1642
+      URL       : https://www.amrita.edu/publication/model-level-code-smell-detection-using-egapso-based-on-similarity-measures/
+
+  [3] Prioritizing Code Smell Correction Task Using SPEA Algorithm
+      Citation  : Saranya, G, Khanna Nehemiah, H & Kannan, A, (2018). Prioritizing Code Smell Correction Task Using SPEA Algorithm. Indian Journal of Science and Technology (IJST), vol. 11, no.20, pp.1-12. https://dx.doi.org/10.17485/ijst/2018/v11i20/122472
+      URL       : https://www.amrita.edu/publication/prioritizing-code-smell-correction-task-using-spea-algorithm/
+
+  [4] Hybrid Particle Swarm Optimization with Mutation for Code Smell Detection
+      Citation  : Saranya, G, Khanna Nehemiah, H & Kannan, A, (2018). Hybrid Particle Swarm Optimization with Mutation for Code Smell Detection, International Journal of Bio-inspired Computation(IJBIC), Inderscience Publishers, vol.12, no.13, pp.186-195
+      URL       : https://www.amrita.edu/publication/hybrid-particle-swarm-optimization-with-mutation-for-code-smell-detection/
+
+  [5] Hybrid Algorithm for Clustering Gene Expression Data
+      Citation  : Susmi, S. J., Nehemiah, H. K., Kannan, A., &Saranya, G. (2015). Hybrid Algorithm for Clustering Gene Expression Data. Research Journal of Applied Sciences, Engineering and Technology, 11(7), pp.692-700
+      URL       : https://www.amrita.edu/publication/hybrid-algorithm-for-clustering-gene-expression-data/
+
+  [6] Analysis and Modeling of multivalued attributes in entity-relationship Modeling: An approach for improved database design
+      Citation  : Vimala, S., Khanna Nehemiah, H., Saranya, G., & Kannan, A. (2013). Analysis and Modeling of multivalued attributes in entity-relationship Modeling: An approach for improved database design. Computer systems science and engineering, 28(4), pp.217-223.
+      URL       : https://www.amrita.edu/publication/analysis-and-modeling-of-multivalued-attributes-in-entity-relationship-modeling-an-approach-for-improved-database-design/
+
+  [7] Applying Game Theory to Restructure PL/SQL Code
+      Citation  : Vimala, S., Nehemiah, H. K., Bhuvaneswaran, R. S., Saranya, G., & Kannan, A. (2012). Applying Game Theory to Restructure PL/SQL Code. International Journal of Soft Computing, 7(6), pp.264-270
+      URL       : https://www.amrita.edu/publication/applying-game-theory-to-restructure-pl-sql-code/
+
+  [8] Design Methodology for Relational Databases: Issues Related to Ternary Relationships in Entity-relationship Model and Higher Normal Forms
+      Citation  : Vimala, S., Nehemiah, H. K., Bhuvaneswaran, R. S., &Saranya, G. (2013). Design Methodology for Relational Databases: Issues Related to Ternary Relationships in Entity-relationship Model and Higher Normal Forms. International Journal of Database Management Systems, 5(3), 15.
+      URL       : https://www.amrita.edu/publication/design-methodology-for-relational-databases-issues-related-to-ternary-relationships-in-entity-relationship-model-and-higher-normal-forms/
+
+  [9] Detecting Shotgun Surgery Bad Smell using Similarity Measure Distribution Model
+      Citation  : Saranya, G, Khanna Nehemiah, H, Kannan, A& Vimala, S 2016, ‘Detecting Shotgun Surgery Bad Smell using Similarity Measure Distribution Model’, Asian Journal of Information Technology, vol. 15, no. 17, pp. 3205-3216.
+      URL       : https://www.amrita.edu/publication/detecting-shotgun-surgery-bad-smell-using-similarity-measure-distribution-model/
+
+──────────────────────────────────────────────────────────────────────
+  TEXT BOOKS AUTHORED
+──────────────────────────────────────────────────────────────────────
+Major Courses Taught
+C, C++, Java, Python programming languages
+DBMS
+E-Commerce
+Microprocessor
+Multimedia
+Software Engineering
+Secure Coding
+Principles of Programming Languages
+
+
+
+
+══════════════════════════════════════════════════════════════════════

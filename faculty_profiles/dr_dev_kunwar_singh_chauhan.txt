@@ -1,0 +1,196 @@
+══════════════════════════════════════════════════════════════════════
+  DR. DEV KUNWAR SINGH CHAUHAN
+══════════════════════════════════════════════════════════════════════
+  Assistant Professor, Department of Mechanical Engineering, School of Engineering, Chennai
+
+  Email      : c_devsingh@ch.amrita.edu
+  Profile    : https://www.amrita.edu/faculty/c-devsingh/
+  Scopus     : https://www.scopus.com/authid/detail.uri?authorId=57742781100
+  Photo      : https://webfiles.amrita.edu/2025/04/Dev-Kunwar-Singh-Chauhan-img-1.jpg
+
+  Qualification     : B. Tech., M.Tech., Ph.D
+  Research Interests: Robotics, Parallel and serial manipulators, Machine Design, Soft computing, Machine learning, Exoskeleton, Mobile Robot, VR, AR, and MR (XR)
+
+
+──────────────────────────────────────────────────────────────────────
+  BIOGRAPHY
+──────────────────────────────────────────────────────────────────────
+Bio Dr. Dev Kunwar Singh Chauhan currently serves as Assistant Professor in the Department of Mechanical Engineering,  School of Engineering, Amrita Vishwa Vidyapeetham, Chennai Campus. He earned his Ph.D. in Robotics from the Indian Institute of Technology Bhubaneswar , where his research focused on the design of control algorithms for tracking spatial objects using Stewart parallel manipulators. His academic and research interests lie at the robotics, parallel manipulators, soft computing, and Machine learning . Dr. Chauhan has been actively involved in interdisciplinary projects, including wearable robotic exo-frames for load support (sponsored by DRDO ) and the development of robotic system for fine-featured cranial implants (sponsored by SERB ). He is passionate about integrating advanced technologies such as computer vision and deep learning into robotic systems and aims to contribute to cutting-edge developments in intelligent automation and medical robotics. Moreover, He has published 3+Research Articles in Peer-reviewed International Journals (SCI, SCIE, and Scopus indexed journal) with the highest Impact Factor of 3. In addition to that, he has attended various International and National Conferences , Workshops , and Training Programs .
+
+
+──────────────────────────────────────────────────────────────────────
+  QUALIFICATIONS
+──────────────────────────────────────────────────────────────────────
+Qualifications
+Ph.D.(2024)
+Indian Institute of Technology Bhubaneswar, India,
+Dissertation Title:
+“Design of Controllers for Tracking Spatial Objects using Stewart Parallel Manipulator.”
+M. Tech. in Machine Design (2018)
+National Institute of Technology, Durgapur.
+B. Tech. in Machine Design (2015)
+IEC College of Engineering & Technology Greater Noida, Uttar Pradesh, India
+
+
+──────────────────────────────────────────────────────────────────────
+  EXPERIENCE
+──────────────────────────────────────────────────────────────────────
+Professional
+Professional Appointments
+Year
+Affiliation
+April 2025 to Present
+Assistant Professor,
+Amrita School of Engineering, Chennai Campus
+Jan 2025 – March 2025
+Project Associate
+at IIT Bhubaneswar at School of Mechanical Sciences.
+A research project on
+“Titanium alloy based fine featured Cranial implant development using Incremental Forming and ECM”. (SERB project).
+July 2024 – Jan 2025
+(A weekend part time job)
+I voluntarily taught
+a weekend part time 6-month workshop every alternate Saturday
+at ‘GD Goenka,’ a school near my campus, aimed at increasing junior students’ awareness of robotics from July 2024 to Jan 2025.
+July 2023 – Dec 2024
+Project Associate
+at IIT Bhubaneswar at School of Mechanical Sciences.
+A research project on
+“Load distribution, design, and joint configurations for load grounding through human-worn Exo-Frames”. (DIPAS-DRDO project).
+
+
+──────────────────────────────────────────────────────────────────────
+  JOURNAL ARTICLES  (3 total)
+──────────────────────────────────────────────────────────────────────
+
+  [1] Design of Computer Vision Assisted Machine Learning Based Controller for the Stewart Platform to Track Spatial Objects
+      Citation  : Dev Kunwar Singh Chauhan, Pandu R. Vundavilli, Design of computer vision assisted machine learning based controller for the Stewart platform to track spatial objects, Frontiers of Structural and Civil Engineering, Springer Science and Business Media LLC, 2024, https://doi.org/10.1007/s11709-024-1086-y
+      Publisher : Springer Science and Business Media LLC
+      URL       : https://www.amrita.edu/publication/design-of-computer-vision-assisted-machine-learning-based-controller-for-the-stewart-platform-to-track-spatial-objects/
+
+  [2] Design of Neural Network-Based Adaptive Inverse Dynamics Controller for Motion Control of Stewart Platform
+      Citation  : A. K. Jishnu, Dev K. S. Chauhan, Pandu R. Vundavilli, Design of Neural Network-Based Adaptive Inverse Dynamics Controller for Motion Control of Stewart Platform, International Journal of Computational Methods, World Scientific Pub Co Pte Ltd, 2022, https://doi.org/10.1142/S021987622142010X
+      Publisher : World Scientific Pub Co Pte Ltd
+      URL       : https://www.amrita.edu/publication/design-of-neural-network-based-adaptive-inverse-dynamics-controller-for-motion-control-of-stewart-platform/
+
+  [3] Forward Kinematics of the Stewart Parallel Manipulator Using Machine Learning
+      Citation  : Dev Kunwar Singh Chauhan, Pandu R. Vundavilli, Forward Kinematics of the Stewart Parallel Manipulator Using Machine Learning, International Journal of Computational Methods, World Scientific Pub Co Pte Ltd, 2022, https://doi.org/10.1142/s0219876221420093
+      Publisher : World Scientific Pub Co Pte Ltd
+      URL       : https://www.amrita.edu/publication/forward-kinematics-of-the-stewart-parallel-manipulator-using-machine-learning/
+
+──────────────────────────────────────────────────────────────────────
+  TEXT BOOKS AUTHORED
+──────────────────────────────────────────────────────────────────────
+Awards
+Awards & Recognitions
+Best student paper award
+in “A Hybrid MCIWO-NN Forward Kinematics Estimator for the Stewart Platform” at the International Conference on Soft Computing: Theories and Applications at, Indian Institute of Information Technology, Kota, Rajasthan, India.
+Best paper award
+in “A Position-Based Motion Controller for RSS-type Stewart Platform Parallel Manipulator,” All India Seminar on Innovation & Technology Inclusion Program in Manufacturing and Asset Management for Steel Industry.
+Received Ministry of Human Resources Development (MHRD)
+fellowship to pursue Ph.D. at IIT Bhubaneswar
+(July2018 – July 2023).
+Received Ministry of Human Resources Development (MHRD)
+fellowship to pursue M. Tech. at NIT Durgapur
+(Jul 2016-May 2018).
+98.30 percentile in “Graduate Aptitude Test in Engineering (GATE)
+” in Mechanical Engineering by Indian Institute of Science (IISc) Bengaluru March-2016 with Gate Score – 663
+
+
+──────────────────────────────────────────────────────────────────────
+  ACHIEVEMENTS & AWARDS
+──────────────────────────────────────────────────────────────────────
+Skills
+Soft Skills
+OS
+Linux, Windows, ROS
+Python libraries
+NumPy, Pandas, Matplotlib,
+TensorFlow, Keras, OpenCV, etc.
+Other programming languages
+C++, MATLAB, C#, XML, HTML,
+CSS, FLASK
+Machine learning
+ANN, DNN, CNN
+Version control
+Git, Github
+Robot Simulation
+Gazebo with ROS, WeBot
+CAD/CAE
+SolidWorks, Ansys, AutoCAD
+Hands on Experience
+Embedded system
+Raspberry Pi, Jetson Nano,
+Arduino boards, ESP Boards,
+Robotis Boards, driver modules.
+Actuators
+Dynamixel, Maxon, Kinova,
+Stepper, Servos, DC servos controlling, BLDC
+Sensors
+Vision, Stereo Vision, IMU, IR,
+Lidar, etc.
+Machine Tools
+Lathe, Milling, CNC
+Material Testing
+UTM, Impact testing, Circular
+beam, Hardness testing
+3D printing
+FDM based 3D printers
+Assembling
+Robot assembling
+
+
+──────────────────────────────────────────────────────────────────────
+  CONFERENCES ORGANIZED
+──────────────────────────────────────────────────────────────────────
+Participate
+Active Reviewer
+Intelligent Service Robotics, 2023, 2024 [6-Papers]
+International Journal of Computational Methods, 2022, 2024 [3-Papers]
+Scientific Reports, 2024 [1-Paper]
+Vietnam Journal of Science and Technology, 2024 [1-Paper]
+21st IEEE India Council International Conference (INDICON)-2024 [6-Papers]
+Robotica, 2022, 2025 [2-Papers]
+Workshops
+Advancing the
+Future of Electric Vehicles and Battery Technologies
+: Collaborating for Innovation –
+Successfully completed the one-day workshop
+on 16th Dec 2024 conducted by IIT Bhubaneswar Research and Entrepreneurship Park and evACAD.
+One-week TEQIP-II short term course
+on “
+Product Design and Development
+” – From 20th February to 24th February 2017 at
+NIT Durgapur.
+One-week TEQIP-II short term course
+on “
+Advances in Micro System Technologies
+” – From 29th August to 24th August 2016 at
+NIT Durgapur.
+2-Day short term course
+on “
+Ethical Hacking and Cyber Security
+” – 15th October- 16th October 2011 at IEC CET Gr. Noida by
+Cyber Cure Sol. Pvt. Ltd
+.
+Training Programs and Seminars
+Attended 3 – Days All India Seminar
+on Innovation and Technology Inclusion Program in Manufacturing and Asset Management for Steel Industry in Oct 2023.
+Successfully
+participated in the one-day seminar
+on “
+How to Start an Enterprise
+” organized by the
+Entrepreneurship Cell of IIT Bhubaneswar
+on February 5, 2022.
+Participated in a
+poster presentation
+entitled “Forward Kinematics of the Stewart Platform Manipulator Using Machine Learning” held on February 28th, on occasion of
+National Science Day at IIT Bhubaneswar
+.
+Coursera Courses – Completed
+Supervised Machine Learning: Regression and Classification –
+An online course by Stanford DeepLearning.AI (Coursera) | 33 hours’ duration | 100% Grades | Dec 26, 2024
+
+
+══════════════════════════════════════════════════════════════════════

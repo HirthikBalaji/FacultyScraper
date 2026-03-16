@@ -1,0 +1,158 @@
+══════════════════════════════════════════════════════════════════════
+  DR. PIYUSH PRATAP SINGH
+══════════════════════════════════════════════════════════════════════
+  Assistant Professor, Department of Mechanical Engineering, School of Engineering, Chennai
+
+  Email      : s_piyushpratap@ch.amrita.edu
+  Profile    : https://www.amrita.edu/faculty/dr-piyush-pratap-singh/
+  Scopus     : https://www.scopus.com/authid/detail.uri?authorId=57092894800
+  Photo      : https://webfiles.amrita.edu/2024/12/piyush-pratap-singh-faculty-image.jpeg
+
+  Qualification     : B. Tech., Ph.D
+  Research Interests: Functionally Graded Material, Nano Composites, Vibration Analysis, Finite Element Analysis, Structural Dynamics, Smart Material Systems, Multi-Scale Modelling.
+
+
+──────────────────────────────────────────────────────────────────────
+  BIOGRAPHY
+──────────────────────────────────────────────────────────────────────
+Bio Dr. PiyushPratap Singh currently serves as Assistant Professor in the Department of Mechanical Engineering, Amrita School of Engineering, Amrita Vishwa Vidyapeetham, Chennai Campus.
+
+
+──────────────────────────────────────────────────────────────────────
+  QUALIFICATIONS
+──────────────────────────────────────────────────────────────────────
+Education
+2014 – 2021: Ph.D (Machine Design)
+: Indian Institute of Technology (ISM) Dhanbad.
+2009 – 2013: B. Tech. (Mechanical Engineering)
+:
+AKTU, Lucknow (formerly known as GBTU, Lucknow)
+
+
+──────────────────────────────────────────────────────────────────────
+  EXPERIENCE
+──────────────────────────────────────────────────────────────────────
+Experience
+April 2022 – Present
+Assistant Professor, Amrita School of Engineering, Chennai Campus
+2021 – 2022
+Adhoc Faculty, National Institute of Technology, Calicut.
+
+
+──────────────────────────────────────────────────────────────────────
+  JOURNAL ARTICLES  (8 total)
+──────────────────────────────────────────────────────────────────────
+
+  [1] Bending analysis of functionally graded plates resting on elastic foundation: A Rayleigh-Ritz approach and ANN method
+      Citation  : Rajat Jain, Mohammad S. Azam, and Piyush Pratap Singh "Bending analysis of functionally graded plates resting on elastic foundation: a Rayleigh-Ritz approach and ANN method." Mechanics of Advanced Materials and Structures (2024).
+      URL       : https://www.amrita.edu/publication/bending-analysis-of-functionally-graded-plates-resting-on-elastic-foundation-a-rayleigh-ritz-approach-and-ann-method/
+
+  [2] Free vibration and buckling analysis of elastically supported transversely inhomogeneous functionally graded nanoplate in thermal environment using Rayleigh–Ritz method
+      Citation  : Piyush Pratap Singh, and Mohammad S. Azam "Free vibration and buckling analysis of elastically supported transversely inhomogeneous functionally graded nanoplate in thermal environment using Rayleigh–Ritz method." Journal of Vibration and Control 27.23-24 (2021): 2835-2847 [SCI] (IF: 3.095) Q1
+      Publisher : Journal of Vibration and Control
+      URL       : https://www.amrita.edu/publication/free-vibration-and-buckling-analysis-of-elastically-supported-transversely-inhomogeneous-functionally-graded-nanoplate-in-thermal-environment-using-rayleigh-ritz-method/
+
+  [3] Size dependent vibration of embedded functionally graded nanoplate in hygrothermal environment by Rayleigh-Ritz method
+      Citation  : Piyush Pratap Singh, and Mohammad S. Azam "Size dependent vibration of embedded functionally graded nanoplate in hygrothermal environment by Rayleigh-Ritz method." Advances in nano research 10.1 (2021): 25-42. [SCI] (IF: 13.052) Q1
+      Publisher : Advances in nano research
+      URL       : https://www.amrita.edu/publication/size-dependent-vibration-of-embedded-functionally-graded-nanoplate-in-hygrothermal-environment-by-rayleigh-ritz-method/
+
+  [4] Buckling and free vibration characteristics of embedded inhomogeneous functionally graded elliptical plate in hygrothermal environment
+      Citation  : Piyush Pratap Singh, and Mohammad S. Azam. "Buckling and free vibration characteristics of embedded inhomogeneous functionally graded elliptical plate in hygrothermal environment." Proceedings of the Institution of Mechanical Engineers, Part L: Journal of Materials: Design and Applications 235.5 (2021): 1046-1065 [SCI] (IF: 2.311)
+      Publisher : Proceedings of the Institution of Mechanical Engineers, Part L: Journal of Materials: Design and Applications
+      URL       : https://www.amrita.edu/publication/buckling-and-free-vibration-characteristics-of-embedded-inhomogeneous-functionally-graded-elliptical-plate-in-hygrothermal-environment/
+
+  [5] Size-dependent natural frequencies of functionally graded plate with out of plane material inhomogeneity using Eringen’s theory of nonlocal elasticity
+      Citation  : Piyush Pratap Singh, Mohammad S. Azam and Vinayak Ranjan. "Size-dependent natural frequencies of functionally graded plate with out of plane material inhomogeneity using Eringen’s theory of nonlocal elasticity." Proceedings of the Institution of Mechanical Engineers, Part L: Journal of Materials: Design and Applications 234.2 (2020): 300-319. [SCI] (IF: 2.311)
+      Publisher : Proceedings of the Institution of Mechanical Engineers, Part L: Journal of Materials: Design and Applications
+      URL       : https://www.amrita.edu/publication/size-dependent-natural-frequencies-of-functionally-graded-plate-with-out-of-plane-material-inhomogeneity-using-eringens-theory-of-nonlocal-elasticity/
+
+  [6] Vibration analysis of a thin functionally graded plate having an out of plane material inhomogeneity resting on Winkler–Pasternak foundation under different combinations of boundary conditions
+      Citation  : Piyush Pratap Singh, Mohammad S. Azam and Vinayak Ranjan."Vibration analysis of a thin functionally graded plate having an out of plane material inhomogeneity resting on Winkler–Pasternak foundation under different combinations of boundary conditions." Proceedings of the Institution of Mechanical Engineers, Part C: Journal of Mechanical Engineering Science 233.8 (2019): 2636-2662. [SCI] (IF: 1.762)
+      Publisher : Proceedings of the Institution of Mechanical Engineers, Part C: Journal of Mechanical Engineering Science
+      URL       : https://www.amrita.edu/publication/vibration-analysis-of-a-thin-functionally-graded-plate-having-an-out-of-plane-material-inhomogeneity-resting-on-winkler-pasternak-foundation-under-different-combinations-of-boundary-conditions/
+
+  [7] Analysis of free vibration of nano plate resting on Winkler foundation
+      Citation  : Piyush Pratap Singh, Mohammad S. Azam and Vinayak Ranjan. "Analysis of free vibration of nano plate resting on Winkler foundation." Vibroengineering Procedia 21 (2018): 65-70.
+      Publisher : Vibroengineering Procedia
+      URL       : https://www.amrita.edu/publication/analysis-of-free-vibration-of-nano-plate-resting-on-winkler-foundation/
+
+  [8] A comparison of vibroacoustic response of isotropic plate with attached discrete patches and point masses having different thickness variation with different taper ratios.
+      Citation  : B. Kumar, V. Ranjan, Md. S. Azam, Piyush Pratap Singh, P. Mishra, K. P. Ajit, and P. Kumar. “A comparison of vibroacoustic response of isotropic plate with attached discrete patches and point masses having different thickness variation with different taper ratios." Shock and Vibration 2016 (2016). [SCI] (IF: 1.616)
+      Publisher : Shock and Vibration
+      URL       : https://www.amrita.edu/publication/a-comparison-of-vibroacoustic-response-of-isotropic-plate-with-attached-discrete-patches-and-point-masses-having-different-thickness-variation-with-different-taper-ratios/
+
+──────────────────────────────────────────────────────────────────────
+  CONFERENCE PROCEEDINGS  (4 total)
+──────────────────────────────────────────────────────────────────────
+
+  [1] Vibration Analysis of a Thin Elliptical Plate Resting on Winkler Foundation in Hygrothermal Environment Conditions
+      Citation  : Rajat Jain, Piyush Pratap Singh, and Mohammad S. Azam. "Vibration Analysis of a Thin Elliptical Plate Resting on Winkler Foundation in Hygrothermal Environment Conditions." International Conference on Industrial Problems on Machines and Mechanism. Singapore: Springer Nature Singapore, 2024.
+      Publisher : Springer
+      URL       : https://www.amrita.edu/publication/vibration-analysis-of-a-thin-elliptical-plate-resting-on-winkler-foundation-in-hygrothermal-environment-conditions/
+
+  [2] Analysis of free vibration of nano plate resting on Winkler foundation
+      Citation  : Piyush Pratap Singh, Md. S. Azam, & V. Ranjan, “Analysis of free vibration of nano plate resting on Winkler foundation”. 13th – 15th December, 2018, 35th International Conference on Vibroengineering, Bennett University, Greater Noida, U.P.
+      Publisher : 35th International Conference on Vibroengineering
+      URL       : https://www.amrita.edu/publication/analysis-of-free-vibration-nano-plate-resting-on-winkler-foundation/
+
+  [3] Effect of nonlocal parameter, aspect ratio and boundary condition on FG nano plate
+      Citation  : Praveen Kumar, Piyush Pratap Singh, Md. S. Azam, “Effect of nonlocal parameter, aspect ratio and boundary condition on FG nano plate”, 6th – 8th December, 2017, ICN:3I, Indian Institute of Technology, Roorkee.
+      Publisher : Indian Institute of Technology
+      URL       : https://www.amrita.edu/publication/effect-of-nonlocal-parameter-aspect-ratio-and-boundary-condition-on-fg-nano-plate/
+
+  [4] Free vibration of levy nano plate resting on Winkler Foundation
+      Citation  : Rahul Agarwal, Piyush Pratap Singh, Md. S. Azam, “Free vibration of levy nano plate resting on Winkler Foundation”, 6th – 8th December, 2017, ICN:3I, Indian Institute of Technology, Roorkee.
+      Publisher : Indian Institute of Technology
+      URL       : https://www.amrita.edu/publication/free-vibration-of-levy-nano-plate-resting-on-winkler-foundation/
+
+──────────────────────────────────────────────────────────────────────
+  TEXT BOOKS AUTHORED
+──────────────────────────────────────────────────────────────────────
+Awards
+Awards & Recognitions
+Received Trainer Certificate from
+MathWorks
+®
+Training Services in
+MATLAB training course.
+Received MHRD Fellowship for 05 Years
+
+
+──────────────────────────────────────────────────────────────────────
+  ACHIEVEMENTS & AWARDS
+──────────────────────────────────────────────────────────────────────
+Technical skills
+Languages: MATLAB, JAVA
+Software: ONSHAPE, AutoCAD, Solidworks, ANSYS, COMSOL, ALTAIR, MASTERCAM, Fusion 360
+Other Softwares: OriginPro, Mathematica, Minitab
+
+
+──────────────────────────────────────────────────────────────────────
+  CONFERENCES ORGANIZED
+──────────────────────────────────────────────────────────────────────
+Courses
+Courses Handled
+Engineering Mechanics
+Computational Physics
+Dynamics of Machinery
+Design of Machine Element I
+Finite Element Method
+Introduction to Digital Manufacturing
+Engineering Graphics
+Principles of Management
+CAD/CAM
+Labs Taken
+CAD/CAM Lab
+CIM Lab
+Soft Computing Lab
+Dynamics of Machine Lab
+Workshop
+Courses/Labs Assisted
+Dynamics of Machine Lab
+Fluid Machinery Lab
+Engineering Mechanics Tutorial
+Design of Machine Element I Tutorial
+
+
+══════════════════════════════════════════════════════════════════════

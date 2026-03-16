@@ -1,0 +1,170 @@
+══════════════════════════════════════════════════════════════════════
+  DR. CHINIKA DANGI
+══════════════════════════════════════════════════════════════════════
+  Assistant Professor, Department of Science & Humanities (Mathematics), School of Engineering, Chennai
+
+  Email      : d_chinika@ch.amrita.edu
+  Profile    : https://www.amrita.edu/faculty/chinika-dangi/
+  Photo      : https://webfiles.amrita.edu/2024/10/chinika-dangi-amrita-faculty-image.jpg
+
+  Qualification     : BSc, MSc, Ph.D
+  Research Interests: Numerical simulation of nonlocal behaviour of composite nanostructures., Multi-scale modelling of composite materials, Numerical solutions of ordinary differential equations and partial differential equations, Nonlocal continuum mechanics theory and their applications for nano-beams/shells/plates
+
+
+──────────────────────────────────────────────────────────────────────
+  BIOGRAPHY
+──────────────────────────────────────────────────────────────────────
+Bio Chinika Dangi serves as Assistant Professor in the Department of Science & Humanities (Mathematics), Amrita Vishwa Vidyapeetham, Chennai Campus.
+
+
+──────────────────────────────────────────────────────────────────────
+  QUALIFICATIONS
+──────────────────────────────────────────────────────────────────────
+Qualifications
+2021
+Ph.D., Mathematics,
+Indian Institute of Technology, Roorkee, India
+Areas of Research: Numerical Analysis, Multi-scale modelling of small-scale composite structures, Numerical simulation of nonlocal behaviour of composite nanostructures
+Supervisor: Prof. Roshan Lal and Prof. N. Sukavanam
+2015
+M.Sc., Mathematics
+Indian Institute of Technology, Delhi, India
+Thesis: Numerical methods for fractional differential equations
+Advisor: Prof. Harish Kumar
+2012
+B.Sc., Mathematics 2012
+Chaudhry Charan Singh University, Meerut, India
+2009
+Intermediate in Science, U.P Board
+2007
+Matriculation, U.P Board
+
+
+──────────────────────────────────────────────────────────────────────
+  EXPERIENCE
+──────────────────────────────────────────────────────────────────────
+Experience
+Jan 2024-continuing
+Assistant Professor in the Department of Science & Humanities (Mathematics), Amrita Vishwa Vidyapeetham, Chennai Campus
+Sept 2021 – Dec 2023
+IoE Post-Doctoral Fellow, Indian Institute of Science, Bangalore
+Dec 2015 – May 2021
+Teaching Assistant (Part of Ph.D. program) Department of Mathematics, Indian Institute of Technology, Roorkee
+
+
+──────────────────────────────────────────────────────────────────────
+  JOURNAL ARTICLES  (16 total)
+──────────────────────────────────────────────────────────────────────
+
+  [1] Two-scale analysis of magnetoactive polymers
+      Citation  : ChinikaDangi and VivekanandDabade. Two-scale analysis of magnetoactive polymers, 60th Annual Technical Meeting, Society of Engineering Science, University of Minnesota, 2023
+      Publisher : 60th Annual Technical Meeting, Society of Engineering Science
+      URL       : https://www.amrita.edu/publication/two-scale-analysis-of-magnetoactive-polymers/
+
+  [2] Nonlinear Thermal Effect on Free Vibration of FG Rectangular Mindlin Nanoplate of Bilinearly Varying Thickness Via Eringen’s Nonlocal Theory
+      Citation  : Chinika Dangi, Roshan Lal, Nonlinear Thermal Effect on Free Vibration of FG Rectangular Mindlin Nanoplate of Bilinearly Varying Thickness Via Eringen's Nonlocal Theory, Journal of Vibration Engineering & Technologies, 2022.
+      Publisher : Springer
+      URL       : https://www.amrita.edu/publication/nonlinear-thermal-effect-on-free-vibration-of-fg-rectangular-mindlin-nanoplate-of-bilinearly-varying-thickness-via-eringens-nonlocal-theory/
+
+  [3] Nonlinear thermal effect on transverse vibrations of FG rectangular Mindlinnanoplate of bilinearly varying thickness via Eringen’s nonlocal theory
+      Citation  : ChinikaDangi “Nonlinear thermal effect on transverse vibrations of FG rectangular Mindlinnanoplate of bilinearly varying thickness via Eringen’s nonlocal theory”, Journal of Vibration Engineering & Technologies. 2022. https://doi.org/10.1007/s42417-022-00531-x. (I.F.- 2.7).
+      Publisher : Journal of Vibration Engineering & Technologies
+      URL       : https://www.amrita.edu/publication/nonlinear-thermal-effect-on-transverse-vibrations-of-fg-rectangular-mindlinnanoplate-of-bilinearly-varying-thickness-via-eringens-nonlocal-theory/
+
+  [4] Effect of In-Plane Load and Thermal Environment on Buckling and Vibration Behavior of Two-Dimensional Functionally Graded Tapered Timoshenko Nanobeam
+      Citation  : Roshan Lal, Chinika Dangi, Effect of In-Plane Load and Thermal Environment on Buckling and Vibration Behavior of Two-Dimensional Functionally Graded Tapered Timoshenko Nanobeam, Journal of Vibration and Acoustics, 2021.
+      URL       : https://www.amrita.edu/publication/effect-of-in-plane-load-and-thermal-environment-on-buckling-and-vibration-behavior-of-two-dimensional-functionally-graded-tapered-timoshenko-nanobeam/
+
+  [5] Dynamic analysis of bi-directional functionally graded Timoshenko nanobeam on the basis of Eringen’s nonlocal theory incorporating the surface effect
+      Citation  : Roshan Lal, Chinika Dangi, Dynamic analysis of bi-directional functionally graded Timoshenko nanobeam on the basis of Eringen's nonlocal theory incorporating the surface effect, Applied Mathematics and Computation, 2021
+      Publisher : Elsevier
+      URL       : https://www.amrita.edu/publication/dynamic-analysis-of-bi-directional-functionally-graded-timoshenko-nanobeam-on-the-basis-of-eringens-nonlocal-theory-incorporating-the-surface-effect/
+
+  [6] Effect of surface stresses on the dynamic behavior of bi-directional functionally graded nonlocal strain gradient nanobeams via generalized differential quadrature rule
+      Citation  : ChinikaDangi, Roshan Lal, and N. Sukavanam, “Effect of surface stresses on the dynamic behavior of bi-directional functionally graded nonlocal strain gradient nanobeams via generalized differential quadrature rule”, European Journal of Mechanics / A Solids. https://doi.org/10.1016/j.euromechsol.2021.104376 (I.F.- 4.1)
+      Publisher : European Journal of Mechanics
+      URL       : https://www.amrita.edu/publication/effect-of-surface-stresses-on-the-dynamic-behavior-of-bi-directional-functionally-graded-nonlocal-strain-gradient-nanobeams-via-generalized-differential-quadrature-rule/
+
+  [7] Dynamic analysis of bi-directional functionally graded Timoshenko nano-beam on the basis of Eringen’s nonlocal theory incorporating the surface effect
+      Citation  : Roshan Lal, and ChinikaDangi, “Dynamic analysis of bi-directional functionally graded Timoshenko nano-beam on the basis of Eringen's nonlocal theory incorporating the surface effect”, Applied Mathematics and Computation, vol. 395, pp. 125857, 2021. https://doi.org/10.1016/j.amc.2020.125857. (I.F.- 4.0)
+      Publisher : Applied Mathematics and Computation
+      URL       : https://www.amrita.edu/publication/dynamic-analysis-of-bi-directional-functionally-graded-timoshenko-nano-beam-on-the-basis-of-eringens-nonlocal-theory-incorporating-the-surface-effect/
+
+  [8] Effect of surface on vibration characteristic of bi-directional functionally graded nano-beam using Eringen’s nonlocal theory
+      Citation  : ChinikaDangi, and Roshan Lal, “Effect of surface on vibration characteristic of bi-directional functionally graded nano-beam using Eringen’s nonlocal theory”, PhysicaScripta. https://doi.org/10.1088/1402-4896/ac14e2.(I.F.- 2.9)
+      Publisher : PhysicaScripta
+      URL       : https://www.amrita.edu/publication/effect-of-surface-on-vibration-characteristic-of-bi-directional-functionally-graded-nano-beam-using-eringens-nonlocal-theory/
+
+  [9] Comprehensive effect of in-plane load and nonlinear thermal field on dynamic response of embedded bi-directional functionally graded tapered thick nanobeams
+      Citation  : Roshan Lal, Chinika Dangi, Comprehensive effect of in-plane load and nonlinear thermal field on dynamic response of embedded bi-directional functionally graded tapered thick nanobeams, Journal of Thermal Stresses, 2020.
+      URL       : https://www.amrita.edu/publication/comprehensive-effect-of-in-plane-load-and-nonlinear-thermal-field-on-dynamic-response-of-embedded-bi-directional-functionally-graded-tapered-thick-nanobeams/
+
+  [10] Effect of in-plane load and thermal environment on buckling and vibration behavior of two-dimensional functionally graded tapered Timoshenko nano-beam
+      Citation  : Roshan Lal, and ChinikaDangi, “Effect of in-plane load and thermal environment on buckling and vibration behavior of two-dimensional functionally graded tapered Timoshenko nano-beam," Journal of Vibration and Acoustics, vol. 143, pp. 011010, 2020. https://doi.org/10.1115/1.4047862. (I.F.- 1.7)
+      Publisher : Journal of Vibration and Acoustics
+      URL       : https://www.amrita.edu/publication/effect-of-in-plane-load-and-thermal-environment-on-buckling-and-vibration-behavior-of-two-dimensional-functionally-graded-tapered-timoshenko-nano-beam/
+
+  [11] Comprehensive effect of in-plane load and nonlinear thermal field on dynamic response of embedded bi-directional functionally graded tapered thick nano-beams
+      Citation  : Roshan Lal, and ChinikaDangi, “Comprehensive effect of in-plane load and nonlinear thermal field on dynamic response of embedded bi-directional functionally graded tapered thick nano-beams,” Journal of Thermal stresses, vol. 43(12), pp. 1577-1600, 2020. https://doi.org/10.1115/1.4047862. (I.F.- 2.8)
+      Publisher : Journal of Thermal stresses
+      URL       : https://www.amrita.edu/publication/comprehensive-effect-of-in-plane-load-and-nonlinear-thermal-field-on-dynamic-response-of-embedded-bi-directional-functionally-graded-tapered-thick-nano-beams/
+
+  [12] Thermal Stability Analysis of Nonlocal Temperature-Dependent Functionally Graded Tapered Timoshenko Nanobeam
+      Citation  : Roshan Lal, and ChinikaDangi, “Thermal Stability Analysis of Nonlocal Temperature-Dependent Functionally Graded Tapered Timoshenko Nanobeam,” Journal of Dynamic Systems, Measurement, and Control, vol. 142(9), pp. 094504, 2020.
+      Publisher : Journal of Dynamic Systems, Measurement, and Control
+      URL       : https://www.amrita.edu/publication/thermal-stability-analysis-of-nonlocal-temperature-dependent-functionally-graded-tapered-timoshenko-nanobeam/
+
+  [13] Thermal vibrations of temperature-dependent functionally graded non-uniform Timoshenko nanobeam using nonlocal elasticity theory
+      Citation  : Roshan Lal and Chinika Dangi, Thermal vibrations of temperature-dependent functionally graded non-uniform Timoshenko nanobeam using nonlocal elasticity theory, Materials Research Express, 2019.
+      URL       : https://www.amrita.edu/publication/thermal-vibrations-of-temperature-dependent-functionally-graded-non-uniform-timoshenko-nanobeam-using-nonlocal-elasticity-theory/
+
+  [14] Thermomechanical vibration of bi-directional functionally graded non-uniform timoshenko nanobeam using nonlocal elasticity theory
+      Citation  : Roshan Lal, Chinika Dangi, Thermomechanical vibration of bi-directional functionally graded non-uniform timoshenko nanobeam using nonlocal elasticity theory, Composites Part B: Engineering, 2019.
+      Publisher : Elsevier
+      URL       : https://www.amrita.edu/publication/thermomechanical-vibration-of-bi-directional-functionally-graded-non-uniform-timoshenko-nanobeam-using-nonlocal-elasticity-theory/
+
+  [15] Thermal vibrations of temperature-dependent functionally graded nonuniform Timoshenko nano-beam using nonlocal elasticity theory
+      Citation  : Roshan Lal, and ChinikaDangi, “Thermal vibrations of temperature-dependent functionally graded nonuniform Timoshenko nano-beam using nonlocal elasticity theory," Materials Research Express, vol. 6(7), pp. 075016, 2019
+      Publisher : IOP Science
+      URL       : https://www.amrita.edu/publication/thermal-vibrations-of-temperature-dependent-functionally-graded-nonuniform-timoshenko-nano-beam-using-nonlocal-elasticity-theory/
+
+  [16] Thermomechanical vibration of bi-directional functionally graded nonuniform Timoshenko nano-beam using nonlocal elasticity theory
+      Citation  : Roshan Lal, and ChinikaDangi, “Thermomechanical vibration of bi-directional functionally graded nonuniform Timoshenko nano-beam using nonlocal elasticity theory," Composites Part B: Engineering, vol. 172, pp. 724-742, 2019. https://doi.org/10.1016/j.compositesb.2019.05.076. (I.F.- 13.1)
+      Publisher : Composites Part B: Engineering
+      URL       : https://www.amrita.edu/publication/thermomechanical-vibration-of-bi-directional-functionally-graded-nonuniform-timoshenko-nano-beam-using-nonlocal-elasticity-theory/
+
+──────────────────────────────────────────────────────────────────────
+  CONFERENCE PROCEEDINGS  (1 total)
+──────────────────────────────────────────────────────────────────────
+
+  [1] Two-scale analysis of magnetoactive polymers and bifurcation studies on slender ferromagnetic structures
+      Citation  : VivekanandDabade, ChinikaDangi, and G R Krishna Chand Avatar. Two-scale analysis of magnetoactive polymers and bifurcation studies on slender ferromagnetic structures. In IUTAM Symposium on Nonlinear Dynamics for Design of Mechanical Systems across different Length/Time Scales, Tsukuba, Japan, pages 124–125, 2023
+      Publisher : IUTAM Symposium on Nonlinear Dynamics for Design of Mechanical Systems across different Length/Time Scales
+      URL       : https://www.amrita.edu/publication/two-scale-analysis-of-magnetoactive-polymers-and-bifurcation-studies-on-slender-ferromagnetic-structures/
+
+──────────────────────────────────────────────────────────────────────
+  TEXT BOOKS AUTHORED
+──────────────────────────────────────────────────────────────────────
+Scholarships
+Dec 2015 – May 2021 Ministry of Human Resource Development, Govt. of India, fellowship for Ph.D. Program at Indian Institute of Technology Roorkee
+Dec 2015 – May 2021 Institute of Eminence Post-Doctoral fellowship at Indian Institute of Science, Bangalore.
+
+
+──────────────────────────────────────────────────────────────────────
+  ACHIEVEMENTS & AWARDS
+──────────────────────────────────────────────────────────────────────
+Certificates
+Qualified Graduate Aptitude Test in Engineering (GATE) 2015 in Mathematics.
+Qualified Joint Admission Test for Masters (JAM) 2013 in Mathematics.
+Qualified Joint Admission Test for Masters (JAM) 2012 in Mathematics.
+
+
+──────────────────────────────────────────────────────────────────────
+  CONFERENCES ORGANIZED
+──────────────────────────────────────────────────────────────────────
+Workshop
+Workshop and Short-Term Course Participation
+Short Term Course on “FINITE ELEMENT METHOD FOR ENGINEERS AND RESEARCHERs (FEMER 2018)” at Indian Institute of Technology Mandi, 2018.
+
+
+══════════════════════════════════════════════════════════════════════

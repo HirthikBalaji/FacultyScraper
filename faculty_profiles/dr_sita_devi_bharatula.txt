@@ -1,0 +1,314 @@
+══════════════════════════════════════════════════════════════════════
+  DR. SITA DEVI BHARATULA
+══════════════════════════════════════════════════════════════════════
+  Assistant Professor (Selection Grade) in the Department of Electronics and Communication Engineering, Amrita School of Engineering, Chennai.
+
+  Email      : b_sitadevi@ch.amrita.edu
+  Profile    : https://www.amrita.edu/faculty/b-sitadevi/
+  Scopus     : https://www.scopus.com/authid/detail.uri?authorId=57188646208
+  Photo      : https://www.amrita.edu/wp-content/themes/amrita/images/avatar.jpg
+
+  Qualification     : BE, M.E, Ph.D
+  Research Interests: Wireless Networks, 5G,6G technologies, Signal Processing, High Performance Computing, Machine learning, Quantum Computing, Quantum Communication, Embedded, IoT, VLSI
+
+
+──────────────────────────────────────────────────────────────────────
+  BIOGRAPHY
+──────────────────────────────────────────────────────────────────────
+Bio Dr. Sita Devi Bharatula is an accomplished academician and researcher in electronics and communication engineering. She currently serves as Assistant Professor (Selection Grade) in the Department of ECE at Amrita School of Engineering, Amrita Vishwa Vidyapeetham, Chennai, and is the IEEE Student Branch Counselor. She received her Ph.D. from Anna University, Chennai, with research focused on improving wireless channel utilization in cognitive radio networks. Her research interests include wireless networks, 5G and beyond-5G technologies, signal processing, and quantum communication. Dr. Sita Devi has published over 34 papers in reputed international journals and IEEE conferences and has contributed to national research initiatives in advanced telecommunication. She is actively involved in student mentoring, industry collaboration, and professional society activities, and has received several academic and professional honors for her contributions. She is a senior member of IEEE and life member of ISTE. She is also serving as an execom member of IEEE Women in Engineering (WiE) AG in Madras Section.
+
+
+──────────────────────────────────────────────────────────────────────
+  QUALIFICATIONS
+──────────────────────────────────────────────────────────────────────
+Academic Qualification
+Ph.D.
+Faculty:
+Faculty of Information and Communication
+ThesisTtitle:
+Strategies to improve wireless channel utilization in Cognitive Radio Networks
+Institution:
+Anna University, Guindy campus, Chennai, Tamilnadu, India Viva Voce date: April, 2018
+Master of Engineering
+Specialization:
+Applied Electronics
+Institution:
+Noorul Islam College of Engineering, Nagercoil
+Year of Passing:
+2010 Score: 8.4
+Bachelor of Technology
+Specialization:
+Electronics and Communication Engineering
+Institution:
+Vellore engineering College, Vellore
+Year of Passing:
+1990 Score: 6.3%
+
+
+──────────────────────────────────────────────────────────────────────
+  EXPERIENCE
+──────────────────────────────────────────────────────────────────────
+Academic Experience
+Assistant Professor (SG)
+Department of ECE, Amrita School of Engineering, Amrita Vishwa Vidyapeetham, Chennai – 601103 Tamilnadu, India
+01.09.21
+Present
+AssociateProfessor
+ECEDepartment-AarupadaiVeeduInstituteofTechnology,Chennai
+01-04-2019
+31-07-2023
+AssistantProfessor(Sr.Grade)
+VITAP,Amaravati
+08.05.2017
+30-03-2018
+Assistant Professor (Sr.Grade)
+VIT,Chennai
+04-01-2016
+05-05-2017
+Assistant Professor (Sr.Grade)
+SaveethaUniversity,Chennai
+19-10-2014
+31-12-2015
+Assistant Professor
+TagoreEngineeringCollege,Chennai
+19-11-2009
+30-09-2014
+Lecturer
+PratyushaInstituteofTechnologyandManagement,Thiruvallur
+01-06-2009
+18-11-2009
+Lecturer
+AmalJyothiCollegeofEngineering,Kottayam
+28-01-2008
+31-07-2008
+Lecturer
+SCTCollegeofEngineering,Trivandrum
+01-07-2005
+18-08-2006
+DevelopmentEngineer
+Bench MarkElectronicsSystemsPvt.Ltd
+20-08-2008
+28-02-2009
+AssistantEngineer(Testing)
+SHREETech,Chennai
+01-04-1992
+31-01-1993
+GraduateTrainee
+AIRESElectronics,Chennai
+01-09-1991
+30-03-1992
+
+
+──────────────────────────────────────────────────────────────────────
+  JOURNAL ARTICLES  (15 total)
+──────────────────────────────────────────────────────────────────────
+
+  [1] IoT-Based Smart Irrigation System Based Adaptive Radial Deep Neural Network (ARDNN) Algorithm Applicable for Various Agricultural Production
+      Citation  : Sasikala S, Sita Devi Bharatula, “IoT-Based Smart Irrigation System Based Adaptive Radial Deep Neural Network (ARDNN) Algorithm Applicable for Various Agricultural Production”, 2024, International Journal of Intelligent Systems and Applications in Engieering, p.no. 351-366
+      Publisher : International Journal of Intelligent Systems and Applications in Engieering
+      URL       : https://www.amrita.edu/publication/iot-based-smart-irrigation-system-based-adaptive-radial-deep-neural-network-ardnn-algorithm-applicable-for-various-agricultural-production/
+
+  [2] A Novel Spectrum Sensing Technique for Multiple Network Scenario
+      Citation  : Sitadevi Bharatula and B. S. Murthy, “A Novel Spectrum Sensing Technique for Multiple Network Scenario”, 2022, Lecture Notes in Networks and Systems, p.no.97-108
+      Publisher : Lecture Notes in Networks and Systems
+      URL       : https://www.amrita.edu/publication/a-novel-spectrum-sensing-technique-for-multiple-network-scenario/
+
+  [3] Novel Mathematical Model for Traffic Signal System Using Adaptive Queue Length Method
+      Citation  : Dr.SitadeviBharatula, Thompson Thampi, M.D.Abhishek, Anto Varghese, Murali Krishna, “Novel Mathematical Model for Traffic Signal System Using Adaptive Queue Length Method”, Annals of R.S.C.B., Vol.25, Issue 6, 2021, Pages-4508-4512
+      Publisher : Annals of R.S.C.B.
+      URL       : https://www.amrita.edu/publication/novel-mathematical-model-for-traffic-signal-system-using-adaptive-queue-length-method/
+
+  [4] Innovative Fuzzy-Based Spectrum Sensing Technique for Noisy Conditions
+      Citation  : SitadeviBharatula and B. S. Murthy 2021, “Innovative Fuzzy-Based Spectrum Sensing Technique for Noisy Conditions”, Lecture Notes in Electrical Engineering, Volume 711, pp.735-750, Impact Factor: 0.34.
+      Publisher : Lecture Notes in Electrical Engineering
+      URL       : https://www.amrita.edu/publication/innovative-fuzzy-based-spectrum-sensing-technique-for-noisy-conditions/
+
+  [5] Novel Mathematical Model for Traffic Signal System Using Adaptive Queue Length Model
+      Citation  : Sita Devi Bharatula, Thomson Thampi, M D Abhishek, AntoVerghese, Murali Krishna 2021, “Novel Mathematical Model for Traffic Signal System Using Adaptive Queue Length Model”,  Annals of the Romanian Society for Cell Biology, Vol.25, Issue 6, pp.4508-4512, Impact Factor: 0.90
+      Publisher : Annals of the Romanian Society for Cell Biology
+      URL       : https://www.amrita.edu/publication/novel-mathematical-model-for-traffic-signal-system-using-adaptive-queue-length-model/
+
+  [6] Digital Readiness Index—Empowering the Nation
+      Citation  : SitadeviBharatula and B.S.Murthy, “Digital Readiness Index—Empowering the Nation”, Springer,2020, ICT Analysis and Applications, Lecture Notes in Networks and Systems 93 , https://doi.org/10.1007/978-981-15-0630-7_20
+      Publisher : Springer
+      URL       : https://www.amrita.edu/publication/digital-readiness-index-empowering-the-nation/
+
+  [7] Road Sign Detection Using Rfid
+      Citation  : Dr.SitadeviBharatula, Dr.V.Priya, R.Ranjith Kumar, B.Charan Naga Sai, P.Manideep and N.Pavan Kumar, “Road Sign Detection Using Rfid”, Biotechnological Communication, Biosc.Biotech.Res.Comm. Special Issue, Vol 13 No (4) 2020.
+      Publisher : Biotechnological Communication, Biosc.Biotech.Res.Comm. Special Issue
+      URL       : https://www.amrita.edu/publication/road-sign-detection-using-rfid/
+
+  [8] Design of Partitioned VLSI systems for reliable processing
+      Citation  : M.Chitra, Dr.SitadeviBharatula, S.Suganya and M.Suresh, “Design of Partitioned VLSI systems for reliable processing”,  Biosc.Biotech.Res.Comm. Special Issue, Vol 13 No (6) 2020, Pp-340-343.
+      Publisher : Biosc.Biotech.Res.Comm. Special Issue
+      URL       : https://www.amrita.edu/publication/design-of-partitioned-vlsi-systems-for-reliable-processing/
+
+  [9] Efficient Multi Stage Spectrum Sensing Technique for Cognitive Radio Networks Under Noisy Condition
+      Citation  : Gajendra Singh Rathore&SitadeviBharatula, “Efficient Multi Stage Spectrum Sensing Technique for Cognitive Radio Networks Under Noisy Condition”, 2017, International Journal of Applied Engineering Research ISSN 0973-4562 Volume 12, Number 9 (2017) pp. 1831-1835
+      Publisher : International Journal of Applied Engineering Research
+      URL       : https://www.amrita.edu/publication/efficient-multi-stage-spectrum-sensing-technique-for-cognitive-radio-networks-under-noisy-condition/
+
+  [10] Design of Cognitive Radio Network for Hospital Management System
+      Citation  : Bharatula, S &Meenakshi, M, “Design of Cognitive Radio Network for Hospital Management System”, 2016, Wireless Personal Commutations, Springer, vol. 87, no. 4, pp 1-18. Wireless PersCommun DOI 10.1007/s11277-016-3280-2
+      Publisher : Springer
+      URL       : https://www.amrita.edu/publication/design-of-cognitive-radio-network-for-hospital-management-system/
+
+  [11] An Intelligent Fuzzy Based Energy Detection Approach for Cooperative Spectrum Sensing
+      Citation  : SitadeviBharatula&MeenakshiMurugappan, “An Intelligent Fuzzy Based Energy Detection Approach for Cooperative Spectrum Sensing”, 2016, Circuits and Systems, 7, 1042-1050
+      Publisher : Circuits and Systems
+      URL       : https://www.amrita.edu/publication/an-intelligent-fuzzy-based-energy-detection-approach-for-cooperative-spectrum-sensing/
+
+  [12] Secure Communication in Low SNR using MIMO Technique
+      Citation  : SitadeviBharathula, GadiamUgesh, B.Ashok, B.N.AjaiVikash,” Secure Communication in Low SNR using MIMO Technique”, International Journal for Scientific Research & Development, IJSRD - International Journal for Scientific Research & Development| Vol. 3, Issue 03, 2015
+      Publisher : International Journal for Scientific Research & Development, IJSRD - International Journal for Scientific Research & Development
+      URL       : https://www.amrita.edu/publication/secure-communication-in-low-snr-using-mimo-technique/
+
+  [13] ENCRYPTION METHOD FOR SECURE DATA TRANSMISSION USING DNA BASED CRYPTOGRAPHY
+      Citation  : Sathish.V, SubashKumar.V, Thirumalaivasan.R, Pavithra.S, SitaDeviBharatula “Encryption Method for Secure Data Transmission Using DNA Based Cryptography”, International Journal of Scientific & Engineering Research, Volume 6, Issue 4, April-2015, Pp-1949-1953
+      Publisher : International Journal of Scientific & Engineering Research
+      URL       : https://www.amrita.edu/publication/encryption-method-for-secure-data-transmission-using-dna-based-cryptography/
+
+  [14] Efficient Channel Allocation Schemes for Cognitive Radio Networks
+      Citation  : SitadeviBharatula, “Efficient Channel Allocation Schemes for Cognitive Radio Networks”, International Journal of Scientific & Engineering Research, Volume 5, Issue 4, April-2014, Pp-377-382.
+      Publisher : International Journal of Scientific & Engineering Research
+      URL       : https://www.amrita.edu/publication/efficient-channel-allocation-schemes-for-cognitive-radio-networks/
+
+  [15] An Efficient Method of Band Pass Sampling for Down Conversion of RF Signals
+      Citation  : SitadeviBharatula and M. Meenakshi, “An Efficient Method of Band Pass Sampling for Down Conversion of RF Signals”, Lecture Notes of the Institute for Computer Sciences, Social Informatics and Telecommunications Engineering, Springer, LNICST 117, pp. 464– 472, 2013
+      Publisher : Springer
+      URL       : https://www.amrita.edu/publication/an-efficient-method-of-band-pass-sampling-for-down-conversion-of-rf-signals/
+
+──────────────────────────────────────────────────────────────────────
+  CONFERENCE PROCEEDINGS  (17 total)
+──────────────────────────────────────────────────────────────────────
+
+  [1] A Novel Energy Detection Scheme for Spectrum Sensing in multiple Network Scenario
+      Citation  : Dr.SitadeviBharatula, Dr. BS Murthy, “A Novel Energy Detection Scheme for Spectrum Sensing in multiple Network Scenario”, 11TH INTERNATIONAL CONFERENCE ON “SCIENCE AND INNOVATIVE ENGINEERING – 2021” (ICSIE - 2021)
+      Publisher : ICSIE - 2021
+      URL       : https://www.amrita.edu/publication/a-novel-energy-detection-scheme-for-spectrum-sensing-in-multiple-network-scenario/
+
+  [2] Novel Mathematical Model for Traffic Signal System Using Adaptive Queue Length Model
+      Citation  : Dr.SitadeviBharatula, Thomson Thampi, Abhishek M D, Anto Varghese, Murali Krishna, “Novel Mathematical Model for Traffic Signal System Using Adaptive Queue Length Model”, 11TH INTERNATIONAL CONFERENCE ON “SCIENCE AND INNOVATIVE ENGINEERING – 2021” (ICSIE - 2021)
+      Publisher : ICSIE - 2021
+      URL       : https://www.amrita.edu/publication/novel-mathematical-model-for-traffic-signal-system-using-adaptive-queue-length-model-2/
+
+  [3] IOT Based Tampered Energy Meter Monitoring
+      Citation  : Dr.SitadeviBharatula, S. Siddartha, T. Sujith, C. Joshua Raj, “ IOT Based Tampered Energy Meter Monitoring”, International Conference on Recent Emerging Science, Engineering & Advanced Research in Communication and Healthcare-2021 (ICRESEARCH-2021), pp.405-409
+      Publisher : ICRESEARCH-2021
+      URL       : https://www.amrita.edu/publication/iot-based-tampered-energy-meter-monitoring/
+
+  [4] Airial Rope Transit Robot for surveillance Capability
+      Citation  : Dr.SitadeviBharatula, Abhishek M D, VeluruSivasanakarChowdary, Dasari Hitesh, R Lokesh, “Airial Rope Transit Robot for surveillance Capability”, International Conference on Recent Emerging Science, Engineering & Advanced Research in Communication and Healthcare-2021 (ICRESEARCH-2021), pp. 395-399
+      Publisher : ICRESEARCH-2021
+      URL       : https://www.amrita.edu/publication/airial-rope-transit-robot-for-surveillance-capability/
+
+  [5] Haptics and Pattern Controlled Robot
+      Citation  : Dr.Sita Devi Bharatula, Narendra Bahadur Singh, “Haptics and Pattern Controlled Robot”, International Conference on Recent Emerging Science, Engineering & Advanced Research in Communication and Healthcare-2021 (ICRESEARCH-2021),Pp.258-265
+      Publisher : ICRESEARCH-2021
+      URL       : https://www.amrita.edu/publication/haptics-and-pattern-controlled-robot/
+
+  [6] People’s Judgments of Human and Robot Behaviours
+      Citation  : Dr.SitadeviBharatula, Abhishek M D, DiptiKumari, Rajeshwari R, “People’s Judgments of Human and Robot Behaviours”, National Conference on Hardware Security,2020(NCHS-2020)
+      Publisher : NCHS-2020
+      URL       : https://www.amrita.edu/publication/peoples-judgments-of-human-and-robot-behaviours/
+
+  [7] Organic Solar Cells: Limitations, And Possibilities for Improvement
+      Citation  : Dr.SitadeviBharatula, Mohamed Fayiz.M, Vismaya Mohan, Mohamed ShahidKalappattil, “Organic Solar Cells: Limitations, And Possibilities for Improvement”, National Conference on Hardware Security,2020(NCHS-2020)
+      Publisher : NCHS-2020
+      URL       : https://www.amrita.edu/publication/organic-solar-cells-limitations-and-possibilities-for-improvement/
+
+  [8] Paper Battery
+      Citation  : Dr.SitadeviBharatula, Naveen.P.Nair, Aneeta.J.Joseph, Jackson Joseph “Paper Battery”, National Conference on Hardware Security,2020(NCHS-2020)
+      Publisher : NCHS-2020
+      URL       : https://www.amrita.edu/publication/paper-battery/
+
+  [9] Innovative Fuzzy based spectrum sensing technique for noisy conditions
+      Citation  : Dr.SitadeviBharatula, Dr. BS Murthy, “Innovative Fuzzy based spectrum sensing technique for noisy conditions”, Second International Conference on Advances in Electrical and Computer Technologies 2020 (ICAECT 2020).
+      Publisher : ICAECT 2020
+      URL       : https://www.amrita.edu/publication/innovative-fuzzy-based-spectrum-sensing-technique-for-noisy-conditions-2/
+
+  [10] Dynamic Allocation of Bandwidth in NG-SDH Networks
+      Citation  : Sita Devi Bharatula “Dynamic Allocation of Bandwidth in NG-SDH Networks” National Conference on at Apollo Engineering College, Chennai - 2012
+      Publisher : National Conference on at Apollo Engineering College
+      URL       : https://www.amrita.edu/publication/dynamic-allocation-of-bandwidth-in-ng-sdh-networks/
+
+  [11] Analysis of Signal Processing in WCDMA Radio Network System
+      Citation  : Sita Devi Bharatula “Analysis of Signal Processing in WCDMA Radio Network System” National Conference in Sri Venkateswara College of Engineering - April, 2012
+      Publisher : National Conference in Sri Venkateswara College of Engineering
+      URL       : https://www.amrita.edu/publication/analysis-of-signal-processing-in-wcdma-radio-network-system/
+
+  [12] Convergence of IPv6 Network Through IPv4 Network
+      Citation  : SitadeviBharatula, “Convergence of IPv6 Network Through IPv4 Network”, National Conference at Saveetha University
+      Publisher : National Conference at Saveetha University
+      URL       : https://www.amrita.edu/publication/convergence-of-ipv6-network-through-ipv4-network/
+
+  [13] An Efficient Method of Band Pass Sampling for RF signals
+      Citation  : SitadeviBharatula, BS Murthy, “An Efficient Method of Band Pass Sampling for RF signals”, International Conference-CIIT,Chennai - Dec 2012
+      Publisher : International Conference-CIIT
+      URL       : https://www.amrita.edu/publication/an-efficient-method-of-band-pass-sampling-for-rf-signals/
+
+  [14] Radio Frequency Planning & Optimization
+      Citation  : Sita Devi Bharatula, B.S.Murthy “Radio Frequency Planning & Optimization” in National Conference on VLSI & Wireless Communication at Arunai Engineering College, Tiruvannamalai in Feb-2011
+      Publisher : National Conference on VLSI & Wireless Communication at Arunai Engineering College
+      URL       : https://www.amrita.edu/publication/radio-frequency-planning-optimization/
+
+  [15] Recent Trends in Communication Techniques
+      Citation  : National Conference on “Recent Trends in Communication Techniques” at NI College of Engineering, Kumaracoil - April 2008
+      Publisher : National Conference at NI College of Engineering
+      URL       : https://www.amrita.edu/publication/recent-trends-in-communication-techniques/
+
+  [16] Mathematical Characterization of Interference in uplink OFDMA system
+      Citation  : Sita Devi Bharatula, ‘‘Mathematical Characterization of Interference in uplink OFDMA system’’, National Conference “Confer 2008” - March, 2008 at VIT University, Vellore
+      Publisher : National Conference “Confer 2008"
+      URL       : https://www.amrita.edu/publication/mathematical-characterization-of-interference-in-uplink-ofdma-system/
+
+  [17] Characterization of Interference in an OFDM system with timing and frequency offset
+      Citation  : Sita Devi Bharatula “Characterization of Interference in an OFDM system with timing and frequency offset” in the National Conference on Signals, Systems and Communication at Anna University, Chennai - May, 2008
+      Publisher : National Conference on Signals, Systems and Communication at Anna University
+      URL       : https://www.amrita.edu/publication/characterization-of-interference-in-an-ofdm-system-with-timing-and-frequency-offset/
+
+──────────────────────────────────────────────────────────────────────
+  TEXT BOOKS AUTHORED
+──────────────────────────────────────────────────────────────────────
+Awards & Achievements
+Got selected as Expert Technical Evaluation Committee member in DoT, Govt. of India for their Bharat 6g project.
+Successfully completed Master Trainer Program in HPC by AICTE-CDAC sponsored by National Superconducting Mission at CDAC, Pune for 2 weeks during May-June,2024.
+Awarded “Uttama Adhyapika” by Bharat Education Excellence in association with AICTE in 2021
+Started IEEE Student Branch and Women in Engineering Affinity Group at Amrita Vishwa Vidyapeetham, Chennai and steadily helping it grow bigger by arranging quality skill development programs to students.
+Awarded 1.2 Lakhs fund sanctioned from TiHAN, IIT Hyderabad to conduct 5-days Skill Development Program for students which is scheduled from 22
+nd
+-26
+th
+July 2024.
+Received best research paper award for her work “BandPassSamplingforRFsignals”presentedinInternationalConference-CIITduringtheInternationalConferenceinChennai-Dec2012.
+
+
+──────────────────────────────────────────────────────────────────────
+  ACHIEVEMENTS & AWARDS
+──────────────────────────────────────────────────────────────────────
+Memberships of Professional Bodies
+Member of IEEE.
+Member of IEEE WiE Affinity Group
+Member of IEEE Industrial Application Society
+Member of IEEE Circuits and Systems Society
+Member of IEEE Council on Electronic Design Automation
+Member of IEEE SIGHT
+Life Member of IETE
+
+
+──────────────────────────────────────────────────────────────────────
+  CONFERENCES ORGANIZED
+──────────────────────────────────────────────────────────────────────
+Other Achievements
+Serving as Thesis Supervisor for 2 research scholars of Amrita Vishwa Vidyapeetham,Chennai.
+Served as session Chair in conferences:
+AMMA 2023 Conference, Amrita Vishwa Vidyapeetham, Chennai.
+Conducted 2-week online Faculty Develpoment Program in association with E&ICT Academy, NIT Warangal for 50 faculty members from all southern states in “EDA Tools for Industry 4.0” during 18
+th
+to 27
+th
+July, 2022.
+Organized Industrial Visits for students of different classes from ECE and Mechanical Departments of Amrita Vishwa Vidyapeetham, Chennai to various organizations like ISRO, Sriharikota, A.P, Doordarshan, Chennai, Nokia, Chennai, CDAC, Chennai, and Sanmina, Chennai.
+
+
+══════════════════════════════════════════════════════════════════════

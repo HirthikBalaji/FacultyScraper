@@ -1,0 +1,135 @@
+══════════════════════════════════════════════════════════════════════
+  DR. V. THENMOZHI
+══════════════════════════════════════════════════════════════════════
+  Assistant Professor,  Department of Electronics and Communication Engineering,  Amrita School of Engineering, Chennai
+
+  Email      : v_thenmozhi@ch.amrita.edu
+  Profile    : https://www.amrita.edu/faculty/v-thenmozhi/
+  Photo      : https://www.amrita.edu/wp-content/themes/amrita/images/avatar.jpg
+
+  Qualification     : B. Tech., M.Tech., Ph.D
+  Research Interests: Design of RF circuits, Analog circuits, Implementation in FPGA
+
+
+──────────────────────────────────────────────────────────────────────
+  BIOGRAPHY
+──────────────────────────────────────────────────────────────────────
+Bio Dr. V. Thenmozhi is a committed researcher in VLSI design and RF circuits. She is presently employed at Amrita School of Engineering in Chennai. Prior to this, she has also worked as a faculty at the National Institute of Technology, Tiruchirappalli. Thenmozhi obtained a Ph.D. degree from National Institute of Technology, Tiruchirappalli, specializing in the study of reducing harmonics in radio frequency (RF) amplifiers. She has made significant research contributions through the publication of multiple articles in academic journals and presentations at conferences. Her work has focused on VGA, LNA and mixer circuits for wireless communication applications.
+
+
+──────────────────────────────────────────────────────────────────────
+  QUALIFICATIONS
+──────────────────────────────────────────────────────────────────────
+Academic Qualification
+Ph.D.
+Thesis Title:
+Linearity-Enhanced Power-Efficient RF Low Noise Amplifier Design for 5G Wireless Applications
+Institution
+: National Institute of Technology, Tiruchirappalli, Tamilnadu, India
+Viva Voce Date
+: 11
+th
+December 2023
+Master of Technology
+Specialization:
+VLSI Design
+Institution:
+SASTRA University, Thanjavur, Tamilnadu, India.
+Year of Passing:
+2017
+Score:
+9.04 CGPA, First Class with Distinction
+Bachelor of Technology
+Specialization:
+Electronics and Communication Engineering
+Institution:
+Arasu Engineering College, Kumbakonam, Tamilnadu, India.
+Year of Passing:
+2014
+Score:
+7.72CGPA First Class
+Higher Secondary
+Board:
+Tamilnadu State Board Specialization: Maths, Physics, Chemistry and Biology Institution: Anna Government Higher Secondary School, Patteeswaram
+Year of Passing:
+2010
+Score:
+81.4%
+High School
+Board:
+Tamilnadu State Board
+Institution:
+Anna Government Higher Secondary School, Patteeswaram
+Year of Passing:
+2008
+Score:
+92.8%
+
+
+──────────────────────────────────────────────────────────────────────
+  EXPERIENCE
+──────────────────────────────────────────────────────────────────────
+Academic Experience
+Assistant Professor
+Department of Electronics and Communication Engineering,Amrita School of Engineering – Chennai,Amrita Vishwa Vidyapeetham, Chennai – 601103,Tamilnadu, India
+03.06.24
+Present
+Faculty
+Department of Electronics and Communication Engineering, National Institute of Technology, Tiruchirappalli
+,
+Tamilnadu, India
+07.08.17
+31.05.19
+Half Time Research Scholar
+Department of Electronics and Communication Engineering, National Institute of Technology, Tiruchirappalli
+,
+Tamilnadu, India
+01.07.2019
+11.12.2023
+
+
+──────────────────────────────────────────────────────────────────────
+  JOURNAL ARTICLES  (5 total)
+──────────────────────────────────────────────────────────────────────
+
+  [1] Linearity improvement of LC cross-coupled low noise amplifier for X band applications
+      Citation  : Thenmozhi, V., Bhaskar, M. “Linearity improvement of LC cross-coupled low noise amplifier for X band applications”. Springer Microsystem Technologies (2022), pp.1-14.
+      Publisher : Springer
+      URL       : https://www.amrita.edu/publication/linearity-improvement-of-lc-cross-coupled-low-noise-amplifier-for-x-band-applications/
+
+  [2] A 60-GHz low-noise amplifier with +7.258-dBm third-order input intercept point using current reuse feed forward distortion cancellation for 5G emerging communication
+      Citation  : Thenmozhi Veerasamy, Bhaskar Manickam, “A 60-GHz low-noise amplifier with +7.258-dBm third-order input intercept point using current reuse feed forward distortion cancellation for 5G emerging communication”, Wiley, International Journal of Circuit Theory and Applications, March 2022, Vol 50, P. 1855-1875
+      Publisher : Wiley
+      URL       : https://www.amrita.edu/publication/a-60-ghz-low-noise-amplifier-with-7-258-dbm-third-order-input-intercept-point-using-current-reuse-feed-forward-distortion-cancellation-for-5g-emerging-communication/
+
+  [3] A 219μW ultralow power lownoise amplifier for IEEE 802.15.n4 based battery powered, portable, wearable IoT applications
+      Citation  : S. Chrisben Gladson1, Adith Hari Narayana • V, Thenmozhi, M. Bhaskar, “A 219μW ultralow power lownoise amplifier for IEEE 802.15.n4 based battery powered, portable, wearable IoT applications”, Springer, SN Applied Sciences, Article number: 459 (2021), Vol. 3(4), pp 1-18, March 2021
+      Publisher : Springer
+      URL       : https://www.amrita.edu/publication/a-219%ce%bcw-ultralow-power-lownoise-amplifier-for-ieee-802-15-n4-based-battery-powered-portable-wearable-iot-applications/
+
+  [4] A 4-6 GHz Single-Ended to Differential-Ended Low-Noise Amplifier for IEEE 802.11ax Wireless Applications with inherent Complementary Distortion Cancellation
+      Citation  : S. Chrisben Gladson, P. Siva Prasad, V. Thenmozhi and M. Bhaskar, “A 4-6 GHz Single-Ended to Differential-Ended Low-Noise Amplifier for IEEE 802.11ax Wireless Applications with inherent Complementary Distortion Cancellation”, Journal of Circuits, Systems and Computers, World Scientific, April 2021, Vol 30, No.14
+      Publisher : World Scientific
+      URL       : https://www.amrita.edu/publication/a-4-6-ghz-single-ended-to-differential-ended-low-noise-amplifier-for-ieee-802-11ax-wireless-applications-with-inherent-complementary-distortion-cancellation/
+
+  [5] A Survey Onlow Power With High Performance Hybrid Full Adder
+      Citation  : Thenmozhi V, Muthaiah R. “A Survey Onlow Power With High Performance Hybrid Full Adder” Research journal of pharmaceutical biological and chemical sciences. 2017 Jan 1;8(1):732-8
+      Publisher : Research journal of pharmaceutical biological and chemical sciences
+      URL       : https://www.amrita.edu/publication/a-survey-onlow-power-with-high-performance-hybrid-full-adder/
+
+──────────────────────────────────────────────────────────────────────
+  TEXT BOOKS AUTHORED
+──────────────────────────────────────────────────────────────────────
+Subject Interest
+VLSI Design
+CMOS VLSI Design
+Low power VLSI
+Analog and Digital VLSI
+Digital Electronics
+HDL Language
+RF CMOS IC Design
+
+
+
+
+══════════════════════════════════════════════════════════════════════

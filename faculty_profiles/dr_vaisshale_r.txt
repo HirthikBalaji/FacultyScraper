@@ -1,0 +1,140 @@
+══════════════════════════════════════════════════════════════════════
+  DR. VAISSHALE R.
+══════════════════════════════════════════════════════════════════════
+  Assistant Professor, Department of Electronics and Communication Engineering, School of Engineering, Chennai
+
+  Email      : r_vaisshale@ch.amrita.edu
+  Profile    : https://www.amrita.edu/faculty/r-vaisshale/
+  Scopus     : https://www.scopus.com/authid/detail.uri?authorId=57216335627
+  Photo      : https://webfiles.amrita.edu/2024/10/vaisshale-r.jpg
+
+  Qualification     : BE, M.E, Ph.D
+  Research Interests: Photonics Communication, Terahertz Photonics, Photoconductive Antennas, Equivalent Circuit Modelling, Optoelectronic Devices, Antennas and Propagation, Microwave Photonics, Wireless Communication, THz MIMO Antennas, THz Nano Antennas
+
+
+──────────────────────────────────────────────────────────────────────
+  BIOGRAPHY
+──────────────────────────────────────────────────────────────────────
+Bio Dr. Vaisshale R, is currently serving as an Assistant Professorin the Department of Electronics and Communication Engineering, Amrita School of Engineering, Amrita Vishwa Vidyapeetham, Chennai, India. She has 5 years of research experience and 2 years of academic experience. She completed her PhD from SRM Institute of Science and Technology, Kattankulathur, Chennai, India, specializing in Numerical Modelling of Photoconductive Antenna for Terahertz Applications. She obtained her master’s degree in communication systemsfrom Kongu Engineering College affiliated to Anna University. During her M.E, she worked as an intern at National Physical Laboratory, CSIR-NPL in New Delhi, India. She received her B.E. in Electronics and Communication Engineering from Coimbatore Institute of Engineering and Technology, Coimbatore. She has made significant research contributions through the publication of multiple articles in academic journals (Sci-indexed) and presentations at conferences.Her research area includes design and development of Photoconductive antennas in Terahertz frequencies for identification, sensing and tracking applications, Optoelectronics, Terahertz Communication for 6G and beyond, design of Nano Antennas and MIMO Antennas and Equivalent Circuit Modelling. Skills Set Numerical Modelling of Photoconductive antennas for terahertz applications. Design of Equivalent circuit model for Photoconductive antennas. Tools MATLAB CST Microwave Studio COMSOL Multiphysics
+
+
+──────────────────────────────────────────────────────────────────────
+  QUALIFICATIONS
+──────────────────────────────────────────────────────────────────────
+Academic Qualification
+Ph.D.
+Faculty: Faculty of Engineeringand Technology (Full-time)
+Thesis title: Numerical Modelling of Photoconductive Antenna for Terahertz Applications
+Institution: SRM Institute of Science and Technology,Kattankulathur, Chennai, Tamilnadu, India
+Viva Voce date: 8
+th
+September 2023
+Master of Engineering
+Specialization: Communication Systems
+Institution: Kongu Engineering College, Perundurai.
+Year of passing: 2018 Score: First Class
+Bachelor of Technology
+Specialization: Electronics and Communication Engineering
+Institution: Coimbatore Institute of Engineering and Technology, Coimbatore
+Year of passing: 2016 Score: First Class
+Higher Secondary
+Board: Tamilnadu State Board
+Specialization: Maths, Physics, Chemistry and Biology
+Institution: Vidyaa Vikas Girls Higher SecondarySchool, Tiruchengode, Erode
+Year of passing: 2012 Score: 91.4%
+High School
+Board: Tamilnadu Matriculation Board
+Institution: Saratha Matriculation Higher SecondarySchool, Gobichettipalayam, Erode
+Year of passing: 2010 Score: 90.4%
+
+
+──────────────────────────────────────────────────────────────────────
+  EXPERIENCE
+──────────────────────────────────────────────────────────────────────
+Experience
+Year
+Affiliation
+March 2022
+Assistant Professor
+Department of Electronics and Communication Engineering, Amrita School of Engineering, Amrita Vishwa Vidyapeetham, Chennai
+July 2018 – March 2022
+Full-time Research Scholar
+SRM Institute of Science and Technology, Kattankulathur
+December 2017 – May 2018
+Internship
+project National Physical Laboratory (NPLI), New Delhi
+
+
+──────────────────────────────────────────────────────────────────────
+  JOURNAL ARTICLES  (4 total)
+──────────────────────────────────────────────────────────────────────
+
+  [1] Parametric Investigation of Interdigitated Photoconductive Antenna for Efficient Terahertz Applications
+      Citation  : Boby, E.N.F., Prajapati, J., Rathinasamy, V., Mukherjee, S. and Mondal, S., 2022. Parametric investigation of interdigitated photoconductive antenna for efficient terahertz applications. Arabian Journal for Science and Engineering, 47(3), pp.3597-3609. (SCI IF-2.334)
+      Publisher : Arabian Journal for Science and Engineering
+      URL       : https://www.amrita.edu/publication/parametric-investigation-of-interdigitated-photoconductive-antenna-for-efficient-terahertz-applications/
+
+  [2] 6G and beyond: Investigation of broadband Terahertz Interdigitated Photoconductive antenna by exploiting Laser parameters
+      Citation  : Boby, E.N.F., Prajapati, J., Rathinasamy, V., Rao, T.R. and Mondal, S., 2022. 6G and beyond: Investigation of broadband terahertz interdigitated photoconductive antenna by exploiting laser parameters. Microwave and Optical Technology Letters, 64(12), pp.2197-2206. (SCI IF-1.392)
+      Publisher : Microwave and Optical Technology Letters
+      URL       : https://www.amrita.edu/publication/6g-and-beyond-investigation-of-broadband-terahertz-interdigitated-photoconductive-antenna-by-exploiting-laser-parameters/
+
+  [3] Interdigitated photoconductive terahertz antenna for future wireless communications
+      Citation  : 1.	Rathinasamy, V., Thipparaju, R.R., Edwin, N.F.B. and Mondal, S., 2022. Interdigitated photoconductive terahertz antenna for future wireless communications. Microwave and Optical Technology Letters, 64(12), pp.2189-2196. (SCI IF-1.392)
+      Publisher : Microwave and Optical Technology Letters
+      URL       : https://www.amrita.edu/publication/interdigitated-photoconductive-terahertz-antenna-for-future-wireless-communications/
+
+  [4] Numerical Investigation and Circuit Analysis of Interdigitated Photoconductive Antenna for Terahertz Applications
+      Citation  : Rathinasamy, Vaisshale,Rama Rao Thipparaju, Nisha Flora Boby Edwin, and ShyamalMondal. "Numerical Investigation and Circuit Analysis of Interdigitated Photoconductive Antenna for Terahertz Applications." Optical and Quantum Electronics. 2022
+      Publisher : Optical and Quantum Electronics
+      URL       : https://www.amrita.edu/publication/numerical-investigation-and-circuit-analysis-of-interdigitated-photoconductive-antenna-for-terahertz-applications/
+
+──────────────────────────────────────────────────────────────────────
+  CONFERENCE PROCEEDINGS  (3 total)
+──────────────────────────────────────────────────────────────────────
+
+  [1] Interdigitated Photoconductive Antenna Design and Analysis for Terahertz Wireless Applications
+      Citation  : Mondal, Shyamal, VaisshaleRathinasamy, Shriya Kapoor, Shouvik Mukherjee, and T. Rama Rao. "Interdigitated Photoconductive Antenna Design and Analysis for Terahertz Wireless Applications." In 2020 IEEE 3rd 5G World Forum (5GWF), pp. 484-487. IEEE.
+      Publisher : IEEE
+      URL       : https://www.amrita.edu/publication/interdigitated-photoconductive-antenna-design-and-analysis-for-terahertz-wireless-applications/
+
+  [2] Interdigitated-Slot Photoconductive Antenna for Terahertz Applications
+      Citation  : Rathinasamy, Vaisshale, Shriya Kapoor, Akhil Rout, T. Rama Rao, and ShyamalMondal. "Interdigitated-Slot Photoconductive Antenna for Terahertz Applications." In 2019 IEEE Indian Conference on Antennas and Propogation (InCAP), pp. 1-3. IEEE
+      Publisher : IEEE
+      URL       : https://www.amrita.edu/publication/interdigitated-slot-photoconductive-antenna-for-terahertz-applications/
+
+  [3] Heart Shaped Bow-Tie Antenna for Tera Hertz Communication Applications
+      Citation  : Rathinasamy, Vaisshale, Shriya Kapoor, DeepaThangarasu, T. Rama Rao, and P. Sandeep Kumar. “Heart Shaped Bow-Tie Antenna for Tera Hertz Communication Applications." In 2019 International Conference on Wireless Communications Signal Processing and Networking (WiSPNET), pp. 398-400. IEEE
+      Publisher : IEEE
+      URL       : https://www.amrita.edu/publication/heart-shaped-bow-tie-antenna-for-tera-hertz-communication-applications/
+
+──────────────────────────────────────────────────────────────────────
+  TEXT BOOKS AUTHORED
+──────────────────────────────────────────────────────────────────────
+Awards & Achievements
+1. Received Best Poster Award for the poster titled “Interdigitated-Slot Photoconductive Antenna for Terahertz Applications” in Dr. Paarivendhar Research Colloquium at SRM Institute of Science and Technology, March, 2021.
+Other Achievements
+Co-ordinated an FDP on “Recent Advancements in Organic and Nanoelectronics-RAONE 21” organized by the Department of Electronics & Communication Engineering, SRM IST, KTR Campus on 8th -13th Oct 2021.
+Co-ordinated a workshop on “Hands on tutorials/workshop on IOT for Drone applications” during 5-6 oct 2018.
+
+
+──────────────────────────────────────────────────────────────────────
+  ACHIEVEMENTS & AWARDS
+──────────────────────────────────────────────────────────────────────
+Responsibilities
+Planning and preparing Lecture plan, course material and other teaching aids to improve the academic quality.
+Facilitate student learning, provide effective instruction, and perform evaluations of student learning for continuous quality improvement.
+Guide, lead and mentor students in research projects.
+
+
+──────────────────────────────────────────────────────────────────────
+  CONFERENCES ORGANIZED
+──────────────────────────────────────────────────────────────────────
+Thrust Area of Research
+Terahertz generation and detection
+Antennas and Propagation
+RF Circuits
+Microwave Photonics
+
+
+══════════════════════════════════════════════════════════════════════

@@ -1,0 +1,264 @@
+══════════════════════════════════════════════════════════════════════
+  DR. SOUMYENDRA SINGH
+══════════════════════════════════════════════════════════════════════
+  Assistant Professor, Department of Science and Humanities, School of Engineering, Chennai
+
+  Profile    : https://www.amrita.edu/faculty/soumyendra-singh/
+  Photo      : https://webfiles.amrita.edu/2022/04/ZJj5tR7c-soumyendra-singh.jpg
+
+  Qualification     : BSc, MSc, Ph.D
+  Research Interests: Stochastic Differential and Integral Equation,Latent Differential Equations
+
+
+──────────────────────────────────────────────────────────────────────
+  BIOGRAPHY
+──────────────────────────────────────────────────────────────────────
+Bio Dr. Soumyendra Singh currently serves as an Assistant Professor of Mathematics, in the Department of Science and Humanities, School of Engineering, Amrita Vishwa Vidyapeetham, Chennai campus.
+
+
+──────────────────────────────────────────────────────────────────────
+  QUALIFICATIONS
+──────────────────────────────────────────────────────────────────────
+Qualifications
+2020
+Ph.D.
+in Mathematics, National Institute Of Technology, Rourkela  Area of Research: Stochastic Process, Differential Equations, Probability.   Supervisor: Prof. SantanuSaha Ray CGPA: 8.81/10
+2015
+MSc
+in Computational Finance, Institute of Mathematics and Applications,Utkal University, Odisha SCGPA: 6.6/10
+2013
+BSc
+in Science Mathematics Honors, Stewart Science College, Utkal University, Odisha Percentage: 59.3 with distinction
+2010
+Intermediate in Science (MPC), Jupiter ScienceCollege, Bhubaneswar, Odisha Percentage: 64.3
+2008
+Matriculation, DAV Public School,Bhubaneswar, Odisha  Percentage: 74.2
+
+
+──────────────────────────────────────────────────────────────────────
+  EXPERIENCE
+──────────────────────────────────────────────────────────────────────
+Experience
+March 2022 – Continuing
+Assistant Professor
+of Mathematics, in the Department of Science and Humanities, School of Engineering, Amrita Vishwa Vidyapeetham, Chennai campus
+July 2016 – June 2018
+Teaching Assistant
+(Part of Ph.D. program) Department of Mathematics, National Institute of Technology Rourkela.
+
+
+──────────────────────────────────────────────────────────────────────
+  JOURNAL ARTICLES  (19 total)
+──────────────────────────────────────────────────────────────────────
+
+  [1] An Exponential Linear Unit Based Neural Network Approach For Optimizing Numerical Solutions of Stochastic Integral Equation
+      Citation  : Soumyendra Singh, An Exponential Linear Unit Based Neural Network Approach For Optimizing Numerical Solutions of Stochastic Integral Equation,  J. Integral Equations Applications, 2023.
+      URL       : https://www.amrita.edu/publication/an-exponential-linear-unit-based-neural-network-approach-for-optimizing-numerical-solutions-of-stochastic-integral-equation/
+
+  [2] A numerical simulation of non-linear stochastic Itô-Volterra integral equations driven by multi- fractional Gaussian noise
+      Citation  : S. Singh, D Chaudhary, M K Gola, Muskan, Priyadharshini A R and Krithika S, "A numerical simulation of non-linear stochastic Itô-Volterra integral equations driven by multi- fractional Gaussian noise”, Materials Today: Proceedings, In press, 2023.
+      URL       : https://www.amrita.edu/publication/a-numerical-simulation-of-non-linear-stochastic-ito-volterra-integral-equations-driven-by-multi-fractional-gaussian-noise/
+
+  [3] Bernstein polynomial approximation of non-linear stochastic Itô-Volterra integral equations driven by multi-fractional Gaussian noise
+      Citation  : S. Singh, D Chaudhary, M K Gola, Priyadharshini A R and Krithika S "A Bernstein polynomial approximation of non-linear stochastic Itô-Volterra integral equations driven by multi-fractional Gaussian noise", Materials Today: Proceedings, In press, 2023
+      URL       : https://www.amrita.edu/publication/bernstein-polynomial-approximation-of-non-linear-stochastic-ito-volterra-integral-equations-driven-by-multi-fractional-gaussian-noise/
+
+  [4] Analysis of stochastic fitzhugh–nagumo equation for wave propagation in a neuron arising in certain neurobiology models
+      Citation  : S. Singh, S. Saha Ray "Analysis of stochastic fitzhugh–nagumo equation for wave propagation in a neuron arising in certain neurobiology models", International Journal of Biomathematics, 15(05), 2250027, 2022
+      URL       : https://www.amrita.edu/publication/analysis-of-stochastic-fitzhughnagumo-equation-for-wave-propagation-in-a-neuron-arising-in-certain-neurobiology-models/
+
+  [5] Numerical solution of nonlinear stochastic Itô – Volterra integral equation driven by fractional Brownian motion
+      Citation  : S. Saha Ray, Soumyendra Singh, Numerical solution of nonlinear stochastic Itô – Volterra integral equation driven by fractional Brownian motion, Engineering Computations, 2020
+      URL       : https://www.amrita.edu/publication/numerical-solution-of-nonlinear-stochastic-ito-volterra-integral-equation-driven-by-fractional-brownian-motion/
+
+  [6] New Stochastic Operational Matrix Method based on Chebyshev Wavelets for Solution of Stochastic Itô-Volterra Integral Equations Driven by Fractional Brownian Motion
+      Citation  : S. Saha Ray, S. Singh, “New Stochastic Operational Matrix Method based on Chebyshev Wavelets for Solution of Stochastic Itô-Volterra Integral Equations Driven by Fractional Brownian Motion”, Stochastic Analysis and Applications, 2020, 39(2), pp. 224–234.
+      Publisher : Stochastic Analysis and Applications
+      URL       : https://www.amrita.edu/publication/new-stochastic-operational-matrix-method-based-on-chebyshev-wavelets-for-solution-of-stochastic-ito-volterra-integral-equations-driven-by-fractional-brownian-motion/
+
+  [7] New Stochastic Operational Matrix Method based on Bernstein polynomials for Solution of Non-Linear Stochastic Itô-Volterra Integral Equations Driven by Fractional Brownian Motion
+      Citation  : S. Saha Ray, S. Singh, “New Stochastic Operational Matrix Method based on Bernstein polynomials for Solution of Non-Linear Stochastic Itô-Volterra Integral Equations Driven by Fractional Brownian Motion”, Engineering Computations, 37(9), pp. 3243–3268
+      Publisher : Engineering Computations
+      URL       : https://www.amrita.edu/publication/new-stochastic-operational-matrix-method-based-on-bernstein-polynomials-for-solution-of-non-linear-stochastic-ito-volterra-integral-equations-driven-by-fractional-brownian-motion/
+
+  [8] A Stochastic Operational Matrix Method for Numerical Solutionsof mixed Stochastic Volterra–Fredholm Integral Equations
+      Citation  : S. Singh, S. Saha Ray,” A Stochastic Operational Matrix Method for Numerical Solutionsof mixed Stochastic Volterra–Fredholm Integral Equations”, International Journal of Wavelets, Multiresolution and Information Processing, 18(02), 2050005. (2020)DOI: doi.org/10.1142/S0219691320500058
+      Publisher : International Journal of Wavelets, Multiresolution and Information Processing
+      URL       : https://www.amrita.edu/publication/a-stochastic-operational-matrix-method-for-numerical-solutionsof-mixed-stochastic-volterra-fredholm-integral-equations/
+
+  [9] Stochastic operational matrix of Chebyshev wavelets for solving multi-dimensional stochastic Itô –Volterra integral equations
+      Citation  : S. Singh, S. Saha Ray, “Stochastic operational matrix of Chebyshev wavelets for solving multi-dimensional stochastic Itô –Volterra integral equations”, International Journal of Wavelets, Multiresolution and Information Processing, 17(1), 195007, 16 pages (2019)
+      Publisher : International Journal of Wavelets, Multiresolution and Information Processing
+      URL       : https://www.amrita.edu/publication/stochastic-operational-matrix-of-chebyshev-wavelets-for-solving-multi-dimensional-stochastic-ito-volterra-integral-equations/
+
+  [10] New Exact Solutions for the Wick-type Stochastic Nonlinear Schrödinger Equation in Nonlinear Optics
+      Citation  : S. Singh, S. Saha Ray, “New Exact Solutions for the Wick-type Stochastic Nonlinear Schrödinger Equation in Nonlinear Optics”, Modern Physics Letters B, 33(9), 1950109, 10 pages. (2019)
+      Publisher : Modern Physics Letters B
+      URL       : https://www.amrita.edu/publication/new-exact-solutions-for-the-wick-type-stochastic-nonlinear-schrodinger-equation-in-nonlinear-optics/
+
+  [11] Higher order approximate solutions of fractional stochastic point kinetics equations in nuclear reactor dynamics
+      Citation  : S. Singh, S. Saha Ray, “Higher order approximate solutions of fractional stochastic point kinetics equations in nuclear reactor dynamics”, Nuclear Science and Techniques, 30(49), 13 pages.
+      Publisher : Nuclear Science and Techniques
+      URL       : https://www.amrita.edu/publication/higher-order-approximate-solutions-of-fractional-stochastic-point-kinetics-equations-in-nuclear-reactor-dynamics/
+
+  [12] Numerical Solutions of stochastic Volterra-Fredholm integral equations by Hybrid Legendre Block-Pulse functions
+      Citation  : S. Saha Ray, S. Singh, “Numerical Solutions of stochastic Volterra-Fredholm integral equations by Hybrid Legendre Block-Pulse functions”, International Journal of Nonlinear Sciences and Numerical Simulation, 19(3-4), pp. 289-297. (2018)
+      Publisher : International Journal of Nonlinear Sciences and Numerical Simulation
+      URL       : https://www.amrita.edu/publication/numerical-solutions-of-stochastic-volterra-fredholm-integral-equations-by-hybrid-legendre-block-pulse-functions/
+
+  [13] On the comparison of two split-step methods for the numerical simulation of stochastic point kinetics equations in presence of Newtonian temperature feedback effects
+      Citation  : S. Singh, S. Saha Ray, “On the comparison of two split-step methods for the numerical simulation of stochastic point kinetics equations in presence of Newtonian temperature feedback effects”, Annals of Nuclear Energy, 110 (2017), pp. 865–873. (2017)
+      Publisher : Annals of Nuclear Energy
+      URL       : https://www.amrita.edu/publication/on-the-comparison-of-two-split-step-methods-for-the-numerical-simulation-of-stochastic-point-kinetics-equations-in-presence-of-newtonian-temperature-feedback-effects/
+
+  [14] Exact solutions for the Wick-type stochastic Kersten- Krasil’shchik coupled KdV-mKdV equations
+      Citation  : S. Singh, S. Saha Ray, “Exact solutions for the Wick-type stochastic Kersten- Krasil'shchik coupled KdV-mKdV equations”, The European Physical Journal Plus, 132(480), 12 pages. (2017)
+      Publisher : The European Physical Journal Plus
+      URL       : https://www.amrita.edu/publication/exact-solutions-for-the-wick-type-stochastic-kersten-krasilshchik-coupled-kdv-mkdv-equations/
+
+  [15] Numerical solutions of stochastic nonlinear point reactor kinetics equations in presence of Newtonian temperature feedback effects
+      Citation  : S. Saha Ray, S. Singh, “Numerical solutions of stochastic nonlinear point reactor kinetics equations in presence of Newtonian temperature feedback effects”, Journal of Computational and Theoretical Transport, 48(2), pp. 47-57. (2017)
+      Publisher : Journal of Computational and Theoretical Transport
+      URL       : https://www.amrita.edu/publication/numerical-solutions-of-stochastic-nonlinear-point-reactor-kinetics-equations-in-presence-of-newtonian-temperature-feedback-effects/
+
+  [16] Numerical solutions of stochastic Fisher Equation to study migration and population behavior in biological invasion
+      Citation  : S. Singh, S. Saha Ray, “Numerical solutions of stochastic Fisher Equation to study migration and population behavior in biological invasion”, International Journal of Biomathematics, 10(7), 14 pages. (2017)
+      Publisher : International Journal of Biomathematics
+      URL       : https://www.amrita.edu/publication/numerical-solutions-of-stochastic-fisher-equation-to-study-migration-and-population-behavior-in-biological-invasion/
+
+  [17] New exact solutions for the Wick-type stochastic modified Boussinesq equation for describing waves propagation in nonlinear dispersive systems
+      Citation  : S. Saha Ray, S. Singh, “New exact solutions for the Wick-type stochastic modified Boussinesq equation for describing waves propagation in nonlinear dispersive systems”, Chinese Journal of Physics, 55(4), pp. 1653-1662. (2017)
+      Publisher : Chinese Journal of Physics
+      URL       : https://www.amrita.edu/publication/new-exact-solutions-for-the-wick-type-stochastic-modified-boussinesq-equation-for-describing-waves-propagation-in-nonlinear-dispersive-systems/
+
+  [18] New exact solutions for the Wick-type stochastic Kudryashov-Sinelshchikov equation
+      Citation  : S. Saha Ray, S. Singh, “New exact solutions for the Wick-type stochastic Kudryashov-Sinelshchikov equation”, Communications in Theoretical Physics, 67(2), pp. 197-206. (2017)
+      Publisher : Communications in Theoretical Physics
+      URL       : https://www.amrita.edu/publication/new-exact-solutions-for-the-wick-type-stochastic-kudryashov-sinelshchikov-equation/
+
+  [19] New Exact Solutions for the Wick-type Stochastic Zakharov-Kuznetsov equation for modelling waves on shallow water surfaces
+      Citation  : S. Saha Ray, S. Singh, “New Exact Solutions for the Wick-type Stochastic Zakharov-Kuznetsov equation for modelling waves on shallow water surfaces”, Random Operators and Stochastic Equations, 25(3), pp. 107-116. (2017)
+      Publisher : Random Operators and Stochastic Equations
+      URL       : https://www.amrita.edu/publication/new-exact-solutions-for-the-wick-type-stochastic-zakharov-kuznetsov-equation-for-modelling-waves-on-shallow-water-surfaces/
+
+──────────────────────────────────────────────────────────────────────
+  CONFERENCE PROCEEDINGS  (16 total)
+──────────────────────────────────────────────────────────────────────
+
+  [1] A Sustainable Privacy-Preserving Aggregation Authentication Protocol for Smart Grid
+      Citation  : Dharminder Chaudhary, Tanmay Soni, Soumyendra Singh, M. S. P. Durgarao & Surisetty Mahesh Chandra Gupta, A Sustainable Privacy-Preserving Aggregation Authentication Protocol for Smart Grid, Decarbonisation and Digitization of the Energy System,2024.
+      Publisher : Springer
+      URL       : https://www.amrita.edu/publication/a-sustainable-privacy-preserving-aggregation-authentication-protocol-for-smart-grid/
+
+  [2] A Neural Network Architecture for Obtaining Numerical Solutions of Integral Equation
+      Citation  : S Krithika,Soumyendra. Singh,R Prasanna Kumar, A Neural Network Architecture for Obtaining Numerical Solutions of Integral Equation, IEEE International Students' Conference on Electrical, Electronics and Computer Science (SCEECS),2024.
+      Publisher : IEEE
+      URL       : https://www.amrita.edu/publication/a-neural-network-architecture-for-obtaining-numerical-solutions-of-integral-equation/
+
+  [3] Deep Learning-Powered Camouflaged Object Recognition Model
+      Citation  : Riya Tomar,Naman Chauhan,Chhavi Chauhan,Yash Tomar,Soumyendra Singh,Nishant Chauhan, Deep Learning-Powered Camouflaged Object Recognition Model,  International Conference on Integrated Circuits and Communication Systems (ICICACS),2024.
+      Publisher : IEEE
+      URL       : https://www.amrita.edu/publication/deep-learning-powered-camouflaged-object-recognition-model/
+
+  [4] AIR-SCAN: Aircraft Identification and Recognition using Deep Learning Scanning
+      Citation  : Aman Kumar,Soumyendra Singh,Bharathi Mohan G,AIR-SCAN: Aircraft Identification and Recognition using Deep Learning Scanning,  2024 11th International Conference on Reliability, Infocom Technologies and Optimization (Trends and Future Directions) (ICRITO),2024.
+      Publisher : IEEE
+      URL       : https://www.amrita.edu/publication/air-scan-aircraft-identification-and-recognition-using-deep-learning-scanning/
+
+  [5] Enhancing Forecasting Precision in Indian Industrial Workers’ Inflation: A Comparison of Advanced Machine Learning Models
+      Citation  : V Amirthavarshini,Soumyendra Singh,R Prasanna Kumar, Enhancing Forecasting Precision in Indian Industrial Workers' Inflation: A Comparison of Advanced Machine Learning Models, International Conference on Wireless Communications Signal Processing and Networking (WiSPNET),2024.
+      Publisher : IEEE
+      URL       : https://www.amrita.edu/publication/enhancing-forecasting-precision-in-indian-industrial-workers-inflation-a-comparison-of-advanced-machine-learning-models/
+
+  [6] A Novel Approach for Approximating the Dynamics of Fisher’s Equation Based on Physics-Informed Neural Networks
+      Citation  : Nimmagadda Greeshma,Soumyendra Singh, A Novel Approach for Approximating the Dynamics of Fisher's Equation Based on Physics-Informed Neural Networks, International Conference on Integrated Circuits, Communication, and Computing Systems (ICIC3S),2024.
+      Publisher : IEEE
+      URL       : https://www.amrita.edu/publication/a-novel-approach-for-approximating-the-dynamics-of-fishers-equation-based-on-physics-informed-neural-networks/
+
+  [7] Developing Robust Crypto-Currency Trading Strategies: A Fusion of Machine Learning and Hidden Markov Modelling for Enhanced Performance
+      Citation  : Jayant Toleti,Soumyendra Singh,R Prasanna Kumar, Developing Robust Crypto-Currency Trading Strategies: A Fusion of Machine Learning and Hidden Markov Modelling for Enhanced Performance, IEEE International Conference on Electronics, Computing and Communication Technologies (CONECCT),2024.
+      Publisher : IEEE
+      URL       : https://www.amrita.edu/publication/developing-robust-crypto-currency-trading-strategies-a-fusion-of-machine-learning-and-hidden-markov-modelling-for-enhanced-performance/
+
+  [8] Skin Disease Detection using Convolutional Neural Network
+      Citation  : Priyanka Saraf, P R Tharaniesh,Soumyendra Singh, Skin Disease Detection using Convolutional Neural Network,Second International Conference on Networks, Multimedia and Information Technology (NMITCON),2024.
+      Publisher : IEEE
+      URL       : https://www.amrita.edu/publication/skin-disease-detection-using-convolutional-neural-network/
+
+  [9] Adam Optimization of Burger’s Equation Using Physics-Informed Neural Networks
+      Citation  : Soumyendra Singh, Dharminder Chaudhary, B. Yogiraj, Ram Narayan Prajapathi, Saurabh Rana, Adam Optimization of Burger’s Equation Using Physics-Informed Neural Networks, International Conference on Advancement in Computation & Computer Technologies (InCACCT), 2023.
+      Publisher : IEEE
+      URL       : https://www.amrita.edu/publication/adam-optimization-of-burgers-equation-using-physics-informed-neural-networks/
+
+  [10] Numerical Solution of First and Second Order Differential Equations with Deep Neural Networks
+      Citation  : Tekumudi Vivek Sai Surya Chaitanya,R Prasanna Kumar, Dharminder Chaudhary,Soumyendra Singh, Pratik Shrivastav, Dinesh Yadav, Numerical Solution of First and Second Order Differential Equations with Deep Neural Networks, IEEE World Conference on Applied Intelligence and Computing (AIC),2023
+      Publisher : IEEE
+      URL       : https://www.amrita.edu/publication/numerical-solution-of-first-and-second-order-differential-equations-with-deep-neural-networks/
+
+  [11] A Long Short-Term Memory Based Neural Network Approach for Numerical Solutions of Integral Equations
+      Citation  : Priyadharshini A R, Soumyendra Singh, R Prasanna Kumar, Dharminder Chaudhary, Pratik Shirvastav, Dinesh Yadav, A Long Short-Term Memory Based Neural Network Approach for Numerical Solutions of Integral Equations, IEEE World Conference on Applied Intelligence and Computing (AIC), 2023.
+      Publisher : IEEE
+      URL       : https://www.amrita.edu/publication/a-long-short-term-memory-based-neural-network-approach-for-numerical-solutions-of-integral-equations/
+
+  [12] A Novel Method for Optimizing Numerical Solutions of Multi-Dimensional Itô-Volterra Stochastic Integral Equation Using Recurrent Neural Network
+      Citation  : Sumash Chandra Bandaru, Soumyendra Singh, R Prasanna Kumar, Dharminder Chaudhary, A Novel Method for Optimizing Numerical Solutions of Multi-Dimensional Itô-Volterra Stochastic Integral Equation Using Recurrent Neural Network, IEEE World Conference on Applied Intelligence and Computing (AIC), 2023.
+      Publisher : IEEE
+      URL       : https://www.amrita.edu/publication/a-novel-method-for-optimizing-numerical-solutions-of-multi-dimensional-ito-volterra-stochastic-integral-equation-using-recurrent-neural-network/
+
+  [13] Numerical Solutions of Stochastic Dynamics using Convolutional Neural Network Methods
+      Citation  : E. Sophiya, Deependra K. Singh, Soumyendra Singh, Numerical Solutions of Stochastic Dynamics using Convolutional Neural Network Methods, 2023 1st International Conference on Optimization Techniques for Learning (ICOTL), 2023.
+      Publisher : IEEE
+      URL       : https://www.amrita.edu/publication/numerical-solutions-of-stochastic-dynamics-using-convolutional-neural-network-methods/
+
+  [14] Analyzing Laminar Boundary Layer Flow: A Unified Approach Using Numerical and Data-Driven Methods
+      Citation  : D Sai Sruthik Reddy, Soumyendra Singh, R Prasanna Kumar, Analyzing Laminar Boundary Layer Flow: A Unified Approach Using Numerical and Data-Driven Methods, Fourth International Conference on Smart Technologies in Computing, Electrical and Electronics (ICSTCEE),2023.
+      Publisher : IEEE
+      URL       : https://www.amrita.edu/publication/analyzing-laminar-boundary-layer-flow-a-unified-approach-using-numerical-and-data-driven-methods/
+
+  [15] Solving Ordinary Differential Equations Using Custom Loss Convolutional Neural Network Method
+      Citation  : Soumyendra Singh, Shaik Atheeq Rasool, R Prasanna Kumar, Solving Ordinary Differential Equations Using Custom Loss Convolutional Neural Network Method, IEEE International Conference on Cloud Computing in Emerging Markets (CCEM), 2023.
+      Publisher : IEEE
+      URL       : https://www.amrita.edu/publication/solving-ordinary-differential-equations-using-custom-loss-convolutional-neural-network-method/
+
+  [16] A Construction of Secure and Efficient Authenticated Key Exchange Protocol for Deploying Internet of Drones in Smart City
+      Citation  : Chaudhary Dharminder, Soni Tanmay, Singh Soumyendra, Gupta Surisetty Mahesh Chandra, A Construction of Secure and Efficient Authenticated Key Exchange Protocol for Deploying Internet of Drones in Smart City, Artificial Intelligence of Things,2024
+      Publisher : Springer
+      URL       : https://www.amrita.edu/publication/a-construction-of-secure-and-efficient-authenticated-key-exchange-protocol-for-deploying-internet-of-drones-in-smart-city/
+
+──────────────────────────────────────────────────────────────────────
+  BOOKS  (1 total)
+──────────────────────────────────────────────────────────────────────
+
+  [1] A Stochastic Operational Matrix Method for Numerical Solutions of Multi-dimensional Stochastic Itô-Volterra Integral Equations
+      Citation  : S. Singh, S. Saha Ray, “A Stochastic Operational Matrix Method for Numerical Solutions of Multi-dimensional Stochastic Itô-Volterra Integral Equations”, Random Operators and Stochastic Equations, 28(3), pp. 209-216. (2020)
+      Publisher : Random Operators and Stochastic Equations
+      URL       : https://www.amrita.edu/publication/a-stochastic-operational-matrix-method-for-numerical-solutions-of-multi-dimensional-stochastic-ito-volterra-integral-equations/
+
+──────────────────────────────────────────────────────────────────────
+  TEXT BOOKS AUTHORED
+──────────────────────────────────────────────────────────────────────
+Projects
+NBHM
+2017 – 2019 Analytical and Numerical Solutions of Riesz Fractional Partial Differential Equations Under Prof. SantanuSaha Ray, NIT Rourkela.
+
+
+──────────────────────────────────────────────────────────────────────
+  ACHIEVEMENTS & AWARDS
+──────────────────────────────────────────────────────────────────────
+Scholarships
+Fellowships
+2017- 2019 Scholarship from NBHM Govt. of India.
+
+
+──────────────────────────────────────────────────────────────────────
+  CONFERENCES ORGANIZED
+──────────────────────────────────────────────────────────────────────
+Courses Taught
+Differential Equation
+Probability
+Statistics
+Numerical Analysis
+Stochastic Process
+
+
+══════════════════════════════════════════════════════════════════════

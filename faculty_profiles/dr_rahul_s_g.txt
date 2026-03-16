@@ -1,0 +1,169 @@
+══════════════════════════════════════════════════════════════════════
+  DR. RAHUL S G
+══════════════════════════════════════════════════════════════════════
+  Assistant Professor (Sr. Gd.), Department of Electronics and Communication Engineering, School of Engineering, Chennai.
+
+  Profile    : https://www.amrita.edu/faculty/rahul-s-g/
+  Scopus     : https://www.scopus.com/authid/detail.uri?authorId=56266549200
+  Photo      : https://webfiles.amrita.edu/2025/07/rahul-sg-amrita-faculty-image.jpg
+
+  Qualification     : B.E., M.Tech., Ph.D
+
+
+──────────────────────────────────────────────────────────────────────
+  BIOGRAPHY
+──────────────────────────────────────────────────────────────────────
+Bio Dr. Rahul S G currently serves as an Assistant Professor (Senior Grade) in the Department of Electronics and Communication Engineering at Amrita School of Engineering, Amrita Vishwa Vidyapeetham, Chennai campus. He completed his Bachelor’s degree in Electronics and Instrumentation Engineering with first-class distinction, followed by a Master’s degree in Control and Automation with distinction. He earned his Doctoral degree in Control Systems from the School of Electrical Engineering, Vellore Institute of Technology, Vellore, in 2019. Dr. Rahul S G has over 10 years of combined experience in teaching and research , along withone year of industry experience in the aerospace domain. He has authored 70+ research publications indexed in SCOPUS and 15+ publications in Web of Science, and has presented his research work at several reputed international conferences. He has also guided numerous undergraduate and postgraduate academic and industry-oriented projects. His research interests span IoT-enabled intelligent systems, control systems, embedded systems, and smart solutions for sustainable agriculture. He actively collaborates with international researchers and has been involved in acquiring about Rs. 30 Lakhs of funding from international bodies such as IEEE for various research, technical and professional development activities. He has experience in organizing technical symposiums, workshops and industry–academia interaction events. He is a Senior Member of the Institute of Electrical and Electronics Engineers (IEEE). He currently serves as the Treasurer of the IEEE Circuits and Systems Society (CASS), Madras Chapter, for the calendar years 2026 and 2027, and is also an Executive Committee Member of the IEEE Signal Processing Society (SPS), Madras Chapter . stems , in the School of Electrical Engineering, Vellore Institute of Technology, Vellore, in December 2019. M. Tech- Control and Automation from Vellore Institute of Technology, Vellore in the year 2016 with 9.39 CGPA – First Class with Distinction B.E. Electronics and Instrumentation from SRM’s Easwari Engineering College, Chennai in the year 2014 with 8.79 CGPA – First Class with Distinction.
+
+
+──────────────────────────────────────────────────────────────────────
+  QUALIFICATIONS
+──────────────────────────────────────────────────────────────────────
+Qualifications
+PhD
+in Control Systems
+, in the School of Electrical Engineering, Vellore Institute of Technology, Vellore, in December 2019.
+M. Tech- Control and Automation
+from Vellore Institute of Technology, Vellore in the year 2016 with 9.39 CGPA – First Class with Distinction
+B.E. Electronics
+and Instrumentation
+from SRM’s Easwari Engineering College, Chennai in the year 2014 with 8.79 CGPA – First Class with Distinction.
+
+
+──────────────────────────────────────────────────────────────────────
+  EXPERIENCE
+──────────────────────────────────────────────────────────────────────
+Experience
+June 2019 to May 2025
+Assistant professor, Department of Electronics and Communication Engineering, Vel Tech Rangarajan Dr. Sagunthala R&D Institute of Science and Technology, Chennai.
+November 2017 to May 2019
+Assistant Professor (Junior), School of Electrical Engineering, Vellore Institute of Technology, Vellore
+July 2016 to November 2017
+Research Associate, School of Electrical Engineering, Vellore Institute of Technology, Vellore
+
+
+──────────────────────────────────────────────────────────────────────
+  JOURNAL ARTICLES  (21 total)
+──────────────────────────────────────────────────────────────────────
+
+  [1] Fidelity-Guided Restoration: Balancing Noise Reduction and Texture Preservation for Enhanced Image Details
+      Citation  : V. Kalpana, Fidelity-Guided Restoration: Balancing Noise Reduction and Texture Preservation for Enhanced Image Details, Communications on Applied Nonlinear Analysis, Science Research Society, 2024, https://doi.org/10.52783/cana.v31.1232
+      Publisher : Science Research Society
+      URL       : https://www.amrita.edu/publication/fidelity-guided-restoration-balancing-noise-reduction-and-texture-preservation-for-enhanced-image-details/
+
+  [2] Detection of kidney stone and estimation of its size using image segmentation techniques
+      Citation  : Jain, S., Rajini, G.K., Rahul, S.G., Velmurugan, S. and Jasmine Pemeena Priyadarsini, M., Detection of kidney stone and estimation of its size using image segmentation techniques. Journal of Advanced Research in Applied Sciences and Engineering Technology, 36(2), pp.91–109, 2024
+      URL       : https://www.amrita.edu/publication/detection-of-kidney-stone-and-estimation-of-its-size-using-image-segmentation-techniques/
+
+  [3] E-waste management in the digital era: A sustainable computing approach [Climate Change]
+      Citation  : Rajkumar Ramasamy, Rahul Sanmugam Gopi, Rohini Palanisamy, E-waste management in the digital era: A sustainable computing approach [Climate Change], IEEE Potentials, Institute of Electrical and Electronics Engineers (IEEE), 2024, https://doi.org/10.1109/mpot.2024.3473292
+      Publisher : Institute of Electrical and Electronics Engineers (IEEE)
+      URL       : https://www.amrita.edu/publication/e-waste-management-in-the-digital-era-a-sustainable-computing-approach-climate-change/
+
+  [4] Advancing conservation: Internet of Things-driven initiatives for marine animal rescue due to climate changes [Climate Change]
+      Citation  : Rahul Sanmugam Gopi, Rajkumar Ramasamy, M. David Honesty Babu, Advancing conservation: Internet of Things-driven initiatives for marine animal rescue due to climate changes [Climate Change], IEEE Potentials, Institute of Electrical and Electronics Engineers (IEEE), 2024, https://doi.org/10.1109/mpot.2024.3434908
+      Publisher : Institute of Electrical and Electronics Engineers (IEEE)
+      URL       : https://www.amrita.edu/publication/advancing-conservation-internet-of-things-driven-initiatives-for-marine-animal-rescue-due-to-climate-changes-climate-change/
+
+  [5] IoT based smart and economic greenhouse monitoring and auto-tuned control system for rural farming
+      Citation  : Rani, M.T., Rahul, S.G., Govardhan, S.D., Velmurugan, D.R.S., Parvin, J.R., Rohni, P. and Rajhumar, R., IoT based smart and economic greenhouse monitoring and auto-tuned control system for rural farming. Journal of Theoretical and Applied Information Technology, 102(8), pp.3625-3636, 2024.
+      URL       : https://www.amrita.edu/publication/iot-based-smart-and-economic-greenhouse-monitoring-and-auto-tuned-control-system-for-rural-farming/
+
+  [6] Improving plant disease detection using super-resolution generative adversarial networks and enhanced dataset diversity
+      Citation  : Pakutharivu, P., Sasirekha, D., Devaraj, V. and Rahul S.G., Improving plant disease detection using super-resolution generative adversarial networks and enhanced dataset diversity. Journal of Advanced Research in Applied Sciences and Engineering Technology, 35(2), pp.144–157, 2024.
+      URL       : https://www.amrita.edu/publication/improving-plant-disease-detection-using-super-resolution-generative-adversarial-networks-and-enhanced-dataset-diversity/
+
+  [7] Optimal drive train management of wind turbine using LiDAR-assisted predictive control strategy
+      Citation  : G. Srinivasa Sudharsan, N. Karthikeyan, S. Arockia Edwin Xavier, T. Eswaran, S. G. Rahul, Optimal drive train management of wind turbine using LiDAR-assisted predictive control strategy, Environment, Development and Sustainability, Springer Science and Business Media LLC, 2023, https://doi.org/10.1007/s10668-023-03324-8
+      Publisher : Springer Science and Business Media LLC
+      URL       : https://www.amrita.edu/publication/optimal-drive-train-management-of-wind-turbine-using-lidar-assisted-predictive-control-strategy/
+
+  [8] Active power control in horizontal axis wind turbine considering the fatigue structural load parameter using psuedo adaptive- model predictive control scheme
+      Citation  : G. Srinivasa Sudharsan, Karthikeyan Natarajan, S.G. Rahul, Anuj Kumar, Active power control in horizontal axis wind turbine considering the fatigue structural load parameter using psuedo adaptive- model predictive control scheme, Sustainable Energy Technologies and Assessments, Elsevier BV, 2023, https://doi.org/10.1016/j.seta.2023.103166
+      Publisher : Elsevier BV
+      URL       : https://www.amrita.edu/publication/active-power-control-in-horizontal-axis-wind-turbine-considering-the-fatigue-structural-load-parameter-using-psuedo-adaptive-model-predictive-control-scheme/
+
+  [9] Design of Covid19 Disease Detection for Risk Identification using Deep Learning Approach
+      Citation  : Rahul Sanmugam Gopi,  Lavanya Dhanesh,  Mohammad Aljanabi,  Tavanam Venkata Rao,  Tavanam Venkata Rao,  M. Thiruveni,  S. Mahalakshmi, Design of Covid19 Disease Detection for Risk Identification using Deep Learning Approach, Journal of Advanced Research in Applied Sciences and Engineering Technology, Akademia Baru Publishing, 2023, https://doi.org/10.37934/araset.32.1.139154
+      Publisher : Akademia Baru Publishing
+      URL       : https://www.amrita.edu/publication/design-of-covid19-disease-detection-for-risk-identification-using-deep-learning-approach/
+
+  [10] An efficient IoT-artificial intelligence-based chronic kidney diseases prediction using temporal convolutional network (TCN) deep learning method in healthcare system
+      Citation  : Cite this Research Publication :
+      URL       : https://www.amrita.edu/publication/an-efficient-iot-artificial-intelligence-based-chronic-kidney-diseases-prediction-using-temporal-convolutional-network-tcn-deep-learning-method-in-healthcare-system/
+
+  [11] Fuzzy Logic-Based Load Frequency Control in an Island Hybrid Power System Model Using Artificial Bee Colony Optimization
+      Citation  : Neelamsetti Kirn Kumar, Rahul Sanmugam Gopi, Ramya Kuppusamy, Srete Nikolovski, Yuvaraja Teekaraman, Indragandhi Vairavasundaram, Siripireddy Venkateswarulu, Fuzzy Logic-Based Load Frequency Control in an Island Hybrid Power System Model Using Artificial Bee Colony Optimization, Energies, MDPI AG, 2022, https://doi.org/10.3390/en15062199
+      Publisher : MDPI AG
+      URL       : https://www.amrita.edu/publication/fuzzy-logic-based-load-frequency-control-in-an-island-hybrid-power-system-model-using-artificial-bee-colony-optimization/
+
+  [12] Enhanced Model Reference Adaptive Control Scheme for Tracking Control of Magnetic Levitation System
+      Citation  : Rahul Sanmugam Gopi , Soundarya Srinivasan  , Kavitha Panneerselvam, Yuvaraja Teekaraman  , Ramya Kuppusamy  and Shabana Urooj, “Enhanced Model Reference Adaptive Control Scheme for Tracking Control of Magnetic Levitation System”, Energies,  MDPI, vol.14, pp.1 -13, 2021
+      Publisher : Energies
+      URL       : https://www.amrita.edu/publication/enhanced-model-reference-adaptive-control-scheme-for-tracking-control-of-magnetic-levitation-system/
+
+  [13] Solar Powered Multi-Controlled Smart Wheelchair for Disabled: Development and Features
+      Citation  : A. Sharmila, Ankur Saini, Shubham Choudhary, T. Yuvaraja, S. G. Rahul, Solar Powered Multi-Controlled Smart Wheelchair for Disabled: Development and Features, Journal of Computational and Theoretical Nanoscience, American Scientific Publishers, 2019, https://doi.org/10.1166/jctn.2019.8401
+      Publisher : American Scientific Publishers
+      URL       : https://www.amrita.edu/publication/solar-powered-multi-controlled-smart-wheelchair-for-disabled-development-and-features/
+
+  [14] Weld Efficiency Analysis Using Confusion Matrix for Aluminium Metal Matrix Composites Joined by Friction Stir Welding
+      Citation  : S. G Rahul, A Sharmila, Weld Efficiency Analysis Using Confusion Matrix for Aluminium Metal Matrix Composites Joined by Friction Stir Welding, Journal of Computational and Theoretical Nanoscience, American Scientific Publishers, 2019, https://doi.org/10.1166/jctn.2019.7922
+      Publisher : American Scientific Publishers
+      URL       : https://www.amrita.edu/publication/weld-efficiency-analysis-using-confusion-matrix-for-aluminium-metal-matrix-composites-joined-by-friction-stir-welding/
+
+  [15] Temperature based spindle speed controller during friction stir welding of aluminium metal matrix composites
+      Citation  : Rahul SG, Sharmila A., Temperature based spindle speed controller during friction stir welding of aluminium metal matrix composites, World Journal of Engineering, Emerald, 2019, https://doi.org/10.1108/wje-11-2018-0402
+      Publisher : Emerald
+      URL       : https://www.amrita.edu/publication/temperature-based-spindle-speed-controller-during-friction-stir-welding-of-aluminium-metal-matrix-composites/
+
+  [16] Fundamentals and review on material science, control theory and parametric inter-dependencies during friction stir welding of aluminium metal matrix composites
+      Citation  : Rahul S.G., Sharmila A., Fundamentals and review on material science, control theory and parametric inter-dependencies during friction stir welding of aluminium metal matrix composites, World Journal of Engineering, Emerald, 2019, https://doi.org/10.1108/wje-03-2019-0093
+      Publisher : Emerald
+      URL       : https://www.amrita.edu/publication/fundamentals-and-review-on-material-science-control-theory-and-parametric-inter-dependencies-during-friction-stir-welding-of-aluminium-metal-matrix-composites/
+
+  [17] Dynamic control of welding current and welding time to investigate ultimate tensile strength of miab welded T11 tubes
+      Citation  : Dhivyasri, G., S. G. Rahul, P. Kavitha, S. Arungalai Vendan, KA Ramesh Kumar, Liang Gao, and Akhil Garg. “Dynamic control of welding current and welding time to investigate ultimate tensile strength of miab welded T11 tubes”, Journal of Manufacturing Processes, 32 (2018) pp 564-581
+      Publisher : Journal of Manufacturing Processes
+      URL       : https://www.amrita.edu/publication/dynamic-control-of-welding-current-and-welding-time-to-investigate-ultimate-tensile-strength-of-miab-welded-t11-tubes/
+
+  [18] Model reference adaptive controller for enhancing depth of penetration and bead width during Cold Metal Transfer joining process
+      Citation  : Rahul, S. G., G. Dhivyasri, P. Kavitha, S. Arungalai Vendan, KA Ramesh Kumar, Akhil Garg, and Liang Gao, “Model reference adaptive controller for enhancing depth of penetration and bead width during Cold Metal Transfer joining process”,  Robotics and Computer-Integrated Manufacturing, 53 (2018), 122-134
+      Publisher : Robotics and Computer-Integrated Manufacturing
+      URL       : https://www.amrita.edu/publication/model-reference-adaptive-controller-for-enhancing-depth-of-penetration-and-bead-width-during-cold-metal-transfer-joining-process/
+
+  [19] Genetic algorithm optimization of process parameters for magnetic pulse welded copper–stainless steel tubular joints
+      Citation  : S. G. Rahul and P. Kavitha, “Genetic algorithm optimization of process parameters for magnetic pulse welded copper–stainless steel tubular joints”, Journal of Computational and Theoretical Nanoscience, vol. 15, no. 8, pp. 2438–2443, 2018
+      Publisher : Journal of Computational and Theoretical Nanoscience
+      URL       : https://www.amrita.edu/publication/genetic-algorithm-optimization-of-process-parameters-for-magnetic-pulse-welded-copper-stainless-steel-tubular-joints/
+
+  [20] Adaptive Controller to Minimize Position Disturbances of Tool Pin While Joining Aluminium Metal Matrix Composites by Friction Stir Welding
+      Citation  : Rahul S G, Kavitha P, Adaptive Controller to Minimize Position Disturbances of Tool Pin While Joining Aluminium Metal Matrix Composites by Friction Stir Welding, International Journal of Mechanical Engineering and Technology 9(10), 2018, pp. 399–416.
+      Publisher : International Journal of Mechanical Engineering and Technology
+      URL       : https://www.amrita.edu/publication/adaptive-controller-to-minimize-position-disturbances-of-tool-pin-while-joining-aluminium-metal-matrix-composites-by-friction-stir-welding/
+
+  [21] Prediction of electricity load using artificial neural network for technology tower block of vit university
+      Citation  : Rahul, S.G., Kavitha, P. and Dhivyasri, G., Prediction of electricity load using artificial neural network for technology tower block of vit university. International Journal of Applied Engineering Research, 12, pp.7717-7723, 2017.
+      URL       : https://www.amrita.edu/publication/prediction-of-electricity-load-using-artificial-neural-network-for-technology-tower-block-of-vit-university/
+
+──────────────────────────────────────────────────────────────────────
+  TEXT BOOKS AUTHORED
+──────────────────────────────────────────────────────────────────────
+Patent
+Patent work is filed on the title “Smart Wearable Health Monitoring System” with an application number 202441021502 in the field of Wearable Devices, provided by the office of the Controller General of Patents, Designs and Trademarks.
+Patent Design registration work titled “Solar Powered Vendor Cart with Mist Spraying System” with a design number 360827-001, certified on 17/03/2022 by the Office of the Controller General of Patents, Designs and Trademarks, Government of India, under the category of Communication and Electronic System Design.
+
+
+──────────────────────────────────────────────────────────────────────
+  ACHIEVEMENTS & AWARDS
+──────────────────────────────────────────────────────────────────────
+Courses Taught
+Analog Electronics
+Control Systems
+Embedded System
+Sensors and Transducers
+IoT
+
+
+
+══════════════════════════════════════════════════════════════════════

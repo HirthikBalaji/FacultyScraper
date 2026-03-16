@@ -1,0 +1,92 @@
+══════════════════════════════════════════════════════════════════════
+  DR.J.UMAMAGESWARAN
+══════════════════════════════════════════════════════════════════════
+  Assistant Professor, Department of Computer Science Engineering, School of Computing, Chennai
+
+  Profile    : https://www.amrita.edu/faculty/umamageswaran/
+  Photo      : https://www.amrita.edu/wp-content/themes/amrita/images/avatar.jpg
+
+  Qualification     : B. Tech., M.Tech., Ph.D
+
+
+──────────────────────────────────────────────────────────────────────
+  BIOGRAPHY
+──────────────────────────────────────────────────────────────────────
+Bio Dr.J.Umamageswaran B.Tech., M.E, Ph.D., working as an Assistant Professor in the Department of Computer Science Engineering, at Amrita School of Computing, Amrita Vishwa Vidyapeetham. He completed his B.Tech degree in Information Technology in the year 2005 from VelTech Engineering College (Anna University), Chennai and M.E degree in Computer Science and Engineering in the year 2010 from Veltech Multitech Dr.RR Dr.SR Engineering College (Anna University), Chennai. He has obtained his Ph.D in Information and Communication Engineering from Anna University, Chennai, in the year 2023. He has 16 years of teaching experience under his belt, Dr. Umamageswaran’s expertise is undeniable. His academic journey boasts significant accolades, including a gold medal in his M.E. degree and the publication of 15, international journals, comprising 15 Scopus indexed and 2 SCI papers. Additionally, he has authored 3 book chapters for IGI Global and holds credit for 4 published patents, one of which has received a grant. Beyond academia, Dr. Umamageswaran’s impact extends into the realm of competitions and training programs. Noteworthy achievements include leading his team to victory in the Smart India Hackathon (SIH) in 2022, earning a substantial Rs 100,000 prize. He also completed an intensive 42-hour AIML training program organized by ISTE and BNY Mellon, obtaining a proficiency certificate. His dedication to continuous learning earned him an Elite certificate from NPTEL for the AI-KRR course, positioning him among the top ten candidates. Furthermore, Dr. Umamageswaran has shared his expertise through guest lectures at esteemed universities and institutions across India. His work focuses on machine learning and cloud computing, highlighting the significance of cloud-deployed applications.
+
+
+──────────────────────────────────────────────────────────────────────
+  QUALIFICATIONS
+──────────────────────────────────────────────────────────────────────
+Consultancy
+Farm Billing System, a mobile app developed for SaravanaRicemill, successfully secured funding of Rupees 50,000 between February 2023 and June 2023.
+
+
+──────────────────────────────────────────────────────────────────────
+  EXPERIENCE
+──────────────────────────────────────────────────────────────────────
+Invited Talks
+Delivered a lecture on Expert System in Faculty Development Programme on CS6659 Artificial Intelligence organized by RMK College of Engineering and Technology in association with Anna University, Chennai.
+Delivered a lecture on Artificial Intelligence Game Playing Algorithms, organized by Jeppiaar institute of Technology.
+Delivered a lecture on Artificial Uncertinity, organized by Sairam Engineering college.
+
+
+──────────────────────────────────────────────────────────────────────
+  JOURNAL ARTICLES  (9 total)
+──────────────────────────────────────────────────────────────────────
+
+  [1] Real-Time Event Detection and Predictive Analytics Using IoT and Deep Learning
+      Citation  : Ganesan Indumathi, Ponnuviji NP, Kumar, A Siva, Nithya, M, Jambulingam, Umamageswaran; Lalitha, SD , “Real-Time Event Detection and Predictive Analytics Using IoT and Deep Learning, Industry Applications of Thrust Manufacturing: Convergence with Real-Time Data and AI”, IGI Global, 2024.
+      URL       : https://www.amrita.edu/publication/real-time-event-detection-and-predictive-analytics-using-iot-and-deep-learning/
+
+  [2] 3D Localization in the Era of IIoT by Integrating Machine Learning With 3D Adaptive Stochastic Control Algorithm
+      Citation  : Kumar, Siva; Indra, G; Jambulingam, Umamageswaran; Ramyadevi, K; Kumar, Praveen; Kalpana, AV;  , 3D Localization in the Era of IIoT by Integrating Machine Learning With 3D Adaptive Stochastic Control Algorithm,Using Real-Time Data and AI for Thrust Manufacturing,IGI Global,2024.
+      URL       : https://www.amrita.edu/publication/3d-localization-in-the-era-of-iiot-by-integrating-machine-learning-with-3d-adaptive-stochastic-control-algorithm/
+
+  [3] Internet of things and cloud controlled remote health management system in telemedicine for healthcare facilities
+      Citation  : K.Balasubadra, V.Prasanna Srinivasan, J.Umamageswaran; , “Internet of things and cloud controlled remote health management system in telemedicine for healthcare facilities”,Cardiometry, Cardiometry,2023,26,609-613
+      Publisher : Cardiometry
+      URL       : https://www.amrita.edu/publication/internet-of-things-and-cloud-controlled-remote-health-management-system-in-telemedicine-for-healthcare-facilities/
+
+  [4] Intelligent Technique for Stress Level Management for IT Employees in the Work from Home Environment using IoT Technology
+      Citation  : J. Umamageswaran1*, K. Saravanan2, V. Prasanna Srinivasan2; , “Intelligent Technique for Stress Level Management for IT Employees in the Work from Home Environment using IoT Technology,” Cardiometry,Cardiometry,2023,,26,618-622
+      Publisher : Cardiometry
+      URL       : https://www.amrita.edu/publication/intelligent-technique-for-stress-level-management-for-it-employees-in-the-work-from-home-environment-using-iot-technology/
+
+  [5] IoT based Chronic Obstructive Pulmonary Lung Disease Patient Management System using Air Quality
+      Citation  : K. Balasubadra1*, J. Umamageswaran2, K. Saravanan1; , “IoT based Chronic Obstructive Pulmonary Lung Disease Patient Management System using Air Quality”, Cardiometry,Cardiometry,2023,,26,604
+      Publisher : Cardiometry
+      URL       : https://www.amrita.edu/publication/iot-based-chronic-obstructive-pulmonary-lung-disease-patient-management-system-using-air-quality/
+
+  [6] An Energy-Aware Agent-Based Resource Allocation Using Targeted Load Balancer for Improving Quality of Service in Cloud Environment
+      Citation  : Jambulingam, Umamageswaran; Balasubadra, K;  , “An Energy-Aware Agent-Based Resource Allocation Using Targeted Load Balancer for Improving Quality of Service in Cloud Environment”, Cybernetics and Systems, Taylor & Francis,2023,54,7,1111-1131
+      Publisher : Taylor & Francis
+      URL       : https://www.amrita.edu/publication/an-energy-aware-agent-based-resource-allocation-using-targeted-load-balancer-for-improving-quality-of-service-in-cloud-environment/
+
+  [7] A Unique Multi-Agent-Based Approach for Enhanced QoS Resource Allocation in Multi Cloud Environment while Maintaining Minimized Energy and Maximize Revenue
+      Citation  : Jambulingam, Umamageswaran; Balasubadra, K;  , “A Unique Multi-Agent-Based Approach for Enhanced QoS Resource Allocation in Multi Cloud Environment while Maintaining Minimized Energy and Maximize Revenue,” International Journal of Computers Communications & Control,,2022,17,2
+      Publisher : International Journal of Computers Communications & Control
+      URL       : https://www.amrita.edu/publication/a-unique-multi-agent-based-approach-for-enhanced-qos-resource-allocation-in-multi-cloud-environment-while-maintaining-minimized-energy-and-maximize-revenue/
+
+  [8] Resource Allocation using Multi-Agent Based Approaches in Polynimbus Cloud Strategy: A Survey
+      Citation  : Umamageswaran, J; Balasubadra, K;  , “Resource Allocation using Multi-Agent Based Approaches in Polynimbus Cloud Strategy: A Survey”, International Journal of Control and Automation,2019,12,6,371-389
+      URL       : https://www.amrita.edu/publication/resource-allocation-using-multi-agent-based-approaches-in-polynimbus-cloud-strategy-a-survey/
+
+  [9] Off Line Enabled GPS Tracking
+      Citation  : Sanjay, K; PR, Ram Ratheesh Rao; Kumar, Praveen; Umamageswaran, J;  , “Off Line Enabled GPS Tracking”,IIRJET,2016,2,1
+      Publisher : IIRJET
+      URL       : https://www.amrita.edu/publication/off-line-enabled-gps-tracking/
+
+──────────────────────────────────────────────────────────────────────
+  CONFERENCE PROCEEDINGS  (1 total)
+──────────────────────────────────────────────────────────────────────
+
+  [1] Chronic kidney disease prediction with feature selection and extraction using machine learning
+      Citation  : Umamageswaran, J; Elangovan, G; Kalpana, AV; Indumathi, G;  , “Chronic kidney disease prediction with feature selection and extraction using machine learning” AIP Conference Proceedings,AIP Publishing,2022,2519,1
+      Publisher : AIP Publishing
+      URL       : https://www.amrita.edu/publication/chronic-kidney-disease-prediction-with-feature-selection-and-extraction-using-machine-learning/
+
+
+
+
+══════════════════════════════════════════════════════════════════════

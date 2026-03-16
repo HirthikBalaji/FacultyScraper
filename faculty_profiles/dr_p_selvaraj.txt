@@ -1,0 +1,302 @@
+══════════════════════════════════════════════════════════════════════
+  DR. P. SELVARAJ
+══════════════════════════════════════════════════════════════════════
+  Assistant Professor (Sr. Gd.), Department of Science & Humanities (Mathematics), Amrita School of Engineering, Chennai
+
+  Email      : p_selvaraj@ch.amrita.edu
+  Profile    : https://www.amrita.edu/faculty/selvaraj/
+  Photo      : https://webfiles.amrita.edu/2024/08/selvaraj-asst-maths-chennai.png
+
+  Qualification     : BSc, MSc, Ph.D
+
+
+──────────────────────────────────────────────────────────────────────
+  BIOGRAPHY
+──────────────────────────────────────────────────────────────────────
+Bio Dr. P. Selvaraj currently serves as an Assistant Professor (Senior Grade) in the Department of Mathematics, Amrita School of Engineering, Amrita Vishwa Vidyapeetham, Chennai campus, India. Dr. P. Selvaraj completed his B.Sc. degree in Mathematics from Sree Saraswathi Thyagaraja College of Arts and Science, Pollachi (2009) and M.Sc. degree in Mathematics from the Department of Mathematics, Bharathiar university, Coimbatore (2011). He also passed the Tamil Nadu State Eligibility Test (SET) for Lectureship (2017). He received his Ph.D. in Mathematics from Department of Mathematics, Anna University, Chennai (2017). His research focuses on systems and control theory, anti-disturbance-based control scheme, autonomous vehicle, event-triggered communication-based control design. He has over 10 years of experience in research. He was a Junior Research Fellow (JRF) under the National Board for Higher Mathematics, India. He has published 48 research articles in highly reputed international journals with cumulative impact factor 191.8. Also, he has received 1205 citations for his publications in Scopus (As on 09-07-2024). He worked as post-doctoral researcher at Chungbuk National University, South Korea from 01.08.2017 to 26.06.2024. He is honored with Excellent Researcher Award for 2021 from Chungbuk National University, South Korea.
+
+
+──────────────────────────────────────────────────────────────────────
+  QUALIFICATIONS
+──────────────────────────────────────────────────────────────────────
+Academic Experience
+Post-Doctoral Researcher, Control Engineering Lab, Chungbuk National University, Cheongju, South Korea from August 01, 2017 to June 26, 2024.
+July 2024 –Present, Assistant Professor (Senior Grade), Department of Mathematics, Amrita Vishwa Vidyapeetham, Chennai Campus.
+
+
+──────────────────────────────────────────────────────────────────────
+  EXPERIENCE
+──────────────────────────────────────────────────────────────────────
+Membership
+Life member – Indian Society of Industrial & Applied Mathematics.
+
+
+──────────────────────────────────────────────────────────────────────
+  JOURNAL ARTICLES  (50 total)
+──────────────────────────────────────────────────────────────────────
+
+  [1] Design and experimentation of sampled-data controller in T-S fuzzy systems with input saturation through the use of linear switching methods
+      Citation  : YeongJae Kim , YongGwon Lee , SeungHoon Lee ,Palanisamy Selvaraj , Ramalingam Sakthivel , OhMin Kwon, Design and experimentation of sampled-data controller in T-S fuzzy systems with input saturation through the use of linear switching methods, AIMS Mathematics,2024.
+      URL       : https://www.amrita.edu/publication/design-and-experimentation-of-sampled-data-controller-in-t-s-fuzzy-systems-with-input-saturation-through-the-use-of-linear-switching-methods/
+
+  [2] Event-triggered control design with varying gains for polynomial fuzzy systems against DoS attacks
+      Citation  : P. Selvaraj, O.M. Kwon , S.H. Lee , R. Sakthivel, S.M. Lee, Event-triggered control design with varying gains for polynomial fuzzy systems against DoS attacks, Mathematics and Computers in Simulation, 2024.
+      Publisher : Elsevier
+      URL       : https://www.amrita.edu/publication/event-triggered-control-design-with-varying-gains-for-polynomial-fuzzy-systems-against-dos-attacks/
+
+  [3] Design and experimentation of sampled-data controller in TS fuzzy systems with input saturation through the use of linear switching methods
+      Citation  : Kim, Y.G. Lee, S.H. Lee, P. Selvaraj, R. Sakthivel, O.M. Kwon, Design and experimentation of sampled-data controller in TS fuzzy systems with input saturation through the use of linear switching methods, AIMS Mathematics 9 (1), (2024) 2389-2410. (IF: 2.2) ISSN No. 2473-6988.
+      URL       : https://www.amrita.edu/publication/design-and-experimentation-of-sampled-data-controller-in-ts-fuzzy-systems-with-input-saturation-through-the-use-of-linear-switching-methods/
+
+  [4] Event-triggered output feedback control design for polynomial fuzzy systems
+      Citation  : P. Selvaraj, O.M. Kwon, S.H. Lee, and R. Sakthivel, Event-triggered output feedback control design for polynomial fuzzy systems, Journal of the Franklin Institute, 361 (2), 1078-1092, Jan. 2024. (IF: 4.1) ISSN No. 0016-0032
+      Publisher : Elsevier
+      URL       : https://www.amrita.edu/publication/event-triggered-output-feedback-control-design-for-polynomial-fuzzy-systems/
+
+  [5] Disturbance rejections of polynomial fuzzy systems under equivalent-input-disturbance estimator approach
+      Citation  : P. Selvaraj, O.M. Kwon, S.H. Lee, and R. Sakthivel, Disturbance Rejections of Polynomial Fuzzy Systems Under Equivalent-Input-Disturbance Estimator Approach, 488, No. 109013, Jul. 2024. (IF: 3.9) ISSN No. 0165-0114.
+      Publisher : Elsevier
+      URL       : https://www.amrita.edu/publication/disturbance-rejections-of-polynomial-fuzzy-systems-under-equivalent-input-disturbance-estimator-approach/
+
+  [6] Event-triggered Position Scheduling Based Platooning Control Design for Automated Vehicles
+      Citation  : P. Selvaraj, R. Sakthivel, O.M. Kwon, and R. Sakthivel, Event-triggered position scheduling based platooning control design for autonomous vehicles, IEEE Transactions on Intelligent Vehicles, April 2024. DOI: 10.1109/TIV.2024.3391302
+      Publisher : IEEE
+      URL       : https://www.amrita.edu/publication/event-triggered-position-scheduling-based-platooning-control-design-for-automated-vehicles/
+
+  [7] Robust fault-tolerant control design for polynomial fuzzy systems
+      Citation  : P. Selvaraj, O.M. Kwon, S.H. Lee, and R. Sakthivel, Robust fault-tolerant control design for polynomial fuzzy systems, Fuzzy Sets and Systems, 464 (2023) No. 108406. (IF: 3.9) ISSN NO.  0165-0114
+      Publisher : Elsevier
+      URL       : https://www.amrita.edu/publication/robust-fault-tolerant-control-design-for-polynomial-fuzzy-systems/
+
+  [8] Robust memory control design for semi-Markovian jump systems with cyber attacks
+      Citation  : R. Sakthivel, P Selvaraj, O.M. Kwon, S.G. Choi, and R. Sakthivel, Robust memory control design for semi-Markovian jump systems with cyber-attacks, Electronic Research Archive 31 (12), (2023)7496-7510. (IF: 0.8) ISSN No. 2688-1594.
+      URL       : https://www.amrita.edu/publication/robust-memory-control-design-for-semi-markovian-jump-systems-with-cyber-attacks/
+
+  [9] Robust tracking control design for fractional-order interval type-2 fuzzy systems
+      Citation  : R. Kavikumar, R. Sakthivel, O.M. Kwon, and P. Selvaraj, Robust tracking control design for fractional-order interval type-2 fuzzy systems, Nonlinear Dynamics, 107, 3611-3628, Jan. 2022. (IF: 5.6) ISSN: 0924-090X
+      Publisher : Springer
+      URL       : https://www.amrita.edu/publication/robust-tracking-control-design-for-fractional-order-interval-type-2-fuzzy-systems/
+
+  [10] Disturbance rejections of interval type-2 fuzzy systems under event-triggered control scheme
+      Citation  : P. Selvaraj, O.M. Kwon, S.H. Lee, and R. Sakthivel, Disturbance rejections of interval type-2 fuzzy systems under event-triggered control scheme, Applied Mathematics and Computation, 431, 127323, Jun. 2022. (IF: 4.0)
+      Publisher : Elsevier
+      URL       : https://www.amrita.edu/publication/disturbance-rejections-of-interval-type-2-fuzzy-systems-under-event-triggered-control-scheme/
+
+  [11] Robust H∞ resilient event-triggered control design for T-S fuzzy systems, Discrete and Continuous Dynamical Systems
+      Citation  : R. Sakthivel, P. Selvaraj, Y.J. Kim, D.H. Lee, O.M. Kwon, and R. Sakthivel, Robust H∞ resilient event-triggered control design for T-S fuzzy systems, Discrete and Continuous Dynamical Systems – Series S, 15 (11), 3297-3312, Nov. 2022. (IF: 1.8) ISSN NO. 1937-1632
+      URL       : https://www.amrita.edu/publication/robust-h-resilient-event-triggered-control-design-for-t-s-fuzzy-systems-discrete-and-continuous-dynamical-systems/
+
+  [12] Disturbance rejections and synchronization of fractional-order fuzzy complex networks
+      Citation  : P. Selvaraj, O.M. Kwon, S.H. Lee, and R. Sakthivel, Disturbance rejections and synchronization of fractional-order fuzzy complex networks, Journal of the Franklin Institute, 359 (18), 10741-10764, Dec. 2022. (IF: 4.1) ISSN NO 0016-0032
+      Publisher : Elsevier
+      URL       : https://www.amrita.edu/publication/disturbance-rejections-and-synchronization-of-fractional-order-fuzzy-complex-networks/
+
+  [13] Observer-based synchronization of fractional-order Markovian jump multi-weighted complex dynamical networks subject to actuator faults
+      Citation  : R. Sakthivel, R. Sakthivel, O.M. Kwon, and P. Selvaraj, Observer-based synchronization of fractional-order Markovian jump multi-weighted complex dynamical networks subject to actuator faults, Journal of the Franklin Institute, 358 (9), 4602-4625, Jun. 2021. (IF: 4.1) ISSN: 0016-0032
+      Publisher : Elsevier
+      URL       : https://www.amrita.edu/publication/observer-based-synchronization-of-fractional-order-markovian-jump-multi-weighted-complex-dynamical-networks-subject-to-actuator-faults/
+
+  [14] Robust non-fragile memory feedback control for multi-weighted complex dynamical networks with randomly occurring gain fluctuations
+      Citation  : R. Sakthivel, R. Sakthivel, P. Selvaraj, F. Alzahrani, and S. Marshal Anthoni, Robust non-fragile memory feedback control for multi-weighted complex dynamical networks with randomly occurring gain fluctuations, International Journal of Systems Science, 52 (2), 2591-2616, Aug. 2021. (IF: 4.3) ISSN: 0020-7721
+      Publisher : Taylor \& Francis
+      URL       : https://www.amrita.edu/publication/robust-non-fragile-memory-feedback-control-for-multi-weighted-complex-dynamical-networks-with-randomly-occurring-gain-fluctuations/
+
+  [15] Disturbance rejection for singular semi-Markov jump neural networks with input saturation
+      Citation  : R. Sakthivel, R. Sakthivel, O.M. Kwon, and P. Selvaraj, Disturbance rejection for singular semi-Markov jump neural networks with input saturation, Applied Mathematics and Computation, 407, 126301, Oct. 2021. (1-17) (IF: 4.0) ISSN: 0096-3003
+      Publisher : Elsevier
+      URL       : https://www.amrita.edu/publication/disturbance-rejection-for-singular-semi-markov-jump-neural-networks-with-input-saturation/
+
+  [16] Equivalent-input-disturbance estimator-based event-triggered control design for master–slave neural networks
+      Citation  : P. Selvaraj, O.M. Kwon, S.H. Lee, and R. Sakthivel, Equivalent-input-disturbance estimator-based event-triggered control design for master–slave neural networks, Neural Networks, 143, 413-424, Nov. 2021. (IF: 7.8) ISSN: 0893-6080
+      Publisher : Elsevier
+      URL       : https://www.amrita.edu/publication/equivalent-input-disturbance-estimator-based-event-triggered-control-design-for-master-slave-neural-networks/
+
+  [17] Stabilization of time delay systems with saturations via PDE predictor boundary control design, Journal of the Franklin Institute
+      Citation  : P. Selvaraj, O.M. Kwon, S.H. Lee, and R. Sakthivel, Stabilization of time delay systems with saturations via PDE predictor boundary control design, Journal of the Franklin Institute, 358 (17), 8943-8968, Nov. 2021. (IF: 4.1) ISSN: 0016-0032
+      Publisher : Elsevier
+      URL       : https://www.amrita.edu/publication/stabilization-of-time-delay-systems-with-saturations-via-pde-predictor-boundary-control-design-journal-of-the-franklin-institute/
+
+  [18] Cluster synchronization of fractional-order complex networks via uncertainty and disturbance estimator-based modified repetitive control, Journal of the Franklin Institute
+      Citation  : P. Selvaraj, O.M. Kwon, S.H. Lee, and R. Sakthivel, Cluster synchronization of fractional-order complex networks via uncertainty and disturbance estimator-based modified repetitive control, Journal of the Franklin Institute, 358 (18), 9951-9974, Dec. 2021. (IF: 4.1) ISSN 0016-0032
+      Publisher : Elsevier
+      URL       : https://www.amrita.edu/publication/cluster-synchronization-of-fractional-order-complex-networks-via-uncertainty-and-disturbance-estimator-based-modified-repetitive-control-journal-of-the-franklin-institute/
+
+  [19] Modified Repetitive Control Design for Nonlinear Systems With Time Delay Based on T–S Fuzzy Model
+      Citation  : Rathinasamy Sakthivel, Palanisamy Selvaraj, Boomipalagan Kaviarasan, Modified Repetitive Control Design for Nonlinear Systems With Time Delay Based on T–S Fuzzy Model, IEEE Transactions on Systems, Man, and Cybernetics: Systems, 2020.
+      Publisher : IEEE
+      URL       : https://www.amrita.edu/publication/modified-repetitive-control-design-for-nonlinear-systems-with-time-delay-based-on-t-s-fuzzy-model/
+
+  [20] Synchronisation of stochastic T–S fuzzy multi-weighted complex dynamical networks with actuator fault and input saturation
+      Citation  : Rathinasamy Sakthivel, Ramalingam Sakthivel, Oh-Min Kwon, Palanisamy Selvaraj, Synchronisation of stochastic T–S fuzzy multi-weighted complex dynamical networks with actuator fault and input saturation, IET Control Theory and Applications, 2020.
+      URL       : https://www.amrita.edu/publication/synchronisation-of-stochastic-t-s-fuzzy-multi-weighted-complex-dynamical-networks-with-actuator-fault-and-input-saturation/
+
+  [21] Improved results on H∞ stability analysis of sampled-data systems via looped-functionals and zero equalities
+      Citation  : S.H. Lee, P. Selvaraj, M.J. Park, O.M. Kwon, Improved results on H∞ stability analysis of sampled-data systems via looped-functionals and zero equalities, Applied Mathematics and Computation, 373, 125003, May 2020. (1-14) (IF: 4.0) ISSN: 0096-3003
+      Publisher : Elsevier
+      URL       : https://www.amrita.edu/publication/improved-results-on-h-stability-analysis-of-sampled-data-systems-via-looped-functionals-and-zero-equalities/
+
+  [22] Uncertainty and disturbance rejections of complex dynamical networks via truncated predictive control
+      Citation  : P. Selvaraj, O.M. Kwon, S.H. Lee, and R. Sakthivel, Uncertainty and disturbance rejections of complex dynamical networks via truncated predictive control, Journal of the Franklin Institute, 357 (8), 4901-4921, May 2020. (IF: 4.1) ISSN: 0016-0032
+      Publisher : Elsevier
+      URL       : https://www.amrita.edu/publication/uncertainty-and-disturbance-rejections-of-complex-dynamical-networks-via-truncated-predictive-control/
+
+  [23] Synchronization of stochastic T–S fuzzy multi-weighted complex dynamical networks with actuator fault and input saturation, IET Control Theory & Applications
+      Citation  : R. Sakthivel, R. Sakthivel, O.M. Kwon, and P. Selvaraj, Synchronization of stochastic T–S fuzzy multi-weighted complex dynamical networks with actuator fault and input saturation, IET Control Theory & Applications, 14 (14), 1957-1967, Sep. 2020. (IF: 2.6) ISSN: 1751-8644
+      Publisher : Wiley Online Library
+      URL       : https://www.amrita.edu/publication/synchronization-of-stochastic-t-s-fuzzy-multi-weighted-complex-dynamical-networks-with-actuator-fault-and-input-saturation-iet-control-theory-applications/
+
+  [24] Non-fragile sampled-data guaranteed cost control for bio-economic fuzzy singular Markovian jump systems
+      Citation  : R. Sakthivel, K. Raajananthini, C. Wang, P. Selvaraj, and S. Marshal Anthoni, Non-fragile sampled-data guaranteed cost control for bio-economic fuzzy singular Markovian jump systems, IET Control Theory & Applications, 13 (2), 279-287, Jan. 2019. (IF: 2.6) ISSN: 1751-8644
+      Publisher : Wiley Online Library
+      URL       : https://www.amrita.edu/publication/non-fragile-sampled-data-guaranteed-cost-control-for-bio-economic-fuzzy-singular-markovian-jump-systems/
+
+  [25] EID-based sliding mode investment policy design for fuzzy stochastic jump financial systems
+      Citation  : R. Sakthivel, B. Kaviarasan, P. Selvaraj, H.R. Karimi, EID-based sliding mode investment policy design for fuzzy stochastic jump financial systems, Nonlinear Analysis- Hybrid Systems, 31, 100-108, Feb. 2019. (IF: 4.2) ISSN: 1751-570X
+      Publisher : Elsevier
+      URL       : https://www.amrita.edu/publication/eid-based-sliding-mode-investment-policy-design-for-fuzzy-stochastic-jump-financial-systems/
+
+  [26] Disturbance and uncertainty rejection performance for fractional-order complex dynamical networks
+      Citation  : P. Selvaraj, O.M. Kwon, R. Sakthivel, Disturbance and uncertainty rejection performance for fractional-order complex dynamical networks, Neural Networks, 112, 73-84, Apr. 2019. (IF: 7.8) ISSN: 0893-6080.
+      Publisher : Elsevier
+      URL       : https://www.amrita.edu/publication/disturbance-and-uncertainty-rejection-performance-for-fractional-order-complex-dynamical-networks/
+
+  [27] Improved synchronization criteria for chaotic neural networks with sampled-data control subject to actuator saturation
+      Citation  : S.H. Lee, M.J. Park, O.M. Kwon, and P. Selvaraj, Improved Synchronization Criteria for Chaotic Neural Networks with Sampled-data Control Subject to Actuator Saturation, International Journal of Control Automation and Systems, 17, 2430-2440, Sep. 2019. (IF: 3.2) ISSN: 1598-6446.
+      Publisher : Springer
+      URL       : https://www.amrita.edu/publication/improved-synchronization-criteria-for-chaotic-neural-networks-with-sampled-data-control-subject-to-actuator-saturation/
+
+  [28] Observer-based robust synchronization of fractional-order multi-weighted complex dynamical networks
+      Citation  : R. Sakthivel, R. Sakthivel, O.M. Kwon, P. Selvaraj, and S. Marshal Anthoni, Observer-based robust synchronization of fractional-order multi-weighted complex dynamical networks, Nonlinear Dynamics, 98, 1231-1246, Oct. 2019(IF: 5.6) ISSN: 0924-090X.
+      Publisher : Springer
+      URL       : https://www.amrita.edu/publication/observer-based-robust-synchronization-of-fractional-order-multi-weighted-complex-dynamical-networks/
+
+  [29] Synchronization of complex dynamical networks with random coupling delay and actuator faults
+      Citation  : R. Sakthivel, R. Sakthivel, F. Alzahrani, P. Selvaraj, and S. Marshal Anthoni, Synchronization of complex dynamical networks with random coupling delay and actuator faults, ISA Transactions, 94, 57-69, Nov. 2019. (IF: 7.3) ISSN: 0019-0578
+      Publisher : Elsevier
+      URL       : https://www.amrita.edu/publication/synchronization-of-complex-dynamical-networks-with-random-coupling-delay-and-actuator-faults/
+
+  [30] Observer-based tracking control for switched stochastic systems based on a hybrid 2-D model
+      Citation  : R. Sakthivel, H.R. Karimi, K. Raajananthini, P. Selvaraj, Y. Ren, Observer-based tracking control for switched stochastic systems based on a hybrid 2-D model, International Journal of Robust and Nonlinear Control, 28, 478-491, Jan. 2018. (IF: 3.9) ISSN: 1049-8923
+      Publisher : Wiley Online Library
+      URL       : https://www.amrita.edu/publication/observer-based-tracking-control-for-switched-stochastic-systems-based-on-a-hybrid-2-d-model/
+
+  [31] State estimation and dissipative-based control design for vehicle lateral dynamics with probabilistic faults
+      Citation  : R. Sakthivel, S. Mohanapriya, C.K. Ahn, P. Selvaraj, State estimation and dissipative-based control design for vehicle lateral dynamics with probabilistic faults, IEEE Transactions on Industrial Electronics, 65 (9), 7193-7201, Sep. 2018. (IF: 7.7) ISSN: 0278-0046.
+      Publisher : IEEE
+      URL       : https://www.amrita.edu/publication/state-estimation-and-dissipative-based-control-design-for-vehicle-lateral-dynamics-with-probabilistic-faults/
+
+  [32] Finite-time synchronization of stochastic coupled neural networks subject to Markovian switching and input saturation
+      Citation  : P. Selvaraj, R. Sakthivel, O.M. Kwon, Finite-time synchronization of stochastic coupled neural networks subject to Markovian switching and input saturation, Neural Networks, 105, 154-165, Sep. 2018. (IF: 7.8) ISSN: 0893-6080
+      Publisher : Elsevier
+      URL       : https://www.amrita.edu/publication/finite-time-synchronization-of-stochastic-coupled-neural-networks-subject-to-markovian-switching-and-input-saturation/
+
+  [33] Fuzzy sliding mode control design of Markovian jump systems with time-varying delay
+      Citation  : R. Sakthivel, R. Sakthivel, V. Nithya, P. Selvaraj, O.M. Kwon, Fuzzy sliding mode control design of Markovian jump systems with time-varying delay, Journal of the Franklin Institute, 355 (14), 6353-6370, Sep. 2018. (IF: 4.1) ISSN: 0016-0032.
+      Publisher : Elsevier
+      URL       : https://www.amrita.edu/publication/fuzzy-sliding-mode-control-design-of-markovian-jump-systems-with-time-varying-delay/
+
+  [34] Design and analysis for uncertain repetitive control systems with unknown disturbances
+      Citation  : R. Sakthivel, K. Raajananthini, P. Selvaraj, Y. Ren, Design and analysis for uncertain repetitive control systems with unknown disturbances, Journal of Dynamic Systems, Measurement and Control, 140 (12), 121007, Dec. 2018. (1-10) (IF: 1.7) ISSN: 0022-0434
+      Publisher : American Society of Mechanical Engineers
+      URL       : https://www.amrita.edu/publication/design-and-analysis-for-uncertain-repetitive-control-systems-with-unknown-disturbances/
+
+  [35] Synchronization of fractional-order complex dynamical network with random coupling delay, actuator faults and saturation
+      Citation  : P. Selvaraj, R. Sakthivel, O.M. Kwon, Synchronization of fractional-order complex dynamical network with random coupling delay, actuator faults and saturation, Nonlinear Dynamics, 94, 3101-3116, Dec. 2018. (IF: 5.6) ISSN: 0924-090X
+      Publisher : Springer
+      URL       : https://www.amrita.edu/publication/synchronization-of-fractional-order-complex-dynamical-network-with-random-coupling-delay-actuator-faults-and-saturation/
+
+  [36] Observer-based synchronization of complex dynamical networks under actuator saturation and probabilistic faults
+      Citation  : P. Selvaraj, R. Sakthivel, C.K. Ahn, Observer-based synchronization of complex dynamical networks under actuator saturation and probabilistic faults, IEEE Transactions on Systems Man and Cybernetics-Systems, 49 (7), 1516-1526, July 2019. (IF: 8.7) 2168-2216.
+      Publisher : IEEE
+      URL       : https://www.amrita.edu/publication/observer-based-synchronization-of-complex-dynamical-networks-under-actuator-saturation-and-probabilistic-faults/
+
+  [37] Vibration control of structural systems via robust non-fragile sampled-data control scheme
+      Citation  : R. Sakthivel, D. Aravindh,  P. Selvaraj, S. Vimal Kumar, S. Marshal Anthoni, Vibration control of structural systems via robust non-fragile sampled-data control scheme, Journal of the Franklin Institute, 2017
+      Publisher : Elsevier
+      URL       : https://www.amrita.edu/publication/vibration-control-of-structural-systems-via-robust-non-fragile-sampled-data-control-scheme/
+
+  [38] Fault-tolerant SMC for Takagi–Sugeno fuzzy systems with time-varying delay and actuator saturation
+      Citation  : Palanisamy Selvaraj, Boomipalagan Kaviarasan, Rathinasamy Sakthivel, Hamid Reza Karimi, Fault-tolerant SMC for Takagi–Sugeno fuzzy systems with time-varying delay and actuator saturation, IET Control Theory and Applications, 2017
+      URL       : https://www.amrita.edu/publication/fault-tolerant-smc-for-takagi-sugeno-fuzzy-systems-with-time-varying-delay-and-actuator-saturation/
+
+  [39] Adaptive reliable output tracking of networked control systems against actuator faults
+      Citation  : R. Sakthivel, P. Selvaraj, Yongdo Lim, H.R. Karimi, Adaptive reliable output tracking of networked control systems against actuator faults, Journal of the Franklin Institute, 2017
+      Publisher : Elsevier
+      URL       : https://www.amrita.edu/publication/adaptive-reliable-output-tracking-of-networked-control-systems-against-actuator-faults/
+
+  [40] A Robust Repetitive-Control Design for a Class of Uncertain Stochastic Dynamical Systems
+      Citation  : Sakthivel, Rathinasamy, Saminathan Mohanapriya, Hamid Reza Karimi, and Palanisamy Selvaraj. "A robust repetitive-control design for a class of uncertain stochastic dynamical systems." IEEE Transactions on Circuits and Systems II: Express Briefs 64, no. 4 (2016): 427-431.
+      Publisher : IEEE
+      URL       : https://www.amrita.edu/publication/a-robust-repetitive-control-design-for-a-class-of-uncertain-stochastic-dynamical-systems/
+
+  [41] EID estimator-based modified repetitive control for singular systems with time-varying delay
+      Citation  : R. Sakthivel, S. Mohanapriya, P. Selvaraj, H. R. Karimi, S. Marshal Anthoni, EID estimator-based modified repetitive control for singular systems with time-varying delay, Nonlinear Dynamics, 2017.
+      URL       : https://www.amrita.edu/publication/eid-estimator-based-modified-repetitive-control-for-singular-systems-with-time-varying-delay/
+
+  [42] Observer-based state tracking control of uncertain stochastic systems via repetitive controller
+      Citation  : R. Sakthivel, L. Susana Ramya, P. Selvaraj, Observer-based state tracking control of uncertain stochastic systems via repetitive controller, International Journal of Systems Science, 48 (11), 2272-2281, Aug. 2017. (IF: 4.3) ISSN: 0020-7721.
+      Publisher : Taylor & Francis
+      URL       : https://www.amrita.edu/publication/observer-based-state-tracking-control-of-uncertain-stochastic-systems-via-repetitive-controller/
+
+  [43] Disturbance rejection of interval type-2 fuzzy systems based on equivalence-input-disturbance approach
+      Citation  : P. Selvaraj, R. Sakthivel, O.M. Kwon, M. Muslim, Disturbance rejection of interval type-2 fuzzy systems based on equivalence-input-disturbance approach, Journal of Dynamic Systems, Measurement and Control, 139 (10), 101006, Oct. 2017. 1-9 (IF: 1.7) ISSN: 0022-0434
+      Publisher : American Society of Mechanical Engineers
+      URL       : https://www.amrita.edu/publication/disturbance-rejection-of-interval-type-2-fuzzy-systems-based-on-equivalence-input-disturbance-approach/
+
+  [44] Delay-dependent fault-tolerant controller for time-delay systems with randomly occurring uncertainties
+      Citation  : R. Sakthivel, R. Sakthivel, P. Selvaraj, H.R. Karimi, Delay-dependent fault-tolerant controller for time-delay systems with randomly occurring uncertainties, International Journal of Robust and Nonlinear Control, 27, 5044-5060, Dec. 2017. (IF: 3.9) ISSN: 1049-8923
+      Publisher : Wiley Online Library
+      URL       : https://www.amrita.edu/publication/delay-dependent-fault-tolerant-controller-for-time-delay-systems-with-randomly-occurring-uncertainties/
+
+  [45] Dissipative sampled-data control of uncertain nonlinear systems with time-varying delays
+      Citation  : P. Selvaraj, R. Sakthivel, S. Marshal Anthoni, M. Rathika, Mo Yong-Cheol, Dissipative sampled-data control of uncertain nonlinear systems with time-varying delays, Complexity, 2016, 21(6), pp. 142–154
+      URL       : https://www.amrita.edu/publication/dissipative-sampled-data-control-of-uncertain-nonlinear-systems-with-time-varying-delays/
+
+  [46] Reliable Dissipative Sampled-Data Control for Uncertain Systems With Nonlinear Fault Input
+      Citation  : R. Sakthivel, S. Vimal Kumar, D. Aravindh, P. Selvaraj, Reliable Dissipative Sampled-Data Control for Uncertain Systems With Nonlinear Fault Input, Journal of Computational and Nonlinear Dynamics, 2016, 11(4), 041008.
+      URL       : https://www.amrita.edu/publication/reliable-dissipative-sampled-data-control-for-uncertain-systems-with-nonlinear-fault-input/
+
+  [47] Equivalent-input-disturbance-based repetitive tracking control for Takagi–Sugeno fuzzy systems with saturating actuator
+      Citation  : Palanisamy Selvaraj, Rathinasamy Sakthivel, Hamid Reza Karimi, Equivalent-input-disturbance-based repetitive tracking control for Takagi–Sugeno fuzzy systems with saturating actuator, IET Control Theory and Applications, 2016, 10(15), pp. 1916–1927
+      URL       : https://www.amrita.edu/publication/equivalent-input-disturbance-based-repetitive-tracking-control-for-takagi-sugeno-fuzzy-systems-with-saturating-actuator/
+
+  [48] Dissipative analysis for discrete-time systems via fault-tolerant control against actuator failures
+      Citation  : Thangavel Saravanakumar, Rathinasamy Sakthivel, Palanisamy Selvaraj, Selvaraj Marshal Anthoni, Dissipative analysis for discrete-time systems via fault-tolerant control against actuator failures, Complexity, 2016, 21, pp. 579–592
+      URL       : https://www.amrita.edu/publication/dissipative-analysis-for-discrete-time-systems-via-fault-tolerant-control-against-actuator-failures/
+
+  [49] Robust reliable dissipative control of nonlinear networked control systems
+      Citation  : Murugesan Sathishkumar, Rathinasamy Sakthivel, Palanisamy Selvaraj, Selvaraj Marshal anthoni, Robust reliable dissipative control of nonlinear networked control systems, Complexity, 2016, 21, pp. 427–437.
+      URL       : https://www.amrita.edu/publication/robust-reliable-dissipative-control-of-nonlinear-networked-control-systems/
+
+  [50] Robust fault-tolerant H∞ control for offshore steel jacket platforms via sampled-data approach
+      Citation  : R. Sakthivel, P. Selvaraj,K. Mathiyalagan, Ju H. Park, Robust fault-tolerant H∞ control for offshore steel jacket platforms via sampled-data approach, Journal of the Franklin Institute, 2015
+      Publisher : Elsevier
+      URL       : https://www.amrita.edu/publication/robust-fault-tolerant-h-control-for-offshore-steel-jacket-platforms-via-sampled-data-approach/
+
+──────────────────────────────────────────────────────────────────────
+  CONFERENCE PROCEEDINGS  (4 total)
+──────────────────────────────────────────────────────────────────────
+
+  [1] UDE-Based Non-Fragile Control Design for Interval Type-2 Fuzzy Systems
+      Citation  : Palanisamy Selvaraj, Seung-Hoon Lee, Oh-Min Kwon, UDE-Based Non-Fragile Control Design for Interval Type-2 Fuzzy Systems, 2023 23rd International Conference on Control, Automation and Systems (ICCAS), 2023.
+      Publisher : IEEE
+      URL       : https://www.amrita.edu/publication/ude-based-non-fragile-control-design-for-interval-type-2-fuzzy-systems/
+
+  [2] Equivalent-Input-Disturbance-Estimator-based Control Design for Polynomial Fuzzy Systems
+      Citation  : Palanisamy Selvaraj, Oh-Min Kwon, Equivalent-Input-Disturbance-Estimator-based Control Design for Polynomial Fuzzy Systems, 2022 22nd International Conference on Control, Automation and Systems (ICCAS), 2022
+      Publisher : IEEE
+      URL       : https://www.amrita.edu/publication/equivalent-input-disturbance-estimator-based-control-design-for-polynomial-fuzzy-systems/
+
+  [3] Particle Swarm optimization Based Reliable Control Algorithm for Fuzzy Systems
+      Citation  : L. Ponnarasi, P.B. Pankajavalli, R. Sakthivel, P. Selvaraj, Particle Swarm optimization Based Reliable Control Algorithm for Fuzzy Systems, 2022 22nd International Conference on Control, Automation and Systems (ICCAS), 2022.
+      Publisher : IEEE
+      URL       : https://www.amrita.edu/publication/particle-swarm-optimization-based-reliable-control-algorithm-for-fuzzy-systems/
+
+  [4] Uncertainty and disturbance estimator-based tracking control for fuzzy systems
+      Citation  : Selvaraj Palanisamy,  Kaviarasan Boomipalagan, Lee Seung-Hoon, Kwon Oh-Min, Uncertainty and disturbance estimator-based tracking control for fuzzy systems, International Conference on Control, Automation and Systems, 2018.
+      URL       : https://www.amrita.edu/publication/uncertainty-and-disturbance-estimator-based-tracking-control-for-fuzzy-systems/
+
+
+
+
+══════════════════════════════════════════════════════════════════════

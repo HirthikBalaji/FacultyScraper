@@ -1,0 +1,196 @@
+══════════════════════════════════════════════════════════════════════
+  DR. MUTHAIAH U
+══════════════════════════════════════════════════════════════════════
+  Assistant Professor (Sl. Gd.), Department of Computer Science and Engineering, School of Computing, Chennai
+
+  Email      : u_muthaiah@ch.amrita.edu
+  Profile    : https://www.amrita.edu/faculty/u-muthaiah/
+  Photo      : https://webfiles.amrita.edu/2024/11/dr-muthaiah-u-amrita-vishwa-vidyapeetham-chennai-campus-faculty.jpg
+
+  Qualification     : B. Tech., M.E, Ph.D
+  Research Interests: Optimization feature selection algorithms, Deep learning techniques, Computer vision applications, Disease prediction models, Wireless Sensor Networks, Internet of Things (IoT).
+
+
+──────────────────────────────────────────────────────────────────────
+  BIOGRAPHY
+──────────────────────────────────────────────────────────────────────
+Bio Dr. Muthaiah U, who earned his PhD in Information and Communication Engineering from Anna University, serves as an Assistant Professor – Selection Grade in the Department of Computer Science and Engineering at Amrita School of Computing, Amrita Vishwa Vidyapeetham, Chennai Campus. His research interests span various domains including Machine Learning, Deep Learning, Computer Vision, Disease Predictions, Wireless Sensor Networks, IoT, Cloud Computing, AI, and Data Analytics. He possesses 17 years of teaching experience, which includes a significant tenure as a Corporate Relationships Officer, during which he adeptly aligned educational practices with industry demands, benefiting numerous students. Research publications appearing in prestigious journals, accumulating 202 citations and reaching an h-index of 5, also assumes editorial roles in esteemed journals such as the Journal of Supercomputing and IEEE Latin America Transactions further solidifying his standing in the academic community. He remains actively engaged in professional societies like IEEE, ISTE, and CSI.
+
+
+──────────────────────────────────────────────────────────────────────
+  QUALIFICATIONS
+──────────────────────────────────────────────────────────────────────
+Education
+Degree
+Specialization
+Year of Graduation
+Institution
+Ph. D.
+Information and Communication Engineering
+2023
+Anna University, Chennai
+M. E.
+Computer and Communication
+2012
+Anna University, Trichy
+B. Tech.
+Information Technology
+2005
+Mepco Schlenk Engg. College
+
+
+──────────────────────────────────────────────────────────────────────
+  EXPERIENCE
+──────────────────────────────────────────────────────────────────────
+Experience
+Organization
+Designation
+Sri Shanmugha College of Engineering and Technology,
+Salem, Tamil Nadu, India. (Novembwe 2012- January 2022)
+Assistant Professor/CSE
+M.V. Jayaraman College of Engineering, Bangalore, Karnataka, India. (September 2007 – September 2012)
+Assistant Professor/CSE
+Sri Sowdambika Engineering College, Aruppukkotai, Tamil Nadu, India. (January 2006 – June 2007)
+Lecturer/IT
+
+
+──────────────────────────────────────────────────────────────────────
+  JOURNAL ARTICLES  (13 total)
+──────────────────────────────────────────────────────────────────────
+
+  [1] CTLA: Compressed Table Look up Algorithm for Open Flow Switch
+      Citation  : Sonai, V., Bharathi, I., Uchimucthu, M., Sountharrajan, S., & Bavirisetti, D. P., CTLA: Compressed Table Look up Algorithm for Open Flow Switch, IEEE Open Journal of the Computer Society, 2024.
+      Publisher : IEEE
+      URL       : https://www.amrita.edu/publication/ctla-compressed-table-look-up-algorithm-for-open-flow-switch/
+
+  [2] Mango Pest Detection Using Entropy-ELM with Whale Optimization Algorithm
+      Citation  : U. Muthaiah, S. Chitra, Mango Pest Detection Using Entropy-ELM with Whale Optimization Algorithm, Journal of Intelligent Automation & Soft Computing, ISSN:1079-8587, vol. 35, no. 3, pp. 3447-3458
+      URL       : https://www.amrita.edu/publication/mango-pest-detection-using-entropy-elm-with-whale-optimization-algorithm/
+
+  [3] Application of Different Feature Selection and Machine Learning Techniques in Web page Classification
+      Citation  : U. Muthaiah, "Application of Different Feature Selection and Machine Learning Techniques in Web page Classification” AIP Conference Proceedings, 2021, vol. 2405, pp. 1-4, ISSN: 0094-243X
+      Publisher : AIP Conference Proceedings
+      URL       : https://www.amrita.edu/publication/application-of-different-feature-selection-and-machine-learning-techniques-in-web-page-classification/
+
+  [4] Research of Novel Web Page Classifiers and Feature Selection Methods
+      Citation  : S. Markkandeyan, P.Kalyanasundaram, U.Muthaiah, “Research of Novel Web Page Classifiers and Feature Selection Methods” International Journal of Innovative Technology and Exploring Engineering (IJITEE)- Blue Eyes Intelligence Engineering & Sciences Publication, (Scopus), ISSN: 2278-3075, Volume-8, Issue-11S, September 2019
+      Publisher : Research of Novel Web Page Classifiers and Feature Selection Methods
+      URL       : https://www.amrita.edu/publication/research-of-novel-web-page-classifiers-and-feature-selection-methods/
+
+  [5] Classification Models and Hybrid Feature Selection Method to Improve Crop Performance
+      Citation  : U.Muthaiah, S.Markkandeyan, Y.Seetha, “Classification Models and Hybrid Feature Selection Method to Improve Crop Performance” International Journal of Innovative Technology and Exploring Engineering (IJITEE)- Blue Eyes Intelligence Engineering & Sciences Publication(Scopus), Volume-8, Issue-11S2, 2019
+      Publisher : International Journal of Innovative Technology and Exploring Engineering (IJITEE)- Blue Eyes Intelligence Engineering & Sciences Publication(Scopus)
+      URL       : https://www.amrita.edu/publication/classification-models-and-hybrid-feature-selection-method-to-improve-crop-performance/
+
+  [6] Predictive analytics tiling methodology based data mining on Farming crops in Tamilnadu
+      Citation  : Muthaiah U, Dr. S. Chitra, “Predictive analytics tiling methodology based data mining on Farming crops in Tamilnadu”, International Journal of Science and Research, 17(2): 89-92, 2018
+      Publisher : International Journal of Science and Research
+      URL       : https://www.amrita.edu/publication/predictive-analytics-tiling-methodology-based-data-mining-on-farming-crops-in-tamilnadu/
+
+  [7] Predicting yield of the crop using machine learning algorithm
+      Citation  : U. Muthaiah, "Predicting yield of the crop using machine learning algorithm", International journal of engineering sciences & research Technology(IJESRT), 5.164,UGC Approved (2018)
+      Publisher : International journal of engineering sciences & research Technology(IJESRT)
+      URL       : https://www.amrita.edu/publication/predicting-yield-of-the-crop-using-machine-learning-algorithm/
+
+  [8] Data Driven Service Innovation in Bigdata using Mobile Computing Research
+      Citation  : U. Muthaiah, “Data Driven Service Innovation in Bigdata using Mobile Computing Research”, International Journal of Research in advanced Technology-IJORT 2017
+      Publisher : International Journal of Research in advanced Technology-IJORT
+      URL       : https://www.amrita.edu/publication/data-driven-service-innovation-in-bigdata-using-mobile-computing-research/
+
+  [9] Dynamic Bin Packing for Resource Allocation in the Cloud Data Center
+      Citation  : U. Muthaiah, "Dynamic Bin Packing for Resource Allocation in the Cloud Data Center”, International Journal of Research in Advanced Technology - IJORAT  (2016)
+      Publisher : International Journal of Research in Advanced Technology - IJORAT
+      URL       : https://www.amrita.edu/publication/dynamic-bin-packing-for-resource-allocation-in-the-cloud-data-center/
+
+  [10] Energy Efficient Mobile Sink path Selection Using a Cluster based approach in WSNs
+      Citation  : L.Brindha, U. Muthaiah,"Energy Efficient Mobile Sink path Selection Using a Cluster based approach in WSNs", Internal Journal of Innovative Research  in Computer  and Communication Engineering(IJIRCCE), Vol. 3, Issue 3, March 2015
+      Publisher : Internal Journal of Innovative Research  in Computer  and Communication Engineering(IJIRCCE).
+      URL       : https://www.amrita.edu/publication/energy-efficient-mobile-sink-path-selection-using-a-cluster-based-approach-in-wsns/
+
+  [11] Efficient Duplication with security using Jenkins and Recovery
+      Citation  : U. Muthaiah, "Efficient Duplication with security using Jenkins and Recovery", Internal Journal of Innovative Research  in Computer  and Communication, ICI World Journals. (2015)
+      Publisher : Internal Journal of Innovative Research  in Computer  and Communication, ICI World Journals.
+      URL       : https://www.amrita.edu/publication/efficient-duplication-with-security-using-jenkins-and-recovery/
+
+  [12] Utility based consolidation of cloud servers using Memory Harnessing
+      Citation  : U. Muthaiah, "Utility based consolidation of cloud servers using Memory Harnessing", International Journal of Innovative Research in Science, Engineering , IEEE digital Library. (2014)
+      Publisher : International Journal of Innovative Research in Science, Engineering , IEEE digital Library.
+      URL       : https://www.amrita.edu/publication/utility-based-consolidation-of-cloud-servers-using-memory-harnessing/
+
+  [13] Anonymity Set Location Privacy Scheme in Manet
+      Citation  : T. Sathish, U. Muthaiah, "Anonymity Set Location Privacy Scheme in Manet", International journal of Engineering Sciences and Research Technology(IJESRT, 5.164,UGC Approved. (2014)
+      Publisher : International journal of Engineering Sciences and Research Technology
+      URL       : https://www.amrita.edu/publication/anonymity-set-location-privacy-scheme-in-manet/
+
+──────────────────────────────────────────────────────────────────────
+  CONFERENCE PROCEEDINGS  (4 total)
+──────────────────────────────────────────────────────────────────────
+
+  [1] Automatic feature selection and classification for Apple Disease Prediction using CNN
+      Citation  : Muthaiah U,Ramanathan, Automatic feature selection and classification for Apple Disease Prediction using CNN, International Conference on Emerging Systems and Intelligent Computing (ESIC), IEEE, 2024.
+      Publisher : IEEE
+      URL       : https://www.amrita.edu/publication/automatic-feature-selection-and-classification-for-apple-disease-prediction-using-cnn/
+
+  [2] SAHA: An SDN Enabled Fog Architecture for Healthcare Applications
+      Citation  : Joy Lal Sarkar,Sheng-Lung Peng,Subhrajyoti Deb,Muthaiah U,Ayan Mondal,Gaddam Venu Gopal, SAHA: An SDN Enabled Fog Architecture for Healthcare Applications,Proceedings of the 25th International Conference on Distributed Computing and Networking,2024.
+      Publisher : ACM
+      URL       : https://www.amrita.edu/publication/saha-an-sdn-enabled-fog-architecture-for-healthcare-applications/
+
+  [3] A Novel Elliptic Curve-Based Color Image Cryptosystem Using Transcendental Number
+      Citation  : Kumar, M. R., Prasath, G., Mani, R., Muthaiah, U.,Govindan, V., A Novel Elliptic Curve-Based Color Image Cryptosystem Using Transcendental Number, 2023 Global Conference on Information Technologies and Communications (GCITC) (pp. 1-7). IEEE.
+      Publisher : IEEE
+      URL       : https://www.amrita.edu/publication/a-novel-elliptic-curve-based-color-image-cryptosystem-using-transcendental-number/
+
+  [4] Real-Time Basketball Scoring and Player Performance Tracking System Utilizing AI-Powered Court Vision Technology
+      Citation  : Muthaiah, U., Sonai, V., Kumar, M. R., Kumar, S.,  Real-Time Basketball Scoring and Player Performance Tracking System Utilizing AI-Powered Court Vision Technology, 2023 Seventh International Conference on Image Information Processing (ICIIP) (pp. 564-569). IEEE.
+      Publisher : IEEE
+      URL       : https://www.amrita.edu/publication/real-time-basketball-scoring-and-player-performance-tracking-system-utilizing-ai-powered-court-vision-technology/
+
+──────────────────────────────────────────────────────────────────────
+  TEXT BOOKS AUTHORED
+──────────────────────────────────────────────────────────────────────
+Certifications
+E-Box Online Certification Course completed on “Python Basics for Beginners: Learn Python Fundamentals by Coding”
+NPTEL – DATA ANALYTICS – Course Completed
+Machine Learning – Python course completed in Udem
+
+
+──────────────────────────────────────────────────────────────────────
+  ACHIEVEMENTS & AWARDS
+──────────────────────────────────────────────────────────────────────
+Courses Taught
+Theory of Computation
+Data Analytics
+Human Computer interaction
+Object Oriented Analysis and Design
+Distributed Systems
+Multicore Architecture and Programming
+Computer Architecture
+Advanced Computer Architecture
+Computer Concepts and C Programming
+Object oriented concepts and Programming
+Web Technologies
+Operating System
+Storage Area Management
+Computer Networks
+Design and Analysis of algorithm
+Data Mining
+Python Programming
+
+
+──────────────────────────────────────────────────────────────────────
+  CONFERENCES ORGANIZED
+──────────────────────────────────────────────────────────────────────
+Invited Talks
+Keynote Addresses/ Invited Talks/ Panel Memberships
+Delivered a talk in the seminar on Application development in Aakash tablet – Sri Shanmugha
+College of Engineering and Technology.
+Invited as a resource person for the workshop on Recent trends in Mobile Application using
+Android in Gemgates College for woman, Attur.
+DBMS guest lecture given in MPNMJ Engineering College
+Invited as a Chief Guest for Symposium event in JKKM college of Engineering
+Training conducted on PHP/MySQL in MPNMJ College of Engineering
+Invited for panel discussion on cloud computing by Ebox, Coimbatore
+
+
+══════════════════════════════════════════════════════════════════════

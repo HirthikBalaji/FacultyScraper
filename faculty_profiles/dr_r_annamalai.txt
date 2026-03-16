@@ -1,0 +1,226 @@
+══════════════════════════════════════════════════════════════════════
+  DR. R. ANNAMALAI
+══════════════════════════════════════════════════════════════════════
+  Assistant Professor (Sl.Gd), Department of Computer Science and Engineering, School of Computing, Chennai
+
+  Email      : r_annamalai@ch.amrita.edu
+  Profile    : https://www.amrita.edu/faculty/dr-r-annamalai/
+  Photo      : https://www.amrita.edu/wp-content/themes/amrita/images/avatar.jpg
+
+  Qualification     : BE, M.Tech., Ph.D
+  Research Interests: Machine Learning, Deep Learning, Optimization algorithms, Programming Languages
+
+
+──────────────────────────────────────────────────────────────────────
+  BIOGRAPHY
+──────────────────────────────────────────────────────────────────────
+Bio Dr. R. Annamalai currently serves as the Assistant Professor (Selection Grade), in the Department of Computer Science and Engineering, School of Computing, Amrita Vishwa Vidyapeetham, Chennai. He has 16 years of experience in teaching and 2.6 years of experience in Industry. His areas of interest include Programming Languages, Data structures, Algorithms, Machine Learning, Theory of Computation, Compiler Design and Object-Oriented Programming using Java. He has delivered many guest Lectures and acted as resource person in Faculty development programs. He has also acted as a Review member in reviewing Journal papers in good reputed journals and session chair in national conferences. Professional Appointments 16 years of teaching experience in reputed engineering colleges and 2.6 Years of Industrial Experience in Tata Consultancy Services Pvt.Ltd.
+
+
+──────────────────────────────────────────────────────────────────────
+  QUALIFICATIONS
+──────────────────────────────────────────────────────────────────────
+Qualification
+Degree
+Specialization
+Year of Graduation
+Institution
+Ph. D.
+Machine Learning
+2023
+Anna University
+M. Tech.
+Information Technology
+2007
+Sathya Bama University
+B. E.
+Computer Science and Engineering
+2004
+Annamalai University
+
+
+──────────────────────────────────────────────────────────────────────
+  EXPERIENCE
+──────────────────────────────────────────────────────────────────────
+Certifications
+Internationally Certified by EMC for “Data Science and Big Data Analytics”.
+Expertise in training students by making them to think logics and make them to write code in C/C++/Java/Python. Portals like Leetcode, Hacker rank and coding bat were trained to students for Practice.
+
+
+──────────────────────────────────────────────────────────────────────
+  JOURNAL ARTICLES  (13 total)
+──────────────────────────────────────────────────────────────────────
+
+  [1] Design of Optimal Bidirectional Long term short memory based predictive analysis and severity estimation model for diabetes mellitus
+      Citation  : R. Annamalai, Dr. R. Nedunchelian, "Design of Optimal Bidirectional Long term short memory based predictive analysis and severity estimation model for diabetes mellitus," International Journal of Information Technology, 15, pages 447 - 455, [ SCOPUS/ SPRINGER] - April 2022.
+      URL       : https://www.amrita.edu/publication/design-of-optimal-bidirectional-long-term-short-memory-based-predictive-analysis-and-severity-estimation-model-for-diabetes-mellitus/
+
+  [2] Diabetes Mellitus Prediction and severity level estimation using OWDANN Algorithm
+      Citation  : R. Annamalai, Dr. R. Nedunchelian, "Diabetes Mellitus Prediction and severity level estimation using OWDANN Algorithm," International Journal of Computational Intelligence and Nano science, [SCI/WOS ], August 2021. DOI: https://doi.org/10.1155/2021/5573179.
+      URL       : https://www.amrita.edu/publication/diabetes-mellitus-prediction-and-severity-level-estimation-using-owdann-algorithm/
+
+  [3] Social media networks owing to disruptions for effective learning
+      Citation  : S. Neelakandan, R. Annamalai, Sonia Jenifer Rayen, J. Arunjasmine, "Social media networks owing to disruptions for effective learning," Procedia Computer Science, [SCOPUS/ELSEIVER], Volume 172, 2020, Pages 145-151.
+      URL       : https://www.amrita.edu/publication/social-media-networks-owing-to-disruptions-for-effective-learning/
+
+  [4] Preventing Selective Packet Dropping Attack using Puzzle Hiding Approach in Wireless Networks
+      Citation  : R. Annamalai, Sudha Mercy, "Preventing Selective Packet Dropping Attack using Puzzle Hiding Approach in Wireless Networks," Test Engineering and Management [SCOPUS ], 2020
+      URL       : https://www.amrita.edu/publication/preventing-selective-packet-dropping-attack-using-puzzle-hiding-approach-in-wireless-networks/
+
+  [5] A Novel Approach for Vehicle Type Classification and Speed Prediction using Deep Learning
+      Citation  : E. S. Madhan, R. Annamalai, S. Neelakandan, "A Novel Approach for Vehicle Type Classification and Speed Prediction using Deep Learning," Journal of Computational and Theoretical Nanoscience, Volume 17, Number 5, pp. 2237-2242, [SCOPUS], 2020. DOI: https://doi.org/10.1166/jctn.2020.88770
+      URL       : https://www.amrita.edu/publication/a-novel-approach-for-vehicle-type-classification-and-speed-prediction-using-deep-learning/
+
+  [6] Electrical Utilizations well ordered by Smartphone using Smart Huis Through Android Studio Optimization
+      Citation  : R. Annamalai, Ancy S., Cornelius K., "Electrical Utilizations well ordered by Smartphone using Smart Huis Through Android Studio Optimization," International Journal of Recent Technology and Engineering [SCOPUS], ISSN:2277-3878, Volume 8, Issue-1S4, June 2019.
+      URL       : https://www.amrita.edu/publication/electrical-utilizations-well-ordered-by-smartphone-using-smart-huis-through-android-studio-optimization/
+
+  [7] Implementation of Medical Knowledge Extraction from Truth Discovery and Supervised Methods
+      Citation  : S. Neelakandan, Annamalai R., S. Velmurugan, "Implementation of Medical Knowledge Extraction from Truth Discovery and Supervised Methods," Journal of Emerging Technologies and Innovative Research, Volume 5, Issue 6, pp. 774-777, ISSN: 2349-5162, June 2018.
+      URL       : https://www.amrita.edu/publication/implementation-of-medical-knowledge-extraction-from-truth-discovery-and-supervised-methods/
+
+  [8] A Big Data Approach for Dimensionality Reduction to Dole out Scalable Debasement
+      Citation  : S. Neelakandan, Annamalai R., S. VelMurugan, "A Big Data Approach for Dimensionality Reduction to Dole out Scalable Debasement," Journal of Emerging Technologies and Innovative Research, Volume 5, Issue 6, pp. 766-769, ISSN: 2349-5162, June 2018.
+      URL       : https://www.amrita.edu/publication/a-big-data-approach-for-dimensionality-reduction-to-dole-out-scalable-debasement/
+
+  [9] Efficient solution to the Waste Management Process using IOT for Smart Thrash Can
+      Citation  : Annamalai R., S. Neelakandan, Dineshkumar M., "Efficient solution to the Waste Management Process using IOT for Smart Thrash Can," Journal of Emerging Technologies and Innovative Research, Volume 5, Issue 6, pp.426-428, ISSN: 2349-5162, June 2018.
+      URL       : https://www.amrita.edu/publication/efficient-solution-to-the-waste-management-process-using-iot-for-smart-thrash-can/
+
+  [10] Implementing Campus Indoor Location Tracking System
+      Citation  : S. Neelakandan, Annamalai R., S. Muthukumaran, "Implementing Campus Indoor Location Tracking System," International Journal of Engineering and Computer Science, Volume 5, Issue 6, pp. 16731-16735, May 2016.
+      URL       : https://www.amrita.edu/publication/implementing-campus-indoor-location-tracking-system/
+
+  [11] Accessing the Data Efficiently using Prediction of Dynamic Data Algorithm
+      Citation  : Annamalai R, Srikanth J and M Prakash. "Accessing the Data Efficiently using Prediction of Dynamic Data Algorithm." International Journal of Computer Applications Vol. 116 Issue. 22, pp. 39-42, April 2015. DOI: 10.5120/20471-2648
+      URL       : https://www.amrita.edu/publication/accessing-the-data-efficiently-using-prediction-of-dynamic-data-algorithm/
+
+  [12] Integrity and Privacy Sustenance of Shared Large Scale Images in the Cloud by Ring Signature
+      Citation  : Annamalai R, Srikanth J and M Prakash, "Integrity and Privacy Sustenance of Shared Large Scale Images in the Cloud by Ring Signature," International Journal of Computer Applications 114(12):13-18, March 2015. DOI: 10.5120/20029-1945
+      URL       : https://www.amrita.edu/publication/integrity-and-privacy-sustenance-of-shared-large-scale-images-in-the-cloud-by-ring-signature/
+
+  [13] Prediction Search of Topics Based On Timestamp and Interest of Domain with Advertising
+      Citation  : Annamalai R, Srikanth J. and Dr. M. Prakash, "Prediction Search of Topics Based On Timestamp and Interest of Domain with Advertising," International Journal of Engineering and Computer Science Vol .4 Issue. 12, pp.12-16, December 2015.
+      URL       : https://www.amrita.edu/publication/prediction-search-of-topics-based-on-timestamp-and-interest-of-domain-with-advertising/
+
+──────────────────────────────────────────────────────────────────────
+  BOOKS  (5 total)
+──────────────────────────────────────────────────────────────────────
+
+  [1] Design and analysis of algorithms
+      Citation  : Annamalai R., "Design and analysis of algorithms," Anna University 2017 regulation, March 2021, Charulatha Publications.
+      Publisher : Charulatha Publications.
+      URL       : https://www.amrita.edu/publication/design-and-analysis-of-algorithms/
+
+  [2] Python Programming
+      Citation  : Annamalai R., "Python Programming," Anna university 2017 regulation, May 2021, Charulatha Publications.
+      Publisher : Charulatha Publications
+      URL       : https://www.amrita.edu/publication/python-programming/
+
+  [3] Total Quality Management
+      Citation  : Annamalai R., "Total Quality Management," Anna University 2017 regulation, May 2020, ISBN Number: 978-93-5406-777-8
+      URL       : https://www.amrita.edu/publication/total-quality-management-2/
+
+  [4] Compiler Design
+      Citation  : Annamalai Ramanathan, "Compiler Design," Anna University 2017 regulation, May 2020, ISBN Number: 978-93-5407-280-2.
+      URL       : https://www.amrita.edu/publication/compiler-design/
+
+  [5] Object Oriented Programming
+      Citation  : R. Annamalai, "Object Oriented Programming," Anna University 2017 Regulation, May 2020, Charulatha Publications.
+      Publisher : Charulatha Publications
+      URL       : https://www.amrita.edu/publication/object-oriented-programming/
+
+──────────────────────────────────────────────────────────────────────
+  TEXT BOOKS AUTHORED
+──────────────────────────────────────────────────────────────────────
+Membership
+Life Time Member of Indian Society of Technical Education (MISTE)
+Life Time Member of Computer Society of India (CSI)- Chennai Chapter
+
+
+──────────────────────────────────────────────────────────────────────
+  ACHIEVEMENTS & AWARDS
+──────────────────────────────────────────────────────────────────────
+FDP Attended/ Organised
+Faculty Development Program Attended
+Attended Faculty Development Program on “Computer Networks” in Vel Tech Engineering College.
+Attended Faculty Development Program on “Design and Analysis of Algorithms” in Raja Lakshmi Institute of Technology.
+Attended Five Days Faculty Development Program on “Big data Analytics” in ICTACT from 01.06.2015 to 05.06.2015
+Attended seven day Faculty Development Program on “IT6503-Web Programming” in Anna University.
+Attended Two Days Faculty Development Program on “Soft computing techniques and it’s applications on Image Processing” in Jeppiaar Institute of Technology from 27.04.2015 to 28.04.2015.
+Attended Three days Faculty Development Program on “Pedagogical Teaching and Learning Methodologies” in Jeppiaar Institute of technology from 18.05.2018 to 20.05.2018
+Attended two weeks Faculty Development Program on “Data Science using Python” in Lakireddy Bali Reddy College of Engineering from 15.05.2020 to 24.05.2020
+Attended two weeks Faculty Development Program on “Recent Trends in Information, Computing, Communication and Teaching Methodology Competency” in Sai Ram Engineering College from 04.05.2020 to 17.05.2020
+Attended one day Faculty Development Program on “Recent opportunities in Chemical and Petroleum Engineering” in Dhaanish Ahmed College of Engineering from 19.05.2020
+Attended one day Faculty Development Program on “Disruptive Technologies” in AVIT from 14.05.2020
+Attended one day Faculty Development Program on “Machine Learning for Beginners” in Sphoorthy Engineering College from 03.05.2020
+Attended Three days Faculty Development Program on “Robotics Process Automation” in Jeppiaar Institute of Technology from 04.05.2020 to 06.05.2020
+Attended Three days Faculty Development Program on “Agent Based Intelligent Systems” in Sathiyabama Institute of Science and Technology from 04.05.2020 to 06.05.2020
+Attended Three days Faculty Development Program on “Internet of Things” in National Institute of technical Teachers Training and Research Chandigarh from 15.04.2020 to 19.04.2020
+Attended one day Faculty Development Program on “Robotics Process Automation and Its Allied Machine Learning Techniques” in Vels Institute of Science and Technology from 23.05.2020
+Attended 7 days FDP on “Recent Advancements and Applications of Data science” in Paavai Engineering college from 27.06.2022 to 02.07.2022
+Faculty Development Program Organised
+Organized Seven Days Faculty Development Program on “IT6503-Web Programming” in Jeppiaar Institute of Technology from 21.02.2015 to 28.02.2015
+Organized Five Days Workshop on “Data science and Big data Analytics” in Jeppiaar Institute of Technology.
+Organized two Days workshop on “Internet Programming “in Jeppiaar Institute of Technology.
+Organized Five Days FDP on “Datascience using Python “in Jeppiaar Institute of Technology from 18.05.2020 to 22.05.2020
+
+
+──────────────────────────────────────────────────────────────────────
+  CONFERENCES ORGANIZED
+──────────────────────────────────────────────────────────────────────
+Online Courses
+Completed and Certified in
+“Problem solving through C”
+with
+NPTEL-IIT
+and awarded with
+Elite – Score: 63% Jan-April 2019.
+Completed and Certified in
+“Programming in Java”
+with
+NPTEL-IIT
+and awarded with
+Elite – Score :65% Jul-Oct 2019
+.
+Certified in
+“Moving Data into Hadoop”
+with
+Big Data University
+associated with
+IBM in 09 Jan 2016
+.
+Certified in
+“Big Data Fundamentals”
+with Big Data University associated with IBM in 19 Dec 2016.
+Certified in
+“Data science Methodologies”
+with Big Data University associated with IBM in 21 Jun 2015
+Certified in
+“MongoDB Basics”
+with MOOC.
+Completed
+“AWS”
+from
+“GUVI”
+on April 2020
+Completed
+“AZURE”
+from
+“GUVI”
+on April 2020
+Completed
+“POWER BI”
+from
+“GUVI”
+on April 2020
+Completed
+“ANGULAR”
+from
+“GUVI”
+on April 2020
+Completed Internet of Things from NPTEL-IIT and secured 85% on May 2020
+Completed Industrial 4.0 and Internet of Things from NPTEL-IIT
+
+
+══════════════════════════════════════════════════════════════════════

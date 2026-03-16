@@ -1,0 +1,104 @@
+══════════════════════════════════════════════════════════════════════
+  K.B. BADRI NARAYANAN
+══════════════════════════════════════════════════════════════════════
+  Assistant Professor
+
+  Email      : @amrita.edu
+  Profile    : https://www.amrita.edu/faculty/k-b-badri-narayanan/
+  Photo      : https://www.amrita.edu/wp-content/themes/amrita/images/avatar.jpg
+
+  Qualification     : BE, M.E
+  Research Interests: Diagnosing of Failures in Subtractive Machines, Interval Type-2 Fuzzy Logic Systems, Predictive Maintenance, Smart Manufacturing
+
+
+──────────────────────────────────────────────────────────────────────
+  BIOGRAPHY
+──────────────────────────────────────────────────────────────────────
+Bio K. B. Badri Narayanan received a bachelor’s degree in mechatronics engineering from Anna University in 2008 and a master’s degree in manufacturing engineering from Government College Technology, Anna University, India, in 2013. He has pursued my doctoral program under the Visvesvaraya PhD scheme , the flagship program under the ministry of electronics and information technology ( MeitY ). My doctoral program is specialised in application of type-2 fuzzy logic in the machining process for predicting the maintenance schedule and diagnosing the risk state of the machine.
+
+
+──────────────────────────────────────────────────────────────────────
+  QUALIFICATIONS
+──────────────────────────────────────────────────────────────────────
+Academic Qualifications
+2016-2022
+Ph.D.
+Indian Institute of Information Technology, Design and Manufacturing, Kancheepuram.
+Thesis Title:
+Diagnosing of Risk State and Prediction of Machinability Parameters in Machining Operations using Interval Type-2 Fuzzy Logic System
+2011-2013
+M.E (Manufacturing Engineering)
+Government College of Technology, Coimbatore.
+2004-2008
+B.E (Mechatronics Engineering)
+K. S. Rangasamy College of Technology, Namakkal
+
+
+──────────────────────────────────────────────────────────────────────
+  EXPERIENCE
+──────────────────────────────────────────────────────────────────────
+Professional Appointments
+June 2022 to Present
+Assistant Professor,
+Amrita School of Engineering, Chennai Campus
+August 2016 to May 2022
+Research Scholar,
+Indian Institute of Information Technology, Design and Manufacturing, Kancheepuram.
+July 2015 to July 2016
+Assistant Professor, Hindusthan college of engineering and technology, Coimbatore.
+July 2013 to April 2015
+Assistant Professor, Sri Krishna college of engineering and technology, Coimbatore.
+June 2009 – April 2011
+Lecturer, Kongu polytechnic college, Erode.
+June 2008 – March 2009
+Design Engineer, CAM Engineers (P) Ltd, Coimbatore.
+
+
+──────────────────────────────────────────────────────────────────────
+  JOURNAL ARTICLES  (3 total)
+──────────────────────────────────────────────────────────────────────
+
+  [1] Design, modelling, optimisation and validation of condition-based maintenance in IoT enabled hybrid flow shop
+      Citation  : Narayanan, B., & Sreekumar, M. (2022). Design, modelling, optimisation and validation of condition-based maintenance in IoT enabled hybrid flow shop. International Journal of Computer Integrated Manufacturing, 1–15. https://doi.org/10.1080/0951192X.2022.2028011
+      Publisher : International Journal of Computer Integrated Manufacturing
+      URL       : https://www.amrita.edu/publication/design-modelling-optimisation-and-validation-of-condition-based-maintenance-in-iot-enabled-hybrid-flow-shop/
+
+  [2] Diagnosing of Risk State in Subsystems of CNC Turning Center using Interval Type-2 Fuzzy Logic System with Semi Elliptic Membership Functions
+      Citation  : Badri Narayanan, K. B., & Sreekumar, M. (2021). Diagnosing of Risk State in Subsystems of CNC Turning Center using Interval Type-2 Fuzzy Logic System with Semi Elliptic Membership Functions. International Journal of Fuzzy Systems. https://doi.org/10.1007/s40815-021-01172-0
+      Publisher : International Journal of Fuzzy Systems
+      URL       : https://www.amrita.edu/publication/diagnosing-of-risk-state-in-subsystems-of-cnc-turning-center-using-interval-type-2-fuzzy-logic-system-with-semi-elliptic-membership-functions/
+
+  [3] Prediction of machinability parameters in turning operation using interval type-2 fuzzy logic system based on semi-elliptic and trapezoidal membership functions
+      Citation  : Narayanan, K. B. B., & Muthusamy, S. (2022). Prediction of machinability parameters in turning operation using interval type-2 fuzzy logic system based on semi-elliptic and trapezoidal membership functions. Soft Computing, 4(2020). https://doi.org/10.1007/s00500-022-06831-4
+      Publisher : Soft Computing
+      URL       : https://www.amrita.edu/publication/prediction-of-machinability-parameters-in-turning-operation-using-interval-type-2-fuzzy-logic-system-based-on-semi-elliptic-and-trapezoidal-membership-functions/
+
+──────────────────────────────────────────────────────────────────────
+  TEXT BOOKS AUTHORED
+──────────────────────────────────────────────────────────────────────
+Technical Skills
+SOLID WORKS
+Creo
+Python
+
+
+──────────────────────────────────────────────────────────────────────
+  ACHIEVEMENTS & AWARDS
+──────────────────────────────────────────────────────────────────────
+Course Taught
+Hydraulics and Pneumatics
+Strength of materials
+Mechatronics engineering application
+Manufacturing Technology
+
+
+──────────────────────────────────────────────────────────────────────
+  CONFERENCES ORGANIZED
+──────────────────────────────────────────────────────────────────────
+Professional Activities
+Active Reviewer
+Tech Science Press, “Computers, Materials & Continua”
+Tech Science Press, “Intelligent Automation & Soft Computing”
+
+
+══════════════════════════════════════════════════════════════════════

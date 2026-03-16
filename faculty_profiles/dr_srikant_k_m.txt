@@ -1,0 +1,153 @@
+══════════════════════════════════════════════════════════════════════
+  DR. SRIKANT K M
+══════════════════════════════════════════════════════════════════════
+  Assistant Professor (Sl. Gd.), Department of Electronics and Communication Engineering, School of Engineering, Chennai.
+
+  Email      : km_srikant@ch.amrita.edu
+  Profile    : https://www.amrita.edu/faculty/srikant-km/
+  Scopus     : https://www.scopus.com/authid/detail.uri?authorId=57226278987
+  Photo      : https://webfiles.amrita.edu/2025/07/srikanth-km-amrita-faculty-image.jpg
+
+  Qualification     : B.E., M.Tech., Ph.D
+
+
+──────────────────────────────────────────────────────────────────────
+  BIOGRAPHY
+──────────────────────────────────────────────────────────────────────
+Bio Dr Srikant Kumar Mohanty currently serves as Assistant. Professor (Sl. Grade), Department of Electronics and Communication Engineering, Amrita School of Engineering, Amrita Vishwa Vidyapeetham Chennai. He earned his B.E. in Applied Electronics Engineering from NIT Rourkela, MTech in Microelectronics and VLSI Design from IIT Madras, Chennai, and Ph.D. in Electrical and Computer Engineering from NYCU, Taiwan. He received the UST Fellowship from Taiwan and the NSERC Fellowship from Canada. Dr. Srikant Kumar Mohanty has more than 18 years of experience in research, industry and teaching. His research focuses on emerging memristive system for non-volatile data storage and bio-inspired neuromorphic computing,
+
+
+──────────────────────────────────────────────────────────────────────
+  QUALIFICATIONS
+──────────────────────────────────────────────────────────────────────
+Qualifications
+(PhD
+)-
+Electrical and Computer Engineering
+, NYCU, Taiwan.
+M.Tech.-
+Microelectronics and VLSI Design, IIT Madras (8.15 CGPA)
+B.E-
+Applied Electronics Engineering
+from NIT, Rourkela (70.2%)
+
+
+──────────────────────────────────────────────────────────────────────
+  EXPERIENCE
+──────────────────────────────────────────────────────────────────────
+Experience
+Year
+Institution
+June 2025 to till date
+Asst.Professor (Sl.Grade), Amrita ViswaVidyapeetham, Chennai
+Jan 2025 to May 2026
+Research Associate, 3IT, Sherbrooke, Canada
+April 2023 to Dec 2024
+Industry-Academic Asst.Professor, Chung Hua University, Taiwan
+Mar 2017 to April 2023
+Researcher, NYCU, Taiwan
+Aug 2015 to December 2016
+Asst. Professor, BPUT, Odisha
+Oct 2008 to Mar 2015
+Senior Engineer Grade: E5, DMC Research and Development Canter, Samsung Electronics, South Korea
+May 2006 to July 2008
+Senior Deign Engineer, Asic Architect (Semtech Semiconductor), India
+June 2005 – April 2006
+Design & Verification Engineer, DGB Microsystem, India
+June 1999-July 2003
+Lecturer in JITM, Odisha
+
+
+──────────────────────────────────────────────────────────────────────
+  JOURNAL ARTICLES  (9 total)
+──────────────────────────────────────────────────────────────────────
+
+  [1] Surface engineered Schottky contact for boosting performance parameters of Al-doped ZnON thin-film transistors
+      Citation  : Chien-Hung Wu, Srikant Kumar Mohanty, Rong-Ming Ko, Jhong-Han Wu, Shui-Jinn Wang, Surface engineered Schottky contact for boosting performance parameters of Al-doped ZnON thin-film transistors, Nanotechnology, IOP Publishing, 2025, https://doi.org/10.1088/1361-6528/add413
+      Publisher : IOP Publishing
+      URL       : https://www.amrita.edu/publication/surface-engineered-schottky-contact-for-boosting-performance-parameters-of-al-doped-znon-thin-film-transistors/
+
+  [2] Controlling diffusion dynamics with electrode engineering for stable and reliable resistive switching in AlN/Ag-based CBRAM
+      Citation  : Srikant Kumar Mohanty, Debashis Panda, Chien-Hung Wu, Kow-Ming Chang, Controlling diffusion dynamics with electrode engineering for stable and reliable resistive switching in AlN/Ag-based CBRAM, Materials Today: Proceedings, Elsevier BV, 2023, https://doi.org/10.1016/j.matpr.2023.05.497
+      Publisher : Elsevier BV
+      URL       : https://www.amrita.edu/publication/controlling-diffusion-dynamics-with-electrode-engineering-for-stable-and-reliable-resistive-switching-in-aln-ag-based-cbram/
+
+  [3] High-mobility and low subthreshold swing amorphous InGaZnO thin-film transistors by in situ H2 plasma and neutral oxygen beam irradiation treatment
+      Citation  : Chien-Hung Wu, Srikant Kumar Mohanty, Bo-Wen Huang, Kow-ming Chang, Shui-Jinn Wang, Kung-jeng Ma, High-mobility and low subthreshold swing amorphous InGaZnO thin-film transistors by in situ H2 plasma and neutral oxygen beam irradiation treatment, Nanotechnology, IOP Publishing, 2023, https://doi.org/10.1088/1361-6528/acb5f9
+      Publisher : IOP Publishing
+      URL       : https://www.amrita.edu/publication/high-mobility-and-low-subthreshold-swing-amorphous-ingazno-thin-film-transistors-by-in-situ-h2-plasma-and-neutral-oxygen-beam-irradiation-treatment/
+
+  [4] Uniform resistive switching and highly stable synaptic characteristics of HfOx sandwiched TaOx-based memristor for neuromorphic system
+      Citation  : Srikant Kumar Mohanty, Debashis Panda, K. Poshan Kumar Reddy, Po-Tsung Lee, Chien-Hung Wu, Kow-Ming Chang, Uniform resistive switching and highly stable synaptic characteristics of HfOx sandwiched TaOx-based memristor for neuromorphic system, Ceramics International, Elsevier BV, 2023, https://doi.org/10.1016/j.ceramint.2023.02.052
+      Publisher : Elsevier BV
+      URL       : https://www.amrita.edu/publication/uniform-resistive-switching-and-highly-stable-synaptic-characteristics-of-hfox-sandwiched-taox-based-memristor-for-neuromorphic-system/
+
+  [5] Investigation of Barrier Layer Effect on Switching Uniformity and Synaptic Plasticity of AlN Based Conductive Bridge Random Access Memory
+      Citation  : Srikant Kumar Mohanty, Kuppam Poshan Kumar Reddy, Chien-Hung Wu, Po-Tsung Lee, Kow-Ming Chang, Prabhakar Busa, Yaswanth Kuthati, Investigation of Barrier Layer Effect on Switching Uniformity and Synaptic Plasticity of AlN Based Conductive Bridge Random Access Memory, Electronics, MDPI AG, 2022, https://doi.org/10.3390/electronics11213432
+      Publisher : MDPI AG
+      URL       : https://www.amrita.edu/publication/investigation-of-barrier-layer-effect-on-switching-uniformity-and-synaptic-plasticity-of-aln-based-conductive-bridge-random-access-memory/
+
+  [6] Role of in-situ hydrogen plasma treatment on gate bias stability and performance of a-IGZO thin-film transistors
+      Citation  : Om Kumar Prasad, Srikant Kumar Mohanty, Chien Hung Wu, Tsung Ying Yu, Kow Ming Chang, Role of in-situ hydrogen plasma treatment on gate bias stability and performance of a-IGZO thin-film transistors, Nanotechnology, IOP Publishing, 2021, https://doi.org/10.1088/1361-6528/ac0cb0
+      Publisher : IOP Publishing
+      URL       : https://www.amrita.edu/publication/role-of-in-situ-hydrogen-plasma-treatment-on-gate-bias-stability-and-performance-of-a-igzo-thin-film-transistors/
+
+  [7] Microwave and furnace annealing in oxygen ambient for performance enhancement of p-type SnO thin-film transistors
+      Citation  : Srikant Kumar Mohanty, Chien Hung Wu, Shih-Ho Chang, Kow Ming Chang, Microwave and furnace annealing in oxygen ambient for performance enhancement of p-type SnO thin-film transistors, Semiconductor Science and Technology, IOP Publishing, 2021, https://doi.org/10.1088/1361-6641/ac363a
+      Publisher : IOP Publishing
+      URL       : https://www.amrita.edu/publication/microwave-and-furnace-annealing-in-oxygen-ambient-for-performance-enhancement-of-p-type-sno-thin-film-transistors/
+
+  [8] Interface Engineering for 3-Bit per Cell Multilevel Resistive Switching in AlN Based Memristor
+      Citation  : Srikant Kumar Mohanty, Poshan Kumar Reddy, Om Kumar Prasad, Chien-Hung Wu, Kow-Ming Chang, Jia-Chuan Lin, Interface Engineering for 3-Bit per Cell Multilevel Resistive Switching in AlN Based Memristor, IEEE Electron Device Letters, Institute of Electrical and Electronics Engineers (IEEE), 2021, https://doi.org/10.1109/led.2021.3125151
+      Publisher : Institute of Electrical and Electronics Engineers (IEEE)
+      URL       : https://www.amrita.edu/publication/interface-engineering-for-3-bit-per-cell-multilevel-resistive-switching-in-aln-based-memristor/
+
+  [9] Thermal Management of GaN-on-Si High Electron Mobility Transistor by Copper Filled Micro-Trench Structure
+      Citation  : Srikant Kumar Mohanty, Yu-Yan Chen, Ping-Hung Yeh, Ray-Hua Horng, Thermal Management of GaN-on-Si High Electron Mobility Transistor by Copper Filled Micro-Trench Structure, Scientific Reports, Springer Science and Business Media LLC, 2019, https://doi.org/10.1038/s41598-019-56292-3
+      Publisher : Springer Science and Business Media LLC
+      URL       : https://www.amrita.edu/publication/thermal-management-of-gan-on-si-high-electron-mobility-transistor-by-copper-filled-micro-trench-structure/
+
+──────────────────────────────────────────────────────────────────────
+  CONFERENCE PROCEEDINGS  (4 total)
+──────────────────────────────────────────────────────────────────────
+
+  [1] RETRACTED ARTICLE: Effect of oxygen concentration in ZnO-based transparent flexible memristor synapse
+      Citation  : Asutosh Patnaik, Srikant Kumar Mohanty, Narayan Sahoo, Debashis Panda, RETRACTED ARTICLE: Effect of oxygen concentration in ZnO-based transparent flexible memristor synapse, Journal of Materials Science: Materials in Electronics, Springer Science and Business Media LLC, 2023, https://doi.org/10.1007/s10854-023-10797-w
+      Publisher : Springer Science and Business Media LLC
+      URL       : https://www.amrita.edu/publication/retracted-article-effect-of-oxygen-concentration-in-zno-based-transparent-flexible-memristor-synapse/
+
+  [2] Electrode engineering for stable and reliable Resistive Switching in Ag-Based ECM
+      Citation  : Mohanty S K, Panda D, Wu C-H and Chang K-M, Electrode engineering for stable and reliable Resistive Switching in Ag-Based ECM., International Symposium on Semiconductor Materials and Devices (ISSMD-2022), India
+      URL       : https://www.amrita.edu/publication/electrode-engineering-for-stable-and-reliable-resistive-switching-in-ag-based-ecm/
+
+  [3] A Timestamp-Based Strong Designated Verifier Signature Scheme for Next-Generation Network Security Services
+      Citation  : Asif Uddin Khan, Bikram Kesari Ratha, Srikant Mohanty, A Timestamp-Based Strong Designated Verifier Signature Scheme for Next-Generation Network Security Services, Advances in Intelligent Systems and Computing, Springer Singapore, 2017, https://doi.org/10.1007/978-981-10-3770-2_29
+      Publisher : Springer Singapore
+      URL       : https://www.amrita.edu/publication/a-timestamp-based-strong-designated-verifier-signature-scheme-for-next-generation-network-security-services/
+
+  [4] Test bench automation to overcome verification challenge of SOC Interconnect
+      Citation  : Srikant Kumar Mohanty, Suchismita Sengupta, S K Mohapatra, Test bench automation to overcome verification challenge of SOC Interconnect, 2015 International Conference on Man and Machine Interfacing (MAMI), IEEE, 2015, https://doi.org/10.1109/mami.2015.7456600
+      Publisher : IEEE
+      URL       : https://www.amrita.edu/publication/test-bench-automation-to-overcome-verification-challenge-of-soc-interconnect/
+
+──────────────────────────────────────────────────────────────────────
+  TEXT BOOKS AUTHORED
+──────────────────────────────────────────────────────────────────────
+Courses Taught
+Circuit Theory
+Electronics devices and Circuits
+Microprocessor-1
+Digital IC design
+VLSI Fabrication
+Verification of Digital system
+
+
+──────────────────────────────────────────────────────────────────────
+  ACHIEVEMENTS & AWARDS
+──────────────────────────────────────────────────────────────────────
+Conferences Attended
+SK Mohanty, OK Prasad, SK Mahapatra, S Dash, Kow-Ming Chang, 2024, A Bio Inspired Artificial Nociceptor based on Ag/TaOx/Pt Threshold Switching Memristor,2024 International Conference on Materials and Energy, Thailand (ICOME2024)
+
+
+
+══════════════════════════════════════════════════════════════════════

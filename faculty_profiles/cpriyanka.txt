@@ -1,0 +1,81 @@
+══════════════════════════════════════════════════════════════════════
+  C.PRIYANKA
+══════════════════════════════════════════════════════════════════════
+  Assistant Professor (OC), Department of Computer Science and Engineering, School of Computing, Chennai
+
+  Email      : c_priyanka@ch.amrita.edu
+  Profile    : https://www.amrita.edu/faculty/c-priyanka/
+  Photo      : https://webfiles.amrita.edu/2026/02/priyanka-c-avv-chennai.jpg
+
+  Qualification     : B.E., M.E.
+
+
+──────────────────────────────────────────────────────────────────────
+  BIOGRAPHY
+──────────────────────────────────────────────────────────────────────
+Bio Priyanka C is a Ph.D. research scholar and faculty member with over ten years of academic and teaching experience in Computer Science and Artificial Intelligence. Her research focuses on machine learning and deep learning techniques for speech and audio signal processing, with particular emphasis on child speech disorder analysis and healthcare-oriented AI systems
+
+
+──────────────────────────────────────────────────────────────────────
+  QUALIFICATIONS
+──────────────────────────────────────────────────────────────────────
+Academic
+Currently pursuing a Ph.D. at Amrita Vishwa Vidyapeetham, Coimbatore
+Holds an M.E. in Computer Science and Engineering from Anna University, Chennai, securing a University Rank
+Holds a B.E. in Computer Science and Engineering from Anna University
+
+
+──────────────────────────────────────────────────────────────────────
+  EXPERIENCE
+──────────────────────────────────────────────────────────────────────
+Professional Experience
+Served as Faculty Associate in the School of Artificial Intelligence, Amrita Vishwa Vidyapeetham, Coimbatore
+Previously worked for nearly nine years as an Assistant Professor in the Department of Computer Science and Engineering at KIT – Kalaignarkarunanidhi Institute of Technology, Coimbatore
+Responsibilities included teaching, student mentoring, research guidance, and accreditation-related activities (NAAC/NBA)
+
+
+──────────────────────────────────────────────────────────────────────
+  JOURNAL ARTICLES  (4 total)
+──────────────────────────────────────────────────────────────────────
+
+  [1] Internet of Stings: Securing Healthcare Records Applying Internet of Things
+      Citation  : S. Balamurugan, V. M. Prabhakaran, C. Priyanka, S. Swarnamugi, and R. G. Kruba Shanker, “Internet of Stings: Securing Healthcare Records Applying Internet of Things,” Int. Res. J. Eng. Technol., vol. 3, no. 10, pp. 744–748, Oct. 2016
+      URL       : https://www.amrita.edu/publication/internet-of-stings-securing-healthcare-records-applying-internet-of-things/
+
+  [2] Improving the Sensing Quality in Wireless Sensor Networks Using Information Tables
+      Citation  : K. Deeba, C. A. Yogaraja, and C. Priyanka, “Improving the Sensing Quality in Wireless Sensor Networks Using Information Tables,” Int. J. Adv. Res. Comput. Commun. Eng., vol. 2, no. 10, pp. 3912–3915, 2013
+      URL       : https://www.amrita.edu/publication/improving-the-sensing-quality-in-wireless-sensor-networks-using-information-tables/
+
+  [3] A Survey on Optimizing Search Topology in Overlay Networks
+      Citation  : C. Priyanka, C. A. Yogaraja, and K. Deeba, “A Survey on Optimizing Search Topology in Overlay Networks,” Int. J. Innov. Res. Comput. Commun. Eng., vol. 1, no. 8, pp. 1631–1635, 2013.
+      URL       : https://www.amrita.edu/publication/a-survey-on-optimizing-search-topology-in-overlay-networks/
+
+  [4] A Comparative Study on Optimization of Search in Overlay Networks
+      Citation  : C. Priyanka and K. Deeba, “A Comparative Study on Optimization of Search in Overlay Networks,” Int. J. Comput. Sci. Mobile Appl., vol. 1, no. 4, pp. 34–38, Oct. 2013.
+      URL       : https://www.amrita.edu/publication/a-comparative-study-on-optimization-of-search-in-overlay-networks/
+
+──────────────────────────────────────────────────────────────────────
+  TEXT BOOKS AUTHORED
+──────────────────────────────────────────────────────────────────────
+Research
+Published research papers in reputed international conferences and journals
+Research areas include:
+– Deep Learning
+– Optimization Techniques
+– Medical Image Analysis
+– Speech Processing
+– IoT-based Systems
+
+
+──────────────────────────────────────────────────────────────────────
+  ACHIEVEMENTS & AWARDS
+──────────────────────────────────────────────────────────────────────
+Areas of Interest
+Machine Learning
+Deep Learning
+Speech and Audio Signal Processing
+AI for Healthcare Applications
+
+
+
+══════════════════════════════════════════════════════════════════════

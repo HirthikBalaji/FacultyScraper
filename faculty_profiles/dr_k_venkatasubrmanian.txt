@@ -1,0 +1,98 @@
+══════════════════════════════════════════════════════════════════════
+  DR. K. VENKATASUBRMANIAN
+══════════════════════════════════════════════════════════════════════
+  Chairperson, Department of Electronics and Communication Engineering, School of Engineering, Chennai | Associate Professor Department of Electronics and Communication Engineering, School of Engineering, Chennai
+
+  Email      : k_venkatasubramanian@ch.amrita.edu
+  Profile    : https://www.amrita.edu/faculty/k-venkatasubrmanian/
+  Photo      : https://webfiles.amrita.edu/2024/10/venkatasubrmanian.jpg
+
+  Qualification     : M.S, Ph.D.
+  Research Interests: Biomedical Signal Processing, Deep Learning, Embedded, Systems for Healthcare applications
+
+
+──────────────────────────────────────────────────────────────────────
+  BIOGRAPHY
+──────────────────────────────────────────────────────────────────────
+Bio Dr. K. Venkatasubramanian is the Chairperson of Electronics and Communication Engineering and an Associate Professor at Amrita Vishwa Vidyapeetham, Chennai Campus. He holds a B.E. in Instrumentation and Control Engineering from Madras University, an M.S. in Electrical Engineering from the University of Bridgeport, USA, and a doctoral degree from the University of Otago, New Zealand. With over 15 years of teaching and research experience, his current focus is on biomedical signal processing, particularly analyzing brainwaves and developing embedded devices for healthcare applications.
+
+
+──────────────────────────────────────────────────────────────────────
+  QUALIFICATIONS
+──────────────────────────────────────────────────────────────────────
+Academic Qualifications
+Ph.D.
+, University of Otago, Christchurch New Zealand, September2020
+Dissertation: Detection and prediction of microsleeps from human EEG using Deep Learning Algorithms
+M.S.
+, Electrical Engineering, University of Bridgeport, Connecticut, USA,2003
+B.E.
+, Instrumentation and Control Engineering, Madras University, 2000
+
+
+──────────────────────────────────────────────────────────────────────
+  EXPERIENCE
+──────────────────────────────────────────────────────────────────────
+Work Experience
+Chair
+, Department of Electronics and Communication Engineering, Amrita Vishwa Vidyapeetham, Chennai, April 2024 – Till Date
+Associate Professor
+, Department of Electronics and Communication Engineering at Amrita Vishwa Vidyapeetham, ChennaiJuly 2023 – Till Date
+Assistant Professor (Senior Grade)
+at SENSE, VIT, Chennai campusMay 2012 – Dec 2016
+Senior Lecturer
+at Saranathan College of Engineering, TrichyMay2005 – Dec 2011
+Instructor
+, Department of Electrical Engineering, University of Bridgeport, Connecticut, USAMay 2002 – August 2004
+
+
+──────────────────────────────────────────────────────────────────────
+  JOURNAL ARTICLES  (4 total)
+──────────────────────────────────────────────────────────────────────
+
+  [1] Mapping Acoustic Frictional Properties of Self-Lubricating Epoxy-Coated Bearing Steel with Acoustic Emissions during Friction Test
+      Citation  : Krishnamoorthy, V.; Anitha John, A.; Bhaumik, S.; Paleu, V. Mapping Acoustic Frictional Properties of Self-Lubricating Epoxy-Coated Bearing Steel with Acoustic Emissions during Friction Test. Technologies 2024, 12, 30
+      Publisher : Technologies
+      URL       : https://www.amrita.edu/publication/mapping-acoustic-frictional-properties-of-self-lubricating-epoxy-coated-bearing-steel-with-acoustic-emissions-during-friction-test/
+
+  [2] An Intelligent Embedded Diagnostic System on CAN Protocol to Avoid Rear-End Collision of Vehicles
+      Citation  : Pradhan Suvendu Kedareswar, Venkatasubramanian. K, “An Intelligent Embedded Diagnostic System on CAN Protocol to Avoid Rear-End Collision of Vehicles”, Indian Journal of Science and Technology, Vol 8(19), IPL0124, ISSN (Print): 0974-6846 ISSN (Online): 0974-5645
+      Publisher : Indian Journal of Science and Technology
+      URL       : https://www.amrita.edu/publication/an-intelligent-embedded-diagnostic-system-on-can-protocol-to-avoid-rear-end-collision-of-vehicles/
+
+  [3] EKG/ECG based Driver Alert System for Long Haul Drive
+      Citation  : Riya Roy, Venkatasubramanian. K, “EKG/ECG based Driver Alert System for Long Haul Drive”, Indian Journal of Science and Technology, Vol 8(19), IPL0138, ISSN (Print): 0974-6846 ISSN (Online): 0974-5645
+      Publisher : Indian Journal of Science and Technology
+      URL       : https://www.amrita.edu/publication/ekg-ecg-based-driver-alert-system-for-long-haul-drive/
+
+  [4] Z-Wave based Zoning Sensor for Smart Thermostats
+      Citation  : S. Rohini, K. Venkatasubramanian, “Z-Wave based Zoning Sensor for Smart Thermostats”, Indian Journal of Science and Technology, Vol 8(20), IPL0195, ISSN (Print) : 0974-6846 ISSN (Online): 0974-5645
+      Publisher : Indian Journal of Science and Technology
+      URL       : https://www.amrita.edu/publication/z-wave-based-zoning-sensor-for-smart-thermostats/
+
+──────────────────────────────────────────────────────────────────────
+  TEXT BOOKS AUTHORED
+──────────────────────────────────────────────────────────────────────
+Teaching
+Major Courses Taught
+Microcontroller and its Applications
+Embedded system Design
+Deep Learning, Internet of Things
+Signals and Systems
+Digital Signal Processing
+Statistical Signal Processing
+Wireless Sensor Networks
+
+
+──────────────────────────────────────────────────────────────────────
+  ACHIEVEMENTS & AWARDS
+──────────────────────────────────────────────────────────────────────
+Patents
+Techniques for analysis and design of a customized scalable vector quantizer for encoding speech, image and bio-signals using spiral functions – Patent filed in USA – 62/071,391.
+Tele-neuro/somno/cogno-metry – An Approach to Brain waves monitoring using Cloud computing for remote clinical Diagnostics, Decision and Care for sleep, mental and cognitive disorders. Patent filed in India – CBR No: 13646.
+Different structures for Micro-Electrode Arrays for measurement of surface potential from any localized part of the brain. Patent filed in USA – 13/999,184.
+Different structures for Micro-Electrode Arrays for measurement of surface potential from any localized part of the brain. Patent filed in India –. 97/CHE/2014.
+
+
+
+══════════════════════════════════════════════════════════════════════

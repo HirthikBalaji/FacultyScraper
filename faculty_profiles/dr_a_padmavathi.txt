@@ -1,0 +1,159 @@
+══════════════════════════════════════════════════════════════════════
+  DR. A. PADMAVATHI
+══════════════════════════════════════════════════════════════════════
+  Associate Professor , Computer Science Engineering, School of Computing, Chennai
+
+  Email      : a_padmavathi@ch.amrita.edu
+  Profile    : https://www.amrita.edu/faculty/a-padmavathi/
+  Photo      : https://webfiles.amrita.edu/2020/11/a-padmavathi.jpg
+
+  Qualification     : BE, M.E, Ph.D
+  Research Interests: Blockchain Technology, Computer Networks, Cyber Security, Distributed Computing, IoT, Machine Learning, Network Security, P2P Networks, Programming, Soft Computing
+
+
+──────────────────────────────────────────────────────────────────────
+  BIOGRAPHY
+──────────────────────────────────────────────────────────────────────
+Bio Dr. A. Padmavathi currently serves as an Associate Professor at the Department of Computer Science Engineering, Amrita School of Computing, Amrita Vishwa Vidyapeetham, Chennai Campus. She obtained her B. E. (CSE) from Periyar Maniammai College of Technology for Women, Vallam, in 1999 and M. E. (Software Engineering) from Anna University in 2006. She received her Ph. D. in the area of P2P Networking from Anna University, Chennai, in 2016. She has been in the teaching profession for over 20 years and has guided both UG and PG projects. Her research interests include Programming, Computer Networks, Networks Security, Cyber Security, Soft Computing, P2P Networks , Distributed Computing, IOT, Block Chain Technology, Machine Learning. She has published many research papers in various International Journals and Conferences and has attended many workshops and FDPs sponsored by AICTE related to her area of interest. She is a life member of IAENG and ISTE. Professional Appointments : 21 years of teaching experience in reputed engineering colleges.
+
+
+──────────────────────────────────────────────────────────────────────
+  QUALIFICATIONS
+──────────────────────────────────────────────────────────────────────
+Education
+Degree
+Specialization
+Year of Graduation
+Institution
+B. E.
+CSE
+1999
+Periyar Maniammai College of Technology for Women, Vallam, Bharthidasan University
+M. E.
+Software Engineering
+2006
+Periyar Maniammai College of Technology for Women , Vallam , Anna University
+Ph. D.
+Information and Communication Engineering
+2016
+Anna University
+
+
+──────────────────────────────────────────────────────────────────────
+  EXPERIENCE
+──────────────────────────────────────────────────────────────────────
+Certification Courses
+Name of the Course
+Organization
+Cyber Security
+Defense Institute of Advanced Technology
+Introduction to Machine Learning (Tamil)
+NPTEL, IIT Madaras
+Programming in C
+NPTEL
+Programing in Python with Data Structure
+NPTEL
+
+
+──────────────────────────────────────────────────────────────────────
+  JOURNAL ARTICLES  (6 total)
+──────────────────────────────────────────────────────────────────────
+
+  [1] Secure P2P Intelligent Network Transaction using Litecoin
+      Citation  : Padmavathi, Suresh, R.M., Secure P2P Intelligent Network Transaction using Litecoin, Mobile Network Applications, 24, 318–326 (2019). https://doi.org/10.1007/s11036-018-1044-9
+      Publisher : Springer
+      URL       : https://www.amrita.edu/publication/secure-p2p-intelligent-network-transaction-using-litecoin/
+
+  [2] Fuzzy Based ACO Algorithm for Piece Selection in P2P Network
+      Citation  : A. Padmavathi, Fuzzy Based ACO Algorithm for Piece Selection in P2P Network, International Journal of Applied and Engineering Research, March 2015
+      URL       : https://www.amrita.edu/publication/fuzzy-based-aco-algorithm-for-piece-selection-in-p2p-network/
+
+  [3] A Fuzzy Swarm Optimized Approach for Piece Selection in Bit Torrent Like Peer to Peer Network
+      Citation  : A. Padmavathi, R. M. Suresh, A Fuzzy Swarm Optimized Approach for Piece Selection in Bit Torrent like Peer to Peer Network, World Academy of Science, Engineering and Technology, International Journal of Computer and Information Engineering, Vol:9, No:1, Feb 2015
+      URL       : https://www.amrita.edu/publication/a-fuzzy-swarm-optimized-approach-for-piece-selection-in-bit-torrent-like-peer-to-peer-network/
+
+  [4] A Study of Fuzzy Based Block Selection Stratagem in Bittorrent Like P2P Network
+      Citation  : Padmavathi, R. M. Suresh, A Study of Fuzzy Based Block Selection Stratagem in Bittorrent like P2P Network, Australian Journal of Basic and Applied Sciences, 9(1) January 2015, Pages: 183-193, January 2015
+      URL       : https://www.amrita.edu/publication/a-study-of-fuzzy-based-block-selection-stratagem-in-bittorrent-like-p2p-network/
+
+  [5] A fuzzy-based piece selection in Bittorrent like P2P network
+      Citation  : Padmavathi A., A fuzzy-based piece selection in Bittorrent like P2P network, Life Science Journal, Vol 10 (4s), March 2013.
+      URL       : https://www.amrita.edu/publication/a-fuzzy-based-piece-selection-in-bittorrent-like-p2p-network/
+
+  [6] Methodologies to improve the performance of a Bittorrent like P2P network
+      Citation  : Padmavathi, R. M. Suresh, Methodologies to improve the performance of a Bittorrent like P2P network, Journal of Theoretical and Applied Information Technology, 57(1):112-121, November 2013.
+      URL       : https://www.amrita.edu/publication/methodologies-to-improve-the-performance-of-a-bittorrent-like-p2p-network/
+
+──────────────────────────────────────────────────────────────────────
+  TEXT BOOKS AUTHORED
+──────────────────────────────────────────────────────────────────────
+Experience
+Organization
+Designation
+Years
+Amrita School of Engineering, Chennai Campus
+Assistant Professor (SG)
+3 Years 3 Months
+R M K group of Institutions
+Associate Professor
+11 Years 2 Months
+Veltech Engineering College
+Assistant Professor
+1 Year
+K L N Engineering College
+Lecturer
+7 months
+M A M College of Engineering
+Lecturer
+8 months
+J J College of Engineering and Technology
+Lecturer
+2 Years 16 days
+M. I. E. T. Engineering College
+Lecturer
+1 Year
+Bishop Heber College
+Lecturer
+1 Year 4 months
+
+
+──────────────────────────────────────────────────────────────────────
+  ACHIEVEMENTS & AWARDS
+──────────────────────────────────────────────────────────────────────
+Courses Taught
+Programming in C
+Object Oriented Programming ( C++ )
+Programming and Data Structure
+Software Engineering
+Computer Networks
+Operating Systems
+Python Programming
+Database Management Systems
+Cryptography and Network Security
+Human-Computer Interaction
+Compiler Design
+
+
+──────────────────────────────────────────────────────────────────────
+  CONFERENCES ORGANIZED
+──────────────────────────────────────────────────────────────────────
+Research Scholars
+S.No
+Name of the Scholar
+Research University
+Year of Registration and Status
+1
+Ms. S.Thillainayagi
+Amrita Vishwa Vidyapeetham
+2020, Course Work Completed
+2
+Ms. M. Sreeharini
+Amrita Vishwa Vidyapeetham
+2020, Course Work Completed
+3
+Ms. S. Rajathi
+Amrita Vishwa Vidyapeetham
+2022, Course Work Started
+
+
+══════════════════════════════════════════════════════════════════════

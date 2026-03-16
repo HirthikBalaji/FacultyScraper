@@ -1,0 +1,129 @@
+══════════════════════════════════════════════════════════════════════
+  DR. G. ANITHA
+══════════════════════════════════════════════════════════════════════
+  Assistant Professor, Department of Computer Science and Engineering, School of Computing, Amrita Vishwa Vidyapeetham, Chennai
+
+  Email      : g_anitha@ch.amrita.edu
+  Profile    : https://www.amrita.edu/faculty/g-anitha/
+  Photo      : https://webfiles.amrita.edu/2023/03/WnTLGAzf-anitha.jpg
+
+  Qualification     : BE, M.E, Ph.D
+  Research Interests: Artificial Intelligence, Machine Learning, Deep Learning, Video Processing, Computer Vision and Data Science
+
+
+──────────────────────────────────────────────────────────────────────
+  BIOGRAPHY
+──────────────────────────────────────────────────────────────────────
+Bio Dr. G. Anitha currently serves as the Assistant Professor, in the Department of Computer Science and Engineering, School of Computingg, Amrita Vishwa Vidyapeetham, Chennai. She has 17 years of experience in teaching. She has published 6 international journals, including 3 Scopus indexed and 2 SCI. She has been certified by reputed companies in India like IBM and Infosys. She has delivered guest lectures at reputed institutions in India. She has worked on machine learning, Deep Learning, and Video Processing. Education 2022 : PhD Information and Communication Engineering Anna University, Chennai 2011 : ME Computer Science and Engineering Rajalakshmi Engineering College, Chennai 2004 : BE Computer Science and Engineering PSR Engineering College, Sivakasi
+
+
+──────────────────────────────────────────────────────────────────────
+  QUALIFICATIONS
+──────────────────────────────────────────────────────────────────────
+Certification Courses Completed
+Certification on DB2
+IBM
+Certification course on Cryptography and Network Security
+NPTEL
+
+
+──────────────────────────────────────────────────────────────────────
+  EXPERIENCE
+──────────────────────────────────────────────────────────────────────
+Major Research Interests
+Artificial Intelligence
+Machine Learning
+Deep Learning
+Video Processing
+Computer Vision
+Data Science
+
+
+──────────────────────────────────────────────────────────────────────
+  JOURNAL ARTICLES  (7 total)
+──────────────────────────────────────────────────────────────────────
+
+  [1] Prediction Of Cyber-Attacks On Network Users Using Machine Learning
+      Citation  : Keerthana R , Nandhini G ,Gokulavarshini SK , Anitha G, “Prediction Of Cyber-Attacks On Network Users Using Machine Learning”, 3rd International Conference EDGE ,held on 29.04.2022 and 30.04.2022, organized by Rajalakshmi Engineering College
+      URL       : https://www.amrita.edu/publication/prediction-of-cyber-attacks-on-network-users-using-machine-learning/
+
+  [2] Vision-Based Real Time Monitoring System for Elderly Fall Event Detection Using Deep Learning
+      Citation  : G.Anitha, S.Baghavathi Priya, Vision-Based Real Time Monitoring System for Elderly Fall Event Detection Using Deep Learning” Computer Systems Science and Engineering, Vol.42, No.1, 2022 , pp.87 103,  doi:10.32604/csse.2022.02036. SCI Indexed, Impact Factor : 4.317
+      URL       : https://www.amrita.edu/publication/vision-based-real-time-monitoring-system-for-elderly-fall-event-detection-using-deep-learning/
+
+  [3] Facial Recognition Based Attendance Monitoring System
+      Citation  : S.Sreesuba, G.Anitha, A.Irumporai, S.Usha, P.Sunitha Devi, Facial Recognition Based Attendance Monitoring System, Annals of R.S.C.B., ISSN:1583-6258, Vol. 25, Issue 4, 2021, Pages. 6452 – 6459
+      URL       : https://www.amrita.edu/publication/facial-recognition-based-attendance-monitoring-system/
+
+  [4] Posture based health monitoring and unusual behavior recognition system for elderly using dynamic Bayesian network
+      Citation  : Anitha, G., Baghavathi Priya, S. Posture based health monitoring and unusual behavior recognition system for elderly using dynamic Bayesian network. Cluster Comput 22, 13583–13590 (2019). https://doi.org/10.1007/s10586-018-2010-9. SCI Indexed, Impact Factor : 2.303
+      Publisher : Springer
+      URL       : https://www.amrita.edu/publication/posture-based-health-monitoring-and-unusual-behavior-recognition-system-for-elderly-using-dynamic-bayesian-network/
+
+  [5] B-Mail System for Regional Languages-BMR
+      Citation  : V Reshma, C Rajesh Kanna, G Anitha, “B-Mail System for Regional Languages-BMR”, Asian Journal of Research in Social Sciences and Humanities, 1636-1642
+      URL       : https://www.amrita.edu/publication/b-mail-system-for-regional-languages-bmr/
+
+  [6] Vision Based Smart Home Monitoring for Elderly – A Survey
+      Citation  : G.Anitha, S.Chandrakala, Vision Based Smart Home Monitoring for Elderly – A Survey, International Journal of Applied Engineering Research, Vol.10, No.9, (2015), Special Issue, pp.6768-6772
+      URL       : https://www.amrita.edu/publication/vision-based-smart-home-monitoring-for-elderly-a-survey/
+
+  [7] QoS adaptive framework for WiMAX broadband wireless access networks
+      Citation  : G Anitha, P Vetrivelan, QoS adaptive framework for WiMAX broadband wireless access networks, 2011, IET Digital Library, 899-900. Scopus Indexed
+      URL       : https://www.amrita.edu/publication/qos-adaptive-framework-for-wimax-broadband-wireless-access-networks/
+
+──────────────────────────────────────────────────────────────────────
+  TEXT BOOKS AUTHORED
+──────────────────────────────────────────────────────────────────────
+Experience
+Organization
+Designation
+Years
+Rajalakshmi Engineering College, Chennai. Jan 2006 to Nov 2022
+Assistant Professor (SG)
+16 years 10 months
+Professional Appointments
+17 years and 2 Months of teaching experience in reputed engineering colleges.
+
+
+──────────────────────────────────────────────────────────────────────
+  ACHIEVEMENTS & AWARDS
+──────────────────────────────────────────────────────────────────────
+Keynote Addresses/Invited Talks/Panel Memberships/ Workshop Organized
+Guest Lectures Delivered
+S.No
+Topic(s)
+Institution
+Date(s)
+1
+Ethical and Professional Issues
+Anna University sponsored Faculty development training program- winter 2021
+03.01.2022
+2
+C-Programming
+Rajalakshmi Institute of Technology
+28.02.2020
+3
+Cryptography and Network Security
+Rajalakshmi Institute of Technology.
+03.04.2015
+
+
+──────────────────────────────────────────────────────────────────────
+  CONFERENCES ORGANIZED
+──────────────────────────────────────────────────────────────────────
+Courses Taught
+Computer Networks
+Artificial Intelligence
+Machine Learning
+Deep Learning
+Data Science
+Data Structures
+Cryptography and Network Security.
+Cyber Forensics
+Cyber Security
+Programming using C
+Python Programming
+
+
+══════════════════════════════════════════════════════════════════════

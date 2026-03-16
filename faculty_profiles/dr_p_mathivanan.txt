@@ -1,0 +1,176 @@
+══════════════════════════════════════════════════════════════════════
+  DR. P. MATHIVANAN
+══════════════════════════════════════════════════════════════════════
+  Assistant professor (selection grade), Department of Electronics and Communication Engineering, School of Engineering, Chennai
+
+  Email      : p_mathivanan@ch.amrita.edu
+  Profile    : https://www.amrita.edu/faculty/p-mathivanan/
+  Scopus     : https://www.scopus.com/authid/detail.uri?authorId=58776133100
+  Photo      : https://www.amrita.edu/wp-content/themes/amrita/images/avatar.jpg
+
+  Qualification     : BE, M.E, Ph.D
+  Research Interests: Nonlinear Dynamics, Steganography, Cryptography, Image processing, Biomedical signal processing, Machine learning, Deep learning
+
+
+──────────────────────────────────────────────────────────────────────
+  BIOGRAPHY
+──────────────────────────────────────────────────────────────────────
+Bio Mathivanan Ponnambalam, is currently serving as an Assistant Professor (Selection Grade) in the Department of Electronics and Communication Engineering, Amrita School of Engineering, Amrita Vishwa Vidyapeetham, Chennai, India. He has 10 years of research and 15 years of academic experience. He completed his PhD from Anna University, Chennai, India, in QR code based steganography and cryptography techniques and Master’s degree in Applied Electronics from Sriram Engineering college affiliated to Anna University. He received his B.E in Electronics and Communication Engineering from St Peters Engineering College affiliated to Anna University. He has published 15 papers in SCI/Scopus indexed journals and conferences. He is interested in developing Nonlinear System, data hiding techniques steganography & cryptography, image processing, deep learning and machine learning algorithms.
+
+
+──────────────────────────────────────────────────────────────────────
+  QUALIFICATIONS
+──────────────────────────────────────────────────────────────────────
+Qualification
+Ph.D.
+Faculty:
+Faculty of Information and Communication Engineering
+Thesis Title:
+QR Code based Steganography and Cryptography Techniques
+Institution:
+Anna University, Chennai, Tamilnadu, India
+Viva Voce Date:
+3
+rd
+March 2022
+Master of Engineering
+Specialization:
+Applied Electronics
+Institution:
+Sriram Engineering College-Affiliated to Anna University
+Year of Passing:
+2012 – First Class
+Bachelor of Technology
+Specialization:
+Electronics and Communication Engineering
+Institution:
+St Peters Engineering College-Affiliated to Anna University
+Year of Passing:
+2009 -First Class with Distinction
+
+
+──────────────────────────────────────────────────────────────────────
+  EXPERIENCE
+──────────────────────────────────────────────────────────────────────
+Experience
+Assistant Professor (Sl. Gr.)
+Department of Electronics and Communication Engineering, Amrita School of Engineering – Chennai, Amrita Vishwa Vidyapeetham, Chennai – 601103 Tamilnadu, India
+17.07.22
+Present
+Assistant Professor
+Department of Electronics and Communication Engineering, Sri Venkateswara College of Engineering Chennai Tamilnadu, India
+1.07.2021
+15.07.22
+Assistant Professor
+Department of Electronics and Communication Engineering, Sri Venkateswara College of Engineering Chennai Tamilnadu, India
+20.06.2012
+15.05.21
+Lecturer
+St. Peters College of Engineering and Technology, Chennai. Tamilnadu, India
+13.8.2009
+30.4.2011
+
+
+──────────────────────────────────────────────────────────────────────
+  JOURNAL ARTICLES  (14 total)
+──────────────────────────────────────────────────────────────────────
+
+  [1] A modified Astable multi-vibrator-driven 3D chaotic circuit with Dual LC band stop filters
+      Citation  : Maran Ponnambalam, Mathivanan Ponnambalam, A modified Astable multi-vibrator-driven 3D chaotic circuit with Dual LC band stop filters, Physica Scripta(2024), 99,6
+      Publisher : Physica Scripta
+      URL       : https://www.amrita.edu/publication/a-modified-astable-multi-vibrator-driven-3d-chaotic-circuit-with-dual-lc-band-stop-filters/
+
+  [2] Color image encryption based on novel kolam scrambling and modified 2D logistic cascade map (2D LCM)
+      Citation  : P Mathivanan, P Maran, Color image encryption based on novel kolam scrambling and modified 2D logistic cascade map (2D LCM), The Journal of Supercomputing, 1-32
+      Publisher : The Journal of Supercomputing
+      URL       : https://www.amrita.edu/publication/color-image-encryption-based-on-novel-kolam-scrambling-and-modified-2d-logistic-cascade-map-2d-lcm/
+
+  [3] ECG steganography using Base64 encoding and pixel swapping technique
+      Citation  : Mathivanan, P., Balaji Ganesh, A. ECG steganography using Base64 encoding and pixel swapping technique. Multimed Tools Appl 82, 14945–14962 (2023). https://doi.org/10.1007/s11042-022-14072-8
+      Publisher : Springer
+      URL       : https://www.amrita.edu/publication/ecg-steganography-using-base64-encoding-and-pixel-swapping-technique/
+
+  [4] Color Image Encryption Scheme Using Customized Map
+      Citation  : Mathivanan, P.,&Maran, P. A, "Color Image Encryption Scheme Using Customized Map", Imaging Science Journal, Published on March 2023
+      Publisher : Taylor & Francis
+      URL       : https://www.amrita.edu/publication/color-image-encryption-scheme-using-customized-map/
+
+  [5] Bit Level Color Image Encryption using Logistic-Sine-Tent-Chebyshev (LSTC) map
+      Citation  : S. Mahaboob Basha, P. Mathivanan, A. Balaji Ganesh,Bit level color image encryption using Logistic-Sine-Tent-Chebyshev (LSTC) map,Optik,Volume 259,2022,168956,ISSN 0030-4026,https://doi.org/10.1016/j.ijleo.2022.168956.(https://www.sciencedirect.com/science/article/pii/S0030402622003369)
+      Publisher : ScienceDirect
+      URL       : https://www.amrita.edu/publication/bit-level-color-image-encryption-using-logistic-sine-tent-chebyshev-lstc-map/
+
+  [6] ECG steganography based on Tunable Q-Factor Wavelet Transform and Singular value decomposition
+      Citation  : Mathivanan, P., & Ganesh, A. B, "ECG steganography based on Tunable Q-Factor Wavelet Transform and Singular value decomposition", International Journal of Imaging Systems and Technology, Volume31, Issue1Marc2021Pages 270-287
+      Publisher : Wiley Online Library
+      URL       : https://www.amrita.edu/publication/ecg-steganography-based-on-tunable-q-factor-wavelet-transform-and-singular-value-decomposition/
+
+  [7] QR Code based Color Image Stego-Crypto Technique using Dynamic Bit Replacement and Logistic Map
+      Citation  : Mathivanan, P., & Ganesh, A. B, "QR Code based Color Image Stego-Crypto Technique using Dynamic Bit Replacement", Optik, 225 (2021) 165838
+      Publisher : ScienceDirect
+      URL       : https://www.amrita.edu/publication/qr-code-based-color-image-stego-crypto-technique-using-dynamic-bit-replacement/
+
+  [8] QR code–based ECG signal encryption/decryption algorithm
+      Citation  : Mathivanan, P., Ganesh, A. B., &Venkatesan, R, "QR code–based ECG signal encryption/decryption algorithm", Cryptologia, 43(3), 233-253 (2019)
+      Publisher : Taylor & Francis
+      URL       : https://www.amrita.edu/publication/qr-code-based-ecg-signal-encryption-decryption-algorithm/
+
+  [9] QR code based color image cryptography for the secured transmission of ECG signal
+      Citation  : Mathivanan, P., & Ganesh, "QR code based color image cryptography for the secured transmission of ECG signal", Multimedia Tools and Applications, 78(6), 6763-6786 (2019)
+      Publisher : Springer
+      URL       : https://www.amrita.edu/publication/qr-code-based-color-image-cryptography-for-the-secured-transmission-of-ecg-signal/
+
+  [10] Biometric Authentication for Gender Classification Techniques: A Review
+      Citation  : Mathivanan, P., &Poornima, K, "Biometric Authentication for Gender Classification Techniques: A Review", Journal of The Institution of Engineers (India): Series B	99(1), 79-85
+      Publisher : Springer
+      URL       : https://www.amrita.edu/publication/biometric-authentication-for-gender-classification-techniques-a-review/
+
+  [11] QR code based patient data protection in ECG steganography
+      Citation  : Mathivanan P, Edward Jero S, Ramu P, Balaji Ganesh A. QR code based patient data protection in ECG steganography. Australas Phys Eng Sci Med. 2018 Dec;41(4):1057-1068. doi: 10.1007/s13246-018-0695-y. Epub 2018 Nov 5. PMID: 30397899.
+      Publisher : Australasian physical & engineering sciences in medicine
+      URL       : https://www.amrita.edu/publication/qr-code-based-patient-data-protection-in-ecg-steganography/
+
+  [12] Watershed algorithm based segmentation for handwritten text identification
+      Citation  : Mathivanan, P., Ganesamoorthy, B., &Maran, P, "Watershed algorithm based segmentation for handwritten text identification", ICTACT Journal on Image and Video processing	4(03), 767-772
+      Publisher : ICTACT Journal on Image and Video processing
+      URL       : https://www.amrita.edu/publication/watershed-algorithm-based-segmentation-for-handwritten-text-identification/
+
+  [13] Conversion of 2D Stegano Images into a 3D Stereo Image using RANSAC
+      Citation  : M. Shrikalaa, P. Mathivanan and J. S. Leena Jasmine, "Conversion of 2D stegano images into a 3D stereo iniage using RANSAC," 2013 IEEE Conference on Information & Communication Technologies, Thuckalay, India, 2013, pp. 686-690, doi: 10.1109/CICT.2013.6558182.
+      Publisher : IEEE
+      URL       : https://www.amrita.edu/publication/conversion-of-2d-stegano-images-into-a-3d-stereo-image-using-ransac/
+
+  [14] Design of Control Circuit for Torsion Bar Testing Machine
+      Citation  : P. Maran, Madhankumar, E., and Mathivanan, P., “Design of Control Circuit for Torsion Bar Testing Machine”, in International Conference & Workshop on Recent Trends in Technology, 2012.
+      Publisher : International Conference  Workshop on Recent Trends in Technology
+      URL       : https://www.amrita.edu/publication/design-of-control-circuit-for-torsion-bar-testing-machine/
+
+──────────────────────────────────────────────────────────────────────
+  TEXT BOOKS AUTHORED
+──────────────────────────────────────────────────────────────────────
+Memberships of Professional Bodies
+IEI professional body Associate Member–AM1556323
+Association of Engineers (IAENG)-Member No: 154584
+
+
+──────────────────────────────────────────────────────────────────────
+  ACHIEVEMENTS & AWARDS
+──────────────────────────────────────────────────────────────────────
+Other Achievements
+Recognized research supervisorship of Anna University, Chennai
+Serving as Doctoral Committee member for 2 research scholars of Amrita Vishwa Vidyapeetham
+Serving as Reviewer in
+Nonlinear Dynamics- Springer
+Multimedia Tools and Application- Springer
+IET Image Processing-Willey
+Mathematics- MDPI
+Entropy-MDPI
+Physica Scripta- IOP
+Delivered several key note address on
+Nonlinear System
+Data Hiding Techniques
+Deep Learning in Health Care
+
+
+
+══════════════════════════════════════════════════════════════════════

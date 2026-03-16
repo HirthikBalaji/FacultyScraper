@@ -1,0 +1,174 @@
+══════════════════════════════════════════════════════════════════════
+  DR. SHAKTI P. JENA
+══════════════════════════════════════════════════════════════════════
+  Assistant Professor (Sl. Gd.), Department of Mechanical Engineering, School of Engineering, Chennai
+
+  Profile    : https://www.amrita.edu/faculty/shakti-p-jena/
+  Photo      : https://webfiles.amrita.edu/2025/06/shakti-p-jena.jpg
+
+  Qualification     : B. Tech., M.Tech., Ph.D
+  Research Interests: Vibration , Structural Dynamics, Statistical Process Control, Artificial Intelligence, Fracture Mechanics, Biomechanics, Robotics
+
+
+──────────────────────────────────────────────────────────────────────
+  BIOGRAPHY
+──────────────────────────────────────────────────────────────────────
+Bio Dr. Shakti P Jena currently serves as Assistant Professor (Sl. Grade) in the Department of Mechanical Engineering, Amrita School of Engineering, Amrita Vishwa Vidyapeetham, Chennai Campus. He has more than ten years of Teaching and Research Experience. He has published 35+Research Articles in Peer-reviewed International Journals (SCI, SCIE, and Scopus indexed journal) with the highest Impact Factor of 3.87 and 2 Book Chapters. In addition to that, he has conducted two International Conferences as convener, one ATAL FDP sponsored by AICTE.
+
+
+──────────────────────────────────────────────────────────────────────
+  QUALIFICATIONS
+──────────────────────────────────────────────────────────────────────
+Academic Qualifications
+2012– 2016
+Ph.D.
+National Institute of Technology, Rourkela
+Dissertation Title:
+Dynamic analysis and fault detection of multi cracked structure under moving mass using intelligent methods.
+2009 – 2011
+M. Tech. (Mechanical System Design)
+Biju Patnaik University of Technology, Rourkela
+2003 – 2007
+B.Tech (Mechanical Engineering)
+Biju Patnaik University of Technology, Rourkela.
+
+
+──────────────────────────────────────────────────────────────────────
+  EXPERIENCE
+──────────────────────────────────────────────────────────────────────
+Professional Appointments
+June 2025 to Present
+Assistant Professor (Sl. Grade),
+Amrita School of Engineering, Chennai Campus
+September 2023 – May 2025
+Associate Professor
+Nalanda Institute of Technology, Bhubaneswar
+February 2017 – August 2023
+Associate Professor
+Vardhaman College of Engineering, Hyderabad
+November 2007– July 2012
+Assistant Professor,
+Indus College of Engineering, Bhubaneswar
+
+
+──────────────────────────────────────────────────────────────────────
+  JOURNAL ARTICLES  (11 total)
+──────────────────────────────────────────────────────────────────────
+
+  [1] Application of Hybrid Fuzzy Technique for Damage Estimation in Structural Member
+      Citation  : , Application of Hybrid Fuzzy Technique for Damage Estimation in Structural Member, Jordan Journal of Mechanical and Industrial Engineering, Engineering Faculty, The Hashemite University, 2023, https://doi.org/10.59038/jjmie/170204
+      Publisher : Engineering Faculty, The Hashemite University
+      URL       : https://www.amrita.edu/publication/application-of-hybrid-fuzzy-technique-for-damage-estimation-in-structural-member/
+
+  [2] Fault detection in beam structure using adaptive immune based approach
+      Citation  : Sasmita Sahu, Shakti Jena, Fault detection in beam structure using adaptive immune based approach, Frattura ed Integrità Strutturale, Gruppo Italiano Frattura, 2023, https://doi.org/10.3221/igf-esis.67.02
+      Publisher : Gruppo Italiano Frattura
+      URL       : https://www.amrita.edu/publication/fault-detection-in-beam-structure-using-adaptive-immune-based-approach/
+
+  [3] Experimental and computational study on dynamic analysis of cracked simply supported structures under moving mass
+      Citation  : Shakti P. Jena, Cihan O. Bulut, Serpil Kurt, Experimental and computational study on dynamic analysis of cracked simply supported structures under moving mass, Frattura ed Integrità Strutturale, Gruppo Italiano Frattura, 2022, https://doi.org/10.3221/igf-esis.60.09
+      Publisher : Gruppo Italiano Frattura
+      URL       : https://www.amrita.edu/publication/experimental-and-computational-study-on-dynamic-analysis-of-cracked-simply-supported-structures-under-moving-mass/
+
+  [4] On the way to fault detection method in moving load dynamics problem by modified recurrent neural networks approach
+      Citation  : Shakti P. Jena, Dayal R. Parhi, On the way to fault detection method in moving load dynamics problem by modified recurrent neural networks approach, Mechanics & Industry, EDP Sciences, 2021, https://doi.org/10.1051/meca/2021009
+      Publisher : EDP Sciences
+      URL       : https://www.amrita.edu/publication/on-the-way-to-fault-detection-method-in-moving-load-dynamics-problem-by-modified-recurrent-neural-networks-approach/
+
+  [5] Crack detection in moving load dynamics problems based statistical process control approach
+      Citation  : Crack detection in moving load dynamics problems based statistical process control approach, Shakti P Jena and Dayal R Parhi, S Naresh Kumar, B Subbaratnam, Structural Integrity and life,20(Special),S5-S9,2020.(WOS)
+      Publisher : Structural Integrity and life
+      URL       : https://www.amrita.edu/publication/crack-detection-in-moving-load-dynamics-problems-based-statistical-process-control-approach/
+
+  [6] Structural damage detection in moving load problem using JRNNs based method
+      Citation  : Shakti P. Jena, Dayal R. Parhi, Structural damage detection in moving load problem using JRNNs based method, Journal of Theoretical and Applied Mechanics, Polish Society of Theoretical and Applied Mechanics, 2019, https://doi.org/10.15632/jtam-pl/110125
+      Publisher : Polish Society of Theoretical and Applied Mechanics
+      URL       : https://www.amrita.edu/publication/structural-damage-detection-in-moving-load-problem-using-jrnns-based-method/
+
+  [7] Fault Detection in Cracked Structure under Moving Load using RNNs based Approach
+      Citation  : SHAKTI JENA, Dayal Parhi, Fault Detection in Cracked Structure under Moving Load using RNNs based Approach, Scientia Iranica, SciTech Solutions, 2019, https://doi.org/10.24200/sci.2019.50363.1657
+      Publisher : SciTech Solutions
+      URL       : https://www.amrita.edu/publication/fault-detection-in-cracked-structure-under-moving-load-using-rnns-based-approach/
+
+  [8] Dynamic and experimental analysis on response of multi-cracked structures carrying transit mass
+      Citation  : Dayal R Parhi, Shakti P Jena, Dynamic and experimental analysis on response of multi-cracked structures carrying transit mass, Proceedings of the Institution of Mechanical Engineers, Part O: Journal of Risk and Reliability, SAGE Publications, 2016, https://doi.org/10.1177/1748006x16682605
+      Publisher : SAGE Publications
+      URL       : https://www.amrita.edu/publication/dynamic-and-experimental-analysis-on-response-of-multi-cracked-structures-carrying-transit-mass/
+
+  [9] Comparative study on cracked beam with different types of cracks carrying moving mass
+      Citation  : Shakti P. Jena, Dayal R. Parhi, Devasis Mishra, Comparative study on cracked beam with different types of cracks carrying moving mass, Structural Engineering and Mechanics, Techno-Press, 2015, https://doi.org/10.12989/sem.2015.56.5.797
+      Publisher : Techno-Press
+      URL       : https://www.amrita.edu/publication/comparative-study-on-cracked-beam-with-different-types-of-cracks-carrying-moving-mass/
+
+  [10] Dynamic Deflection of a Cantilever Beam Carrying Moving Mass
+      Citation  : Shakti P. Jena, D.R. Parhi, Dynamic Deflection of a Cantilever Beam Carrying Moving Mass, Applied Mechanics and Materials, Trans Tech Publications, Ltd., 2014, https://doi.org/10.4028/www.scientific.net/amm.592-594.1040
+      Publisher : Trans Tech Publications, Ltd.
+      URL       : https://www.amrita.edu/publication/dynamic-deflection-of-a-cantilever-beam-carrying-moving-mass/
+
+  [11] Parametric Study on the Response of Cracked Structure Subjected to Moving Mass
+      Citation  : Parametric Study on the Response of Cracked Structure Subjected to Moving Mass, Shakti. P Jena and Dayal. R. Parhi, Journal of Vibration Engineering and Technology, Vol-5(1), pp.11-19, 2016
+      Publisher : Journal of Vibration Engineering and Technology
+      URL       : https://www.amrita.edu/publication/parametric-study-on-the-response-of-cracked-structure-subjected-to-moving-mass/
+
+──────────────────────────────────────────────────────────────────────
+  CONFERENCE PROCEEDINGS  (8 total)
+──────────────────────────────────────────────────────────────────────
+
+  [1] A Statistical Method-Based Auto-Fitted Genetic Algorithm for Damage Diagnosis
+      Citation  : Sasmita Sahu, Monalisa Das, Shakti P. Jena, Rita Kumari Sahu, Bijaya Bijeta Nayak, Dayal R. Parhi, A Statistical Method-Based Auto-Fitted Genetic Algorithm for Damage Diagnosis, Lecture Notes in Mechanical Engineering, Springer Nature Singapore, 2024, https://doi.org/10.1007/978-981-97-6732-8_7
+      Publisher : Springer Nature Singapore
+      URL       : https://www.amrita.edu/publication/a-statistical-method-based-auto-fitted-genetic-algorithm-for-damage-diagnosis/
+
+  [2] A Study on Critical Speed Analysis of Rotating Shaft
+      Citation  : , A Study on Critical Speed Analysis of Rotating Shaft, NanoWorld Journal, United Scientific Group, 2023, https://doi.org/10.17756/nwj.2023-s4-054
+      Publisher : United Scientific Group
+      URL       : https://www.amrita.edu/publication/a-study-on-critical-speed-analysis-of-rotating-shaft/
+
+  [3] Modeling and structural analysis of composite marine propeller
+      Citation  : G. Vikas Reddy, B. Venkatesh, P. Sai Sirisha, S. Venukumar, Modeling and structural analysis of composite marine propeller, AIP Conference Proceedings, AIP Publishing, 2022, https://doi.org/10.1063/5.0126519
+      Publisher : AIP Publishing
+      URL       : https://www.amrita.edu/publication/modeling-and-structural-analysis-of-composite-marine-propeller/
+
+  [4] Dynamic behavior of structure subjected to travelling mass with different types of cracks
+      Citation  : Dynamic behavior of structure subjected to travelling mass with different types of cracks, Shakti P Jena, Sasmita Sahu, Dayal R Parhi, S Naresh Kumar, 28th International Congress on Sound and Vibration during July 24-28, 2022. Proceedings of the International Congress on Sound and Vibration: Published by Society of Acoustics, Singapore, ISBN 978-981-18-5070-7
+      Publisher : Society of Acoustics
+      URL       : https://www.amrita.edu/publication/dynamic-behavior-of-structure-subjected-to-travelling-mass-with-different-types-of-cracks/
+
+  [5] Dynamic Behavior of Ropeway String
+      Citation  : Shakti P Jena, Mohd Ibrahim, B. Subbaratnam, S Naresh Kumar, Dynamic Behavior of Ropeway String, IOP Conference Series: Materials Science and Engineering, IOP Publishing, 2020, https://doi.org/10.1088/1757-899x/998/1/012068
+      Publisher : IOP Publishing
+      URL       : https://www.amrita.edu/publication/dynamic-behavior-of-ropeway-string/
+
+  [6] Dynamic Behavior of String Subjected to Travelling Mass
+      Citation  : Shakti P. Jena, S. Naresh Kumar, Hemanth Cheedella, Dynamic Behavior of String Subjected to Travelling Mass, Volume 1: Compressors, Fans, and Pumps; Turbines; Heat Transfer; Structures and Dynamics, American Society of Mechanical Engineers, 2019, https://doi.org/10.1115/gtindia2019-2608
+      Publisher : American Society of Mechanical Engineers
+      URL       : https://www.amrita.edu/publication/dynamic-behavior-of-string-subjected-to-travelling-mass/
+
+  [7] Crack detection in structure under moving load using statistical process control based approach
+      Citation  : Crack detection in structure under moving load using statistical process control based approach, 13th International Conference on vibration problem, Shakti P Jena, Dayal R Parhi and B Subaratnam, 29th November-2nd December 2017, IIT, Guwahati.
+      Publisher : 13th International Conference on vibration problem
+      URL       : https://www.amrita.edu/publication/crack-detection-in-structure-under-moving-load-using-statistical-process-control-based-approach/
+
+  [8] Parametric Evaluation on the Response of Damaged Simple Supported Structure Under Transit Mass
+      Citation  : Shakti P. Jena, Dayal R. Parhi, B. Subbaratnam, Parametric Evaluation on the Response of Damaged Simple Supported Structure Under Transit Mass, Volume 2: Structures and Dynamics; Renewable Energy (Solar, Wind); Inlets and Exhausts; Emerging Technologies (Hybrid Electric Propulsion, UAV, ...); GT Operation and Maintenance; Materials and Manufacturing (Including Coatings, Composites, CMCs, Additive Manufacturing); Analytics and Digital Solutions for Gas Turbines/Rotating Machinery, American Society of Mechanical Engineers, 2017, https://doi.org/10.1115/gtindia2017-4537
+      Publisher : American Society of Mechanical Engineers
+      URL       : https://www.amrita.edu/publication/parametric-evaluation-on-the-response-of-damaged-simple-supported-structure-under-transit-mass/
+
+──────────────────────────────────────────────────────────────────────
+  TEXT BOOKS AUTHORED
+──────────────────────────────────────────────────────────────────────
+Patent
+Innovative cryogenic treated end milling cutter (Application No.202241051902 A, India, published on 23rd September, 2022 by M VishnuVardhan, P S Rao, S Ananath, Shakti P Jena, B Dhanraj
+
+
+
+──────────────────────────────────────────────────────────────────────
+  CONFERENCES ORGANIZED
+──────────────────────────────────────────────────────────────────────
+Technical Skills
+MATLAB
+SCILAB
+ANSYS (Workbench)
+
+
+══════════════════════════════════════════════════════════════════════

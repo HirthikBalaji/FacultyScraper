@@ -1,0 +1,230 @@
+══════════════════════════════════════════════════════════════════════
+  DR. M. AJITHKUMAR
+══════════════════════════════════════════════════════════════════════
+  Assistant Professor
+
+  Email      : m_ajithkumar@ch.amrita.edu
+  Profile    : https://www.amrita.edu/faculty/m-ajithkumar/
+  Scopus     : https://www.scopus.com/authid/detail.uri?authorId=58138803600
+  Photo      : https://webfiles.amrita.edu/2025/01/dr-m-ajithkumar-chennai.jpg
+
+  Qualification     : BSc, MSc, Ph. D
+  Research Interests: Mathematical Modeling, Artificial neural networks, Bio-fluid dynamics, Partial differential equations, Magnetohydrodynamics, Peristaltic transport, Heat and mass transfer, Computational simulation.
+
+
+──────────────────────────────────────────────────────────────────────
+  BIOGRAPHY
+──────────────────────────────────────────────────────────────────────
+Bio Dr. M. Ajithkumar serves as an Assistant Professor of Mathematics in the Department of Science and Humanities, School of Engineering, at Amrita Vishwa Vidyapeetham, Chennai Campus. He holds a Ph.D. in Applied Mathematics (Biofluid Dynamics) from Vellore Institute of Technology (VIT), Vellore, where his doctoral research, titled “Heat and Mass Transfer Analysis on Peristaltic Transport of Hydromagnetic Nanofluids Through Porous Flexible Channels,” made significant contributions to the understanding of complex fluid dynamics. He also earned his Master’s and bachelor’s degrees in mathematics from Thiruvalluvar University, Vellore, achieving the prestigious “ Late Prof. Rajkumar Gold Medal” for securing the top rank in his undergraduate program. Dr. Ajithkumar brings over 3.5 years of robust academic and research experience to his role, marked by a keen focus on interdisciplinary exploration. His research interests bridge the domains of fluid dynamics, Artificial Neural Networks, and the mathematical modeling of biofluids and industrial fluids, with applications in diverse flow configurations. He has authored 21 high-impact research articles in internationally reputed journals and has actively participated in more than 30 professional events, including presenting papers at 7 academic conferences. A passionate educator and dedicated scholar, Dr. Ajithkumar has consistently demonstrated strong leadership by successfully organizing and coordinating academic and professional events.
+
+
+──────────────────────────────────────────────────────────────────────
+  QUALIFICATIONS
+──────────────────────────────────────────────────────────────────────
+Qualification/Experience
+Qualification:
+Ph.D (Applied Mathematics)
+Duration: 2021-2024
+Institute: Vellore Institute of Technology (VIT), Vellore, India.
+Thesis Title: Heat and Mass Transfer Analysis on Peristaltic Transport of Hydromagnetic Nanofluids Through Porous Flexible Channels.
+Class obtained: First Class with Distinction
+MSc (Mathematics)
+Duration: 2018–2020
+Institute: Thiruvalluvar University, Vellore, India.
+Class obtained: First Class with Distinction
+BSc (Mathematics)
+Duration: 2015–2018
+Institute: Thiruvalluvar University, Vellore, India.
+Class obtained: First Class with Distinction
+Academic Experience:
+December 2024 to Present
+Assistant Professor, Amrita Vishwa Vidyapeetham, Chennai.
+June 2024 – November 2024
+Assistant Professor, KL University, Vaddeswaram, Guntur.
+March 2021 – February 2024
+Assistant Professor, Vellore Institute of Technology, Vellore.
+
+
+──────────────────────────────────────────────────────────────────────
+  EXPERIENCE
+──────────────────────────────────────────────────────────────────────
+Awards and Recognitions
+Recipient of a Raman Research Award for publication in SCI journals for the academic year 2023-2024 at Vellore Institute of Technology, Vellore.
+Recipient of a Raman Research Award for publication in SCI journals for the academic year 2022-2023 at Vellore Institute of Technology, Vellore.
+Recipient of a Late Prof. Rajkumar Gold Medal to the student who secured the highest marks for the academic year 2017-2018 in Voorhees College, Vellore.
+Recipient of a Dr. J.C.R. Mathew Endavend Scholarship Award to the best outgoing student for the academic year 2016-2017 in Voorhees College, Vellore.
+
+
+──────────────────────────────────────────────────────────────────────
+  JOURNAL ARTICLES  (19 total)
+──────────────────────────────────────────────────────────────────────
+
+  [1] Peristaltic Flow of Bioconvective Ree–Eyring Nanofluid Through an Inclined Elastic Channel with Partial Slip Effects
+      Citation  : Ajithkumar, M., P. Lakshminarayana, and K. Vajravelu. "Peristaltic flow of bioconvective Ree–Eyring nanofluid through an inclined elastic channel with partial slip effects." Journal of Applied Physics 134, no. 15 (2023).
+      Publisher : American Institute of Physics
+      URL       : https://www.amrita.edu/publication/peristaltic-flow-of-bioconvective-ree-eyring-nanofluid-through-an-inclined-elastic-channel-with-partial-slip-effects/
+
+  [2] Peristaltic Flow of a Bioconvective Sutterby Nanofluid in a Flexible Microchannel with Compliant walls: Application to Hemodynamic Instability
+      Citation  : Ajithkumar, M., K. Vajravelu, G. Sucharitha, and P. Lakshminarayana. "Peristaltic flow of a bioconvective sutterby nanofluid in a flexible microchannel with compliant walls: Application to hemodynamic instability." Physics of Fluids 35, no. 12 (2023).
+      Publisher : American Institute of Physics
+      URL       : https://www.amrita.edu/publication/peristaltic-flow-of-a-bioconvective-sutterby-nanofluid-in-a-flexible-microchannel-with-compliant-walls-application-to-hemodynamic-instability/
+
+  [3] Magneto-Williamson nanofluid flow past a wedge with activation energy: Buongiorno model
+      Citation  : Reddy, M. Vinodkumar, M. Ajithkumar, Showkat Ahmad Lone, Farhan Ali, P. Lakshminarayana, and Anwar Saeed. "Magneto-Williamson nanofluid flow past a wedge with activation energy: Buongiorno model." Advances in Mechanical Engineering 16, no. 1 (2024): 16878132231223027.
+      Publisher : SAGE Publications
+      URL       : https://www.amrita.edu/publication/magneto-williamson-nanofluid-flow-past-a-wedge-with-activation-energy-buongiorno-model/
+
+  [4] Magnetohydrodynamic Stagnation Point Flow of Williamson Hybrid Nanofluid via Stretching Sheet in a Porous Medium with Heat Source and Chemical Reaction
+      Citation  : Vinodkumar Reddy, Mulinti, Moorthi Ajithkumar, Syed Sohaib Bin Zafar, Muhammad Faizan, Farhan Ali, and Pallavarapu Lakshminarayana. "Magnetohydrodynamic stagnation point flow of Williamson hybrid nanofluid via stretching sheet in a porous medium with heat source and chemical reaction." Proceedings of the Institution of Mechanical Engineers, Part E: Journal of Process Mechanical Engineering (2024): 09544089241239583.
+      Publisher : SAGE Publications
+      URL       : https://www.amrita.edu/publication/magnetohydrodynamic-stagnation-point-flow-of-williamson-hybrid-nanofluid-via-stretching-sheet-in-a-porous-medium-with-heat-source-and-chemical-reaction/
+
+  [5] Hydromagnetic Peristaltic Flow of Convective Casson Nanofluid Through a Vertical Porous Channel Under the Influence of Ohmic Heating and Viscous Dissipation Effects
+      Citation  : Vardagala, Jagadesh, Sreenadh Sreedharamalle, Ajithkumar Moorthi, Sucharitha Gorintla, and Lakshminarayana Pallavarapu. "Hydromagnetic peristaltic flow of convective Casson nanofluid through a vertical porous channel under the influence of Ohmic heating and viscous dissipation effects." World Journal of Engineering (2024).
+      Publisher : Emerald
+      URL       : https://www.amrita.edu/publication/hydromagnetic-peristaltic-flow-of-convective-casson-nanofluid-through-a-vertical-porous-channel-under-the-influence-of-ohmic-heating-and-viscous-dissipation-effects/
+
+  [6] Catalytic Effects on Peristaltic Flow of Jeffrey Fluid Through a Flexible Porous Duct Under Oblique Magnetic Field: Application in Biomimetic Pumps for Hazardous Materials
+      Citation  : Ajithkumar, M., S. Kuharat, O. Anwar Bég, G. Sucharitha, and P. Lakshminarayana. "Catalytic effects on peristaltic flow of Jeffrey fluid through a flexible porous duct under oblique magnetic field: Application in biomimetic pumps for hazardous materials." Thermal Science and Engineering Progress 49 (2024): 102476.
+      Publisher : Elsevier
+      URL       : https://www.amrita.edu/publication/catalytic-effects-on-peristaltic-flow-of-jeffrey-fluid-through-a-flexible-porous-duct-under-oblique-magnetic-field-application-in-biomimetic-pumps-for-hazardous-materials/
+
+  [7] Analysis of Entropy Generation and Activation Energy on a Convective MHD Carreau–Yasuda Nanofluid Flow Over a Sheet
+      Citation  : Vinodkumar Reddy, M., K. Vajravelu, M. Ajithkumar, G. Sucharitha, and P. Lakshminarayana. "Analysis of entropy generation and activation energy on a convective MHD Carreau–Yasuda nanofluid flow over a sheet." Modern Physics Letters B (2024): 2450266.
+      Publisher : World Scientific Publishing Company
+      URL       : https://www.amrita.edu/publication/analysis-of-entropy-generation-and-activation-energy-on-a-convective-mhd-carreau-yasuda-nanofluid-flow-over-a-sheet/
+
+  [8] Investigation of a Conducting Casson Fluid Flow Through a Porous Flexible Microfluidic Channel with Catalytic Effects: Application in Pharmaceutical Fluid Processing
+      Citation  : Ajithkumar, M., K. Vajravelu, G. Sucharitha, and P. Lakshminarayana. "Investigation of a conducting Casson fluid flow through a porous flexible microfluidic channel with catalytic effects: application in pharmaceutical fluid processing." The European Physical Journal Plus 139, no. 3 (2024): 265.
+      Publisher : Springer Berlin Heidelberg
+      URL       : https://www.amrita.edu/publication/investigation-of-a-conducting-casson-fluid-flow-through-a-porous-flexible-microfluidic-channel-with-catalytic-effects-application-in-pharmaceutical-fluid-processing/
+
+  [9] Numerical Exploration of the Peristaltic Flow of MHD Jeffrey Nanofluid Through a non-uniform Porous Channel With Arrhenius Activation Energy
+      Citation  : Jagadesh, V., S. Sreenadh, M. Ajithkumar, P. Lakshminarayana, and G. Sucharitha. "Numerical exploration of the peristaltic flow of MHD Jeffrey nanofluid through a non-uniform porous channel with Arrhenius activation energy." Numerical Heat Transfer, Part A: Applications (2024): 1-15.
+      Publisher : Taylor & Francis
+      URL       : https://www.amrita.edu/publication/numerical-exploration-of-the-peristaltic-flow-of-mhd-jeffrey-nanofluid-through-a-non-uniform-porous-channel-with-arrhenius-activation-energy/
+
+  [10] Investigation of Convective Peristaltic flow of non-Newtonian Fluids through a non-uniform Tapered Porous Conduit with Ohmic heating and Viscous Dissipation
+      Citation  : Ajithkumar, M., P. Lakshminarayana, G. Sucharitha, and K. Vajravelu. "Investigation of convective peristaltic flow of non-Newtonian fluids through a non-uniform tapered porous conduit with Ohmic heating and viscous dissipation." International Journal of Modelling and Simulation (2024): 1-14.
+      Publisher : Taylor & Francis
+      URL       : https://www.amrita.edu/publication/investigation-of-convective-peristaltic-flow-of-non-newtonian-fluids-through-a-non-uniform-tapered-porous-conduit-with-ohmic-heating-and-viscous-dissipation/
+
+  [11] Bioconvective peristaltic transport of hydromagnetic Sutterby nanofluid through a chemically activated porous channel with gyrotactic microorganisms
+      Citation  : Ajithkumar, M., R. Meenakumari, G. Sucharitha, M. Vinodkumar Reddy, Khurram Javid, and P. Lakshminarayana. "Bioconvective peristaltic transport of hydromagnetic Sutterby nanofluid through a chemically activated porous channel with gyrotactic microorganisms." Journal of Applied Physics 135, no. 19 (2024).
+      Publisher : AIP Publishing
+      URL       : https://www.amrita.edu/publication/bioconvective-peristaltic-transport-of-hydromagnetic-sutterby-nanofluid-through-a-chemically-activated-porous-channel-with-gyrotactic-microorganisms/
+
+  [12] Convective Peristaltic Pumping of MHD Ree-Eyring Nanofluid in a Chemically Reacting Flexible Divergent Channel with Activation Energy and Radiation
+      Citation  : Jagadesh, V., S. Sreenadh, M. Ajithkumar, G. Sucharitha, and P. Lakshminarayana. "Convective peristaltic pumping of MHD Ree-Eyring nanofluid in a chemically reacting flexible divergent channel with activation energy and radiation." Radiation Effects and Defects in Solids (2024): 1-16.
+      Publisher : Taylor & Francis
+      URL       : https://www.amrita.edu/publication/convective-peristaltic-pumping-of-mhd-ree-eyring-nanofluid-in-a-chemically-reacting-flexible-divergent-channel-with-activation-energy-and-radiation/
+
+  [13] A Theoretical Analysis of the Ternary Hybrid nano-fluid with Williamson Fluid Model
+      Citation  : Publisher :Elsevier
+      Publisher : Elsevier
+      URL       : https://www.amrita.edu/publication/a-theoretical-analysis-of-the-ternary-hybrid-nano-fluid-with-williamson-fluid-model/
+
+  [14] Numerical treatment of entropy generation in convective MHD Williamson nanofluid flow with Cattaneo–Christov heat flux and suction/injection
+      Citation  : Reddy, M. Vinodkumar, K. Vajravelu, M. Ajithkumar, G. Sucharitha, and P. Lakshminarayana. "Numerical treatment of entropy generation in convective MHD Williamson nanofluid flow with Cattaneo–Christov heat flux and suction/injection." International Journal of Modelling and Simulation (2024): 1-18.
+      Publisher : Taylor & Francis
+      URL       : https://www.amrita.edu/publication/numerical-treatment-of-entropy-generation-in-convective-mhd-williamson-nanofluid-flow-with-cattaneo-christov-heat-flux-and-suction-injection/
+
+  [15] A Numerical Simulation of the Magneto-Micropolar Nanofluid Flow Configured by the Stimulus Energies and Chemical Interaction
+      Citation  : Ajithkumar, M., N. Ravi Kumar, Jintu Mani Nath, M. Vinodkumar Reddy, and Tusar Kanti Das. "A numerical simulation of the magneto-micropolar nanofluid flow configured by the stimulus energies and chemical interaction." Journal of Computational and Theoretical Transport 53, no. 7 (2024): 469-489.
+      Publisher : Taylor & Francis
+      URL       : https://www.amrita.edu/publication/a-numerical-simulation-of-the-magneto-micropolar-nanofluid-flow-configured-by-the-stimulus-energies-and-chemical-interaction/
+
+  [16] A study on bioconvective peristaltic flow of a Casson nanofluid in a porous uniform/ non-uniform flexible conduit
+      Citation  : Ajithkumar, M., and P. Lakshminarayana. "A study on bioconvective peristaltic flow of a Casson nanofluid in a porous uniform/non‐uniform flexible conduit." ZAMM‐Journal of Applied Mathematics and Mechanics/Zeitschrift für Angewandte Mathematik und Mechanik 104, no. 12 (2024): e202300007.
+      URL       : https://www.amrita.edu/publication/a-study-on-bioconvective-peristaltic-flow-of-a-casson-nanofluid-in-a-porous-uniform-non-uniform-flexible-conduit/
+
+  [17] MHD Peristaltic Flow of Chemically Reactive Casson Nanofluid in a Nonuniform Porous Inclined Flexible Channel With Cross-Diffusion Effects
+      Citation  : Publisher :World Scientific
+      Publisher : World Scientific
+      URL       : https://www.amrita.edu/publication/mhd-peristaltic-flow-of-chemically-reactive-casson-nanofluid-in-a-nonuniform-porous-inclined-flexible-channel-with-cross-diffusion-effects/
+
+  [18] Peristaltic transport of MHD Ree–Eyring fluid through a flexible channel under the influence of activation energy
+      Citation  : Ajithkumar, M., P. Lakshminarayana, and K. Vajravelu. "Peristaltic transport of MHD Ree–Eyring fluid through a flexible channel under the influence of activation energy." Physics of Fluids 35, no. 6 (2023).
+      Publisher : American Institute of Physics
+      URL       : https://www.amrita.edu/publication/peristaltic-transport-of-mhd-ree-eyring-fluid-through-a-flexible-channel-under-the-influence-of-activation-energy/
+
+  [19] Diffusion effects on mixed convective peristaltic flow of a bi-viscous Bingham nanofluid through a porous medium with convective boundary conditions
+      Citation  : Ajithkumar, M., Pallavarapu Lakshminarayana, and Kuppalapalle Vajravelu. "Diffusion effects on mixed convective peristaltic flow of a bi-viscous Bingham nanofluid through a porous medium with convective boundary conditions." Physics of Fluids 35, no. 3 (2023).
+      Publisher : AIP Publishing
+      URL       : https://www.amrita.edu/publication/diffusion-effects-on-mixed-convective-peristaltic-flow-of-a-bi-viscous-bingham-nanofluid-through-a-porous-medium-with-convective-boundary-conditions/
+
+──────────────────────────────────────────────────────────────────────
+  TEXT BOOKS AUTHORED
+──────────────────────────────────────────────────────────────────────
+Conferences and Workshops
+Participated in the “SERB Sponsored 4th International Conference on Advanced Trends in Computational Engineering Mathematics (ICATCEM-2024)” organized by KL University, Vaddeswaram, Guntur, India. during July 9
+th
+to 13
+th
+, 2024.
+Presented a paper in the “International Conference on Recent Advances in Fluid Mechanics and Nanoelectronics (ICRAFMN-2023)” organized by Manipal Institute of Technology, Bengaluru, India. during July 12
+th
+to 14
+th
+, 2023.
+Presented a paper in the “International Conference on Modelling, Simulation and Optimization of Energy Systems (MSOES 2023)” organized by Canadian University Dubai, UAE and DR. B. R. Ambedkar National Institute of Technology, Jalandhar, Punjab, India. held on 17
+th
+to 18
+th
+June 2023.
+Presented a paper in the “International Conference on Applied Mathematical Sciences (ICAMS-2022)” organized by J. J. College of Arts and Science (Autonomous), Pudukkottai, Tamilnadu, India. during December 21
+st
+to 22
+nd
+, 2022.
+Presented a paper in the “International Conference on Recent Advances in Mathematical Fluid Dynamics (ICRAMDF-2022)” organized by Malaviya National Institute Technology, Jaipur, Rajasthan, India. during December 2
+nd
+to 4
+th
+, 2022.
+Presented a paper in the “International Conference on Mathematical Modelling Analysis and Computing (MMAC-2022)” organized by Thiruvalluvar University, Vellore, Tamilnadu, India. during September 14
+th
+to 16
+th
+, 2022.
+Presented a paper in the “International Conference on Mathematical Analysis and Applications (ICOMAA-2022)” organized by the University of Kalyani, West Bengal, India. during June 28
+th
+to 29
+th
+, 2022.
+Presented a paper in the “3rd International Conference on Mathematical Techniques and Applications (ICMTA-2022)” organized by SRM Institute of Science and Technology, Kattankulathur, Tamilnadu, India. held on 23
+rd
+to 25
+th
+March 2022.
+Participated in one day “National Seminar on Algebra and Graph theory” organized by PG and Research Department of Mathematics, C. Abdul Hakeem College (Autonomous), Melvisharam, Vellore on February 29
+th
+, 2020.
+Participated in the “International Seminar on Inventive Scenario in Modern Mathematics” Organized by the Department of Mathematics, Voorhees College, Vellore held on August 20
+th
+, 2019.
+Participated in the One Day “National Level Seminar on Recent Trends in Discrete Mathematics” organized by the Department of Mathematics, DKM College, Vellore held on January 25
+th
+, 2019.
+
+
+──────────────────────────────────────────────────────────────────────
+  ACHIEVEMENTS & AWARDS
+──────────────────────────────────────────────────────────────────────
+Miscellaneous
+Memberships of Professional bodies
+International Association of Engineers (IAENG) – Lifetime Membership
+Institute For Educational Research and Publication (IFERP) – Lifetime Membership
+Programs Organized
+Coordinated the SAMYAK Event “Miracles of Mathematics”. The event took place on 4th October 2024, at KL University, Vijayawada.
+Served as an organizing team member for SERB Sponsored 4th International Conference on Advanced Trends in Computational Engineering Mathematics (ICATCEM-2024), which was held on 9th – 13th July 2024 at the KL University, Vijayawada.
+Served as an organizing team member for VIT Mathematical Meet-2024. The event took place on 27th January 2024 at Vellore Institute of Technology, Vellore.
+Served as an organizing team member for VIT Mathematical Meet-2023. The event took place on 7th January 2023 at Vellore Institute of Technology, Vellore.
+Served as an organizing team member for VIT MATHFEST-2022. The event took place on 22nd December 2022 at Vellore Institute of Technology, Vellore.
+Current Journal Role (Reviewer)
+Physics of Fluids (Q1, American Institute of Physics)
+Case Studies in Thermal Engineering (Q1, Elsevier)
+
+
+
+══════════════════════════════════════════════════════════════════════

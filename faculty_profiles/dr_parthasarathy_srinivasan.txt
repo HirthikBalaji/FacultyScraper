@@ -1,0 +1,357 @@
+══════════════════════════════════════════════════════════════════════
+  DR. PARTHASARATHY SRINIVASAN
+══════════════════════════════════════════════════════════════════════
+  Assistant Professor (Sr. Gr.),  Department of Electronics and Communication Engineering, School of Engineering, Chennai
+
+  Email      : s_parthasarathy@ch.amrita.edu
+  Profile    : https://www.amrita.edu/faculty/s-parthasarathy/
+  Photo      : https://webfiles.amrita.edu/2025/01/dr-parthasarath-asst-ece-chennai.jpg
+
+  Qualification     : M.Tech., Ph.D
+  Research Interests: Resource Persons in FDPs
+
+
+──────────────────────────────────────────────────────────────────────
+  BIOGRAPHY
+──────────────────────────────────────────────────────────────────────
+Bio Dr. Parthasarathy Srinivasan is currently serving as an Assistant Professor (Senior Grade) in the Department of Electronics and Communication Engineering, Amrita School of Engineering, Amrita Vishwa Vidyapeetham, Tiruvallur, Chennai, Since July 2021. Earlier, he was working as a Post-Doctoral Research Fellow in the Institute of Nano Science and Technology (INST), Mohali, Punjab, India. He received his Ph.D. and M.Tech. Degrees in Nanoelectronics from SASTRA Deemed University, Thanjavur, India in the year 2020 and 2015, respectively. He received his B.E. degree in Electronics and Communication Engineering in the year 2013. His current research work includes the development of gas/chemical sensors using different nanostructures of metal oxides, metal sulfides, 2-D materials (carbon nitrides), and other organic/inorganic materials towards human exhaled breath analysis. He is working on the fabrication of different types of photo-activated heterostructures towards sensing various VOCs and humidity. In addition, he has been working on the development of a chemo-sensors array (electronic nose) for the quality assessment of food items. He has published more than 30 research articles along with various book chapters to his credit in the areas of gas/chemical, electrochemical and photoluminescence biosensors towards food quality, and health care applications. He has received project grant from Department of Science and Technology- Science and Engineering Research Board- DST-SERB.He has been honored and received Young Scientist Award- 2022 by International Association of Advanced Materials (IAAM). He has been serving as topic guest editor for the journal Frontiers in Nanotechnology and been serving as the reviewer for various journals.He has also received CSIR Senior Research Fellowship and DST Junior Research Fellowship during his doctoral research from Prof. C.N.R Rao. He has received 4 best poster presentation awards in various national and international conferences.He has been served as a resource person/ key speaker in various national and international conferences.
+
+
+──────────────────────────────────────────────────────────────────────
+  QUALIFICATIONS
+──────────────────────────────────────────────────────────────────────
+Academic Qualifications
+Degree and Specialization
+Institute
+CGPA/Class
+Year
+Ph.D. in Nanoelectronics- Sensor Development
+Dissertation Title
+:
+Design and Development of an Electronic Nose for Food Quality Assessment
+SASTRA Deemed University, Thanjavur, Tamilnadu, India.
+2020
+M.Tech.in Nanoelectronics
+First class with Distinction (University second rank holder)
+2015
+B.E. in Electronics & Communication Engineering
+Arasu Engineering College, Kumbakonam, Thanjavur, Tamilnadu, India.
+First Class
+2013
+
+
+──────────────────────────────────────────────────────────────────────
+  EXPERIENCE
+──────────────────────────────────────────────────────────────────────
+Professional Appointments
+Position Institute Duration
+Assistant Professor-ECE AMRITA Vishwa Vidyapeetham, Chennai, India July 2021 onwards
+Post-Doctoral Research Fellow Institute of Nanoscience and Technology, Mohali, Punjab, India March 2021-July 2021
+SASTRA Teaching Assistant
+SASTRA Deemed University, Thanjavur, India April 2019- March 2020
+CSIR Senior Research Fellow April 2017- March 2019
+DST Junior Research Fellow July 2015- March 2017
+
+
+──────────────────────────────────────────────────────────────────────
+  JOURNAL ARTICLES  (31 total)
+──────────────────────────────────────────────────────────────────────
+
+  [1] Spray deposited zirconia nanostructures as the chemiresistive probe for methylamine vapour: Is highly selective and sensitive electronic nose, viable?
+      Citation  : R. Pandeeswari, Parthasarathy Srinivasan, Deena Sivakumar, T. Sonia, Moorthi Pichumani, and B.G. Jeyaprakash, “Spray deposited zirconia nanostructures as the chemiresistive probe for methylamine vapour: Is highly selective and sensitive electronic nose, viable?” Materials Science and Engineering: B 305(2024)117420(IF: 3.6)
+      Publisher : Elsevier BV
+      URL       : https://www.amrita.edu/publication/spray-deposited-zirconia-nanostructures-as-the-chemiresistive-probe-for-methylamine-vapour-is-highly-selective-and-sensitive-electronic-nose-viable/
+
+  [2] A Critical Insight into Porous Organic Polymers (POPs) and its Perspectives for Next-Generation Chemi-resistive Exhaled Breath Sensing: A State-of-the-Art Review
+      Citation  : Parthasarathy Srinivasan, Kirti Dhingra, and Kamalakannan Kailasam, “A Critical Insight into Porous Organic Polymers (POPs) and its Perspectives for Next-Generation Chemi-resistive Exhaled Breath Sensing: A State-of-the-Art Review”, Journal of Materials Chemistry A 11(2023)17418-17451(IF: 14.511)
+      Publisher : Journal of Materials Chemistry A
+      URL       : https://www.amrita.edu/publication/a-critical-insight-into-porous-organic-polymers-pops-and-its-perspectives-for-next-generation-chemi-resistive-exhaled-breath-sensing-a-state-of-the-art-review/
+
+  [3] Ru Quantum Dots Decorated Graphitic Carbon Nitride (Ru-QDs@g-CN) for Chemi-resistive Sensing of 3-methyl-1-butanol at Room Temperature
+      Citation  : Soumadri Samanta, Parthasarathy Srinivasan, John Bosco Balaguru Rayappan, and Kamalakannan Kailasam, “Ru Quantum Dots Decorated Graphitic Carbon Nitride (Ru-QDs@g-CN) for Chemi-resistive Sensing of 3-methyl-1-butanol at Room Temperature”, Sensors & Actuators B 368(2022)132060(IF: 9.221)
+      Publisher : Sensors & Actuators B
+      URL       : https://www.amrita.edu/publication/ru-quantum-dots-decorated-graphitic-carbon-nitride-ru-qdsg-cn-for-chemi-resistive-sensing-of-3-methyl-1-butanol-at-room-temperature/
+
+  [4] Photoluminescence-Based Bioassay With Cysteamine-Capped TiO2 Nanoparticles for the Selective Recognition of N-Acyl Homoserine Lactones
+      Citation  : Sahana Vasudevan, Parthasarathy Srinivasan, Prasanna Neelakantan, John Bosco Balaguru and Adline Princy Solomon, “Photoluminescence-Based Bioassay With Cysteamine-Capped TiO2 Nanoparticles for the Selective Recognition of N-Acyl Homoserine Lactones”, Frontiers in Bioengineering and Biotechnology 9(2021) 1176  (IF: 6.064)
+      Publisher : Frontiers in Bioengineering and Biotechnology
+      URL       : https://www.amrita.edu/publication/photoluminescence-based-bioassay-with-cysteamine-capped-tio2-nanoparticles-for-the-selective-recognition-of-n-acyl-homoserine-lactones/
+
+  [5] Chemi-Resistive Sensing of Methylamine Species using Twinned α-MoO3Nanorods: Role of Grain Features, Activation Energy and Surface Defect
+      Citation  : Parthasarathy Srinivasan, John Bosco BalaguruRayappan, “Chemi-Resistive Sensing of Methylamine Species using Twinned α-MoO3Nanorods: Role of Grain Features, Activation Energy and Surface Defect”, Sensors & Actuators B (Just Accepted) (IF: 7.460),Volume 349, 15 December 2021, 130759
+      Publisher : Sensors & Actuators
+      URL       : https://www.amrita.edu/publication/chemi-resistive-sensing-of-methylamine-species-using-twinned-%ce%b1-moo3nanorods-role-of-grain-features-activation-energy-and-surface-defect/
+
+  [6] A Metal-free Mesoporous g-C3N4Nanosheets for Selective and Sensitive Recognition of Ethanol at Room Temperature
+      Citation  : Parthasarathy Srinivasan, SoumadriSamanta, John Bosco BalaguruRayappan, and KamalakannanKailasam, “A Metal-free Mesoporous g-C3N4Nanosheets for Selective and Sensitive Recognition of Ethanol at Room Temperature”, Sensors & Actuators B (Just Accepted) (IF: 7.460), Volume 349 2021
+      Publisher : Sensors & Actuators B
+      URL       : https://www.amrita.edu/publication/a-metal-free-mesoporous-g-c3n4nanosheets-for-selective-and-sensitive-recognition-of-ethanol-at-room-temperature/
+
+  [7] Room-temperature acetaldehyde sensing properties of SILAR deposited ZnO thin films: role of tungsten doping
+      Citation  : KasiRadha, BhuvaneshwariSelvaraj, Parthasarathy Srinivasan, AkshayKrishnakumar, John Bosco BalaguruRayappan and K. JayanthBabu, “Room-temperature acetaldehyde sensing properties of SILAR deposited ZnO thin films: role of tungsten doping”Journal of Materials Science: Materials in Electronics 32 (2021) 17700–17715(IF: 2.478). DOI:10.1007/s10854-021-06307-5
+      Publisher : Journal of Materials Science: Materials in Electronics
+      URL       : https://www.amrita.edu/publication/room-temperature-acetaldehyde-sensing-properties-of-silar-deposited-zno-thin-films-role-of-tungsten-doping/
+
+  [8] Electrochemical Probing of H2O2 Using TiO2-ZrO2-HfO2 Modified Glassy Carbon Electrode: A Promoted Sacrificial Behaviour of Hf4+ ions
+      Citation  : AkshayKrishnakumar, Parthasarathy Srinivasan, Ganesh Kumar Mani, Rio Kita, KunioOkimura, John Bosco BalaguruRayappan and Kazuyoshi Tsuchiya, “Electrochemical Probing of H2O2 Using TiO2-ZrO2-HfO2 Modified Glassy Carbon Electrode: A Promoted Sacrificial Behaviour of Hf4+ ions”Water, Air, & Soil Pollution 232 (7) (2021) 262 (IF: 2.520).DOI: 10.1007/s11270-021-05190-4
+      Publisher : Water, Air, & Soil Pollution
+      URL       : https://www.amrita.edu/publication/electrochemical-probing-of-h2o2-using-tio2-zro2-hfo2-modified-glassy-carbon-electrode-a-promoted-sacrificial-behaviour-of-hf4-ions/
+
+  [9] SILAR Deposited Nanostructured ZnO Thin films: Effect of Deposition Cycles on Surface Properties
+      Citation  : Santhamoorthy, A., Srinivasan, P., Krishnakumar, A. et al. SILAR-deposited nanostructured ZnO thin films: effect of deposition cycles on surface properties. Bull Mater Sci 44, 188 (2021). https://doi.org/10.1007/s12034-021-02465-8
+      Publisher : Bulletin of Materials Science
+      URL       : https://www.amrita.edu/publication/silar-deposited-nanostructured-zno-thin-films-effect-of-deposition-cycles-on-surface-properties/
+
+  [10] Room temperature selective sensing of benzene vapor molecules using mixed oxide thin film of zinc oxide and cadmium oxide
+      Citation  : Charles Jesu Arockiam, RajalakshmiAnanthanarayanan, Parthasarathy Srinivasan, AkshayKrishnakumar, "Room temperature selective sensing of benzene vapor molecules using mixed oxide thin film of zinc oxide and cadmium oxide", Materials Science in Semiconductor Processing 132 (2021) 105930 (IF: 3.927). DOI: 10.1016/j.mssp.2021.105930
+      Publisher : Materials Science in Semiconductor Processing
+      URL       : https://www.amrita.edu/publication/room-temperature-selective-sensing-of-benzene-vapor-molecules-using-mixed-oxide-thin-film-of-zinc-oxide-and-cadmium-oxide/
+
+  [11] Insights into g-C3N4 as chemi-resistive gas sensors towards VOCs and humidity- A review on state-of-the-art and recent advancements
+      Citation  : Parthasarathy Srinivasan, SoumadriSamanta, AkshayKrishnakumar, John Bosco BalaguruRayappan, KamalakannanKailasam, “Insights into g-C3N4 as chemi-resistive gas sensors towards VOCs and humidity- A review on state-of-the-art and recent advancements”, Journal of Materials Chemistry A 9 (2021) 10612-10651 (IF: 12.732). DOI: 10.1039/D0TA12500H
+      Publisher : Journal of Materials Chemistry A
+      URL       : https://www.amrita.edu/publication/insights-into-g-c3n4-as-chemi-resistive-gas-sensors-towards-vocs-and-humidity-a-review-on-state-of-the-art-and-recent-advancements/
+
+  [12] Chemi-Resistive Sensing of Methylamine Species using Twinned α-MoO3 Nanorods: Role of Grain Features, Activation Energy and Surface Defect
+      Citation  : Parthasarathy Srinivasan, John Bosco BalaguruRayappan, “Chemi-Resistive Sensing of Methylamine Species using Twinned α-MoO3Nanorods: Role of Grain Features, Activation Energy and Surface Defect”, Sensors & Actuators B (Just Accepted) (IF: 7.460).
+      Publisher : Sensors & Actuators B
+      URL       : https://www.amrita.edu/publication/chemi-resistive-sensing-of-methylamine-species-using-twinned-%ce%b1-moo3-nanorods-role-of-grain-features-activation-energy-and-surface-defect/
+
+  [13] Boron induced c-axis Growth and Ammonia Sensing Signatures of Spray Pyrolysis deposited ZnO Thin Films – Relation between Crystallinity and Sensing
+      Citation  : Prabakaran Shankar, Parthasarathy Srinivasan, BrahmaiahVutukuri, ArockiaJayalathaKulandaisamy, Ganesh Kumar Mani, K. JayanthBabu, Jung Heon Lee and John Bosco BalaguruRayappan, “Boron induced c-axis Growth and Ammonia Sensing Signatures of Spray Pyrolysis deposited ZnO Thin Films – Relation between Crystallinity and Sensing”, Thin solid films (Just Accepted) (IF: 2.183).
+      Publisher : Thin solid films
+      URL       : https://www.amrita.edu/publication/boron-induced-c-axis-growth-and-ammonia-sensing-signatures-of-spray-pyrolysis-deposited-zno-thin-films-relation-between-crystallinity-and-sensing/
+
+  [14] A Metal-free Mesoporous g-C3N4 Nanosheets for Selective and Sensitive Recognition of Ethanol at Room Temperature
+      Citation  : 1. Parthasarathy Srinivasan, Soumadri Samanta, John Bosco Balaguru Rayappan, and Kamalakannan Kailasam, “A Metal-free Mesoporous g-C3N4 Nanosheets for Selective and Sensitive Recognition of Ethanol at Room Temperature”, Sensors & Actuators B (Just Accepted) (IF: 7.460).
+      Publisher : Sensors & Actuators B
+      URL       : https://www.amrita.edu/publication/a-metal-free-mesoporous-g-c3n4-nanosheets-for-selective-and-sensitive-recognition-of-ethanol-at-room-temperature/
+
+  [15] Room-Temperature Gas Sensing of Laser-Modified Anatase TiO2 Decorated with Au Nanoparticles
+      Citation  : NeliMintcheva, Parthasarathy Srinivasan, John Bosco BalaguruRayappan, Sergei A. Kulinich, “Room-Temperature Gas Sensing of Laser-Modified Anatase TiO2 Decorated with Au Nanoparticles”, Applied Surface Science 507 (2020)145169(IF: 6.707). DOI: 10.1016/j.apsusc.2019.145169
+      Publisher : Applied Surface Science
+      URL       : https://www.amrita.edu/publication/room-temperature-gas-sensing-of-laser-modified-anatase-tio2-decorated-with-au-nanoparticles/
+
+  [16] Investigations on Room Temperature Dual Sensitization of ZnO Nanostructures Towards Fish Quality Biomarkers
+      Citation  : Parthasarathy Srinivasan, John Bosco BalaguruRayappan, “Investigations on Room Temperature Dual Sensitization of ZnO Nanostructures Towards Fish Quality Biomarkers”, Sensors & Actuators B 304(2020) 127082 (IF: 7.460). DOI: 10.1016/j.snb.2019.127082
+      Publisher : Sensors & Actuators B
+      URL       : https://www.amrita.edu/publication/investigations-on-room-temperature-dual-sensitization-of-zno-nanostructures-towards-fish-quality-biomarkers/
+
+  [17] UV-activated ZnO/CdO n-n Isotype Heterostructure as Breath Sensor
+      Citation  : Parthasarathy Srinivasan, D. Prakalya, B.G. Jeyaprakash, “UV-activated ZnO/CdO n-n Isotype Heterostructure as Breath Sensor”, Journal of Alloys and Compounds 819 (2020)152985(IF: 5.316). DOI: 10.1016/j.jallcom.2019.152985
+      Publisher : Journal of Alloys and Compounds
+      URL       : https://www.amrita.edu/publication/uv-activated-zno-cdo-n-n-isotype-heterostructure-as-breath-sensor/
+
+  [18] Photoluminescence Biosensor for the Detection of Acyl Homoserine Lactone (AHL) using ZnO Nanoparticles for the Early Diagnosis of Urinary Tract Infection (UTI)”,
+      Citation  : SahanaVasudevan, Parthasarathy Srinivasan, John Bosco Balaguru and AdlinePrincy Solomon, “Photoluminescence Biosensor for the Detection of Acyl Homoserine Lactone (AHL) using ZnO Nanoparticles for the Early Diagnosis of Urinary Tract Infection (UTI)”, Journal of Material Chemistry B 8 (19) (2020) 4228-4236 (IF: 6.331). DOI:10.1039/C9TB02243K
+      Publisher : Journal of Material Chemistry B
+      URL       : https://www.amrita.edu/publication/photoluminescence-biosensor-for-the-detection-of-acyl-homoserine-lactone-ahl-using-zno-nanoparticles-for-the-early-diagnosis-of-urinary-tract-infection-uti/
+
+  [19] Growth of α-MoO3 Golf Ball Architectures with Interlocking Loops for Selective Probing of Trimethylamine at Room Temperature
+      Citation  : Parthasarathy Srinivasan, and John Bosco BalaguruRayappan, “Growth of α-MoO3 Golf Ball Architectures with Interlocking Loops for Selective Probing of Trimethylamine at Room Temperature”, Materials Research Bulletin 130 (2020)110944 (IF: 4.641). DOI:10.1016/j.materresbull.2020.110944
+      Publisher : Materials Research Bulletin
+      URL       : https://www.amrita.edu/publication/growth-of-%ce%b1-moo3-golf-ball-architectures-with-interlocking-loops-for-selective-probing-of-trimethylamine-at-room-temperature/
+
+  [20] Development of Electronic Nose (Shrimp Nose) for the Determination of Perishable Quality and Shelf Life of Cultured Litopenaeus Vannamei
+      Citation  : Parthasarathy Srinivasan, Jeyashakila Robinson, JeyasekaranGeevaretnam, and John Bosco BalaguruRayappan, “Development of Electronic Nose (Shrimp Nose) for the Determination of Perishable Quality and Shelf Life of Cultured LitopenaeusVannamei”, Sensors & Actuators B 317 (2020) 128192 (IF: 7.460). DOI:10.1016/j.snb.2020.128192
+      Publisher : Sensors & Actuators B
+      URL       : https://www.amrita.edu/publication/development-of-electronic-nose-shrimp-nose-for-the-determination-of-perishable-quality-and-shelf-life-of-cultured-litopenaeus-vannamei/
+
+  [21] A Non-Enzymatic Electrochemical Biosensor for the Detection of Formalin Levels in Fishes: Realization of a Novel Comparator Effect based on Electrolyte
+      Citation  : PriyannthRamasamiSundharBaabu, Parthasarathy Srinivasan, ArockiyaJeyalathaKulandaisamy, Jeyashakila Robinson, JeyasekaranGeevaretnam, and John Bosco BalaguruRayappan, “A Non-Enzymatic Electrochemical Biosensor for the Detection of Formalin Levels in Fishes: Realization of a Novel Comparator Effect based on Electrolyte”, AnalyticaChimicaActa 1139 (2020) 50-58 (IF: 6.558). DOI: 10.1016/j.aca.2020.09.035
+      Publisher : Analytica Chimica Acta
+      URL       : https://www.amrita.edu/publication/a-non-enzymatic-electrochemical-biosensor-for-the-detection-of-formalin-levels-in-fishes-realization-of-a-novel-comparator-effect-based-on-electrolyte/
+
+  [22] Room Temperature Chemiresistive Gas Sensors: Challenges & Strategies- A Mini Review
+      Citation  : Parthasarathy Srinivasan, MadeshwariEzhilan, ArockiaJayalathaKulandaisamy, K. JayanthBabu, and John Bosco BalaguruRayappan, “Room Temperature Chemiresistive Gas Sensors: Challenges & Strategies- A Mini Review”, Journal of Materials Science: Materials in Electronics 30(17) (2019)15825-15847 (IF: 2.478). DOI: 10.1007/s10854-019-02025-1
+      Publisher : Journal of Materials Science: Materials in Electronics
+      URL       : https://www.amrita.edu/publication/room-temperature-chemiresistive-gas-sensors-challenges-strategies-a-mini-review/
+
+  [23] Microwave Synthesized rGO, ZrO2 & rGO-ZrO2 Nanocomposite for Gas Sensing Applications
+      Citation  : AkshayKrishnakumar, Parthasarathy Srinivasan and John Bosco BalaguruRayappan, “Microwave Synthesized rGO, ZrO2& rGO-ZrO2 Nanocomposite for Gas Sensing Applications”, Journal of Materials Science: Materials in Electronics 30(18) (2019)17094-17105 (IF: 2.478). DOI: 10.1007/s10854-019-02056-8
+      Publisher : Journal of Materials Science: Materials in Electronics 30(18) (2019)17094-17105 (IF: 2.478).
+      URL       : https://www.amrita.edu/publication/microwave-synthesized-rgo-zro2-rgo-zro2-nanocomposite-for-gas-sensing-applications/
+
+  [24] Highly Crystalline {010} Facet Grown α-MoO3 Nanobelts for Resistive Sensing of n-butanol at Room Temperature
+      Citation  : Parthasarathy Srinivasan, and John Bosco BalaguruRayappan, “Highly Crystalline {010} Facet Grown α-MoO3Nanobelts for Resistive Sensing of n-butanol at Room Temperature”, MicrochimicaActa186(12) (2019)797(IF: 5.833). DOI:10.1007/s00604-019-3905-8
+      Publisher : Microchimica Acta 186(12) (2019)797 (IF: 5.833).
+      URL       : https://www.amrita.edu/publication/highly-crystalline-010-facet-grown-%ce%b1-moo3-nanobelts-for-resistive-sensing-of-n-butanol-at-room-temperature/
+
+  [25] Development of Acetone Sensor using Nanostructured Co3O4 Thin Films for the Exhaled Breath Analysis
+      Citation  : Parthasarathy Srinivasan, ArockiaJayalathaKulandaisamy, Ganesh Kumar Mani, K. JayanthBabu, and John Bosco BalaguruRayappan, “Development of Acetone Sensor using Nanostructured Co3O4 Thin Films for the Exhaled Breath Analysis”, RSC Advances 9 (2019) 30226-30239 (IF: 3.361). DOI: 10.1039/c9ra04230j
+      Publisher : RSC Advances
+      URL       : https://www.amrita.edu/publication/development-of-acetone-sensor-using-nanostructured-co3o4-thin-films-for-the-exhaled-breath-analysis/
+
+  [26] Fabrication of highly selective formaldehyde sensor through a novel spray deposited ZnO/CdS heterostructured interface: A surface charge enhancement approach
+      Citation  : Parthasarathy Srinivasan, B.G. Jeyaprakash, “Fabrication of highly selective formaldehyde sensor through a novel spray deposited ZnO/CdSheterostructured interface: A surface charge enhancement approach”, Journal of Alloys and Compounds 768 (2018) 1016-1028. (IF: 5.316). DOI: 10.1016/j.jallcom.2018.07.296
+      Publisher : Journal of Alloys and Compounds
+      URL       : https://www.amrita.edu/publication/fabrication-of-highly-selective-formaldehyde-sensor-through-a-novel-spray-deposited-zno-cds-heterostructured-interface-a-surface-charge-enhancement-approach/
+
+  [27] Growth of Eshelby twisted ZnO nanowires through nanoflakes & nanoflowers: A room temperature ammonia sensor
+      Citation  : Parthasarathy Srinivasan, John Bosco BalaguruRayappan, “Growth of Eshelby twisted ZnO nanowires through nanoflakes&nanoflowers: A room temperature ammonia sensor”, Sensors & Actuators B 277 (2018) 129–143. (IF: 7.460). DOI: 10.1016/j.snb.2018.09.003
+      Publisher : Sensors & Actuators B
+      URL       : https://www.amrita.edu/publication/growth-of-eshelby-twisted-zno-nanowires-through-nanoflakes-nanoflowers-a-room-temperature-ammonia-sensor/
+
+  [28] Heptazine based organic framework as a chemiresistive sensor for ammonia detection at room temperature
+      Citation  : Nidhi Sharma, Neha Sharma, Parthasarathy Srinivasan, S. Kumar, John Bosco BalaguruRayappan, KamalakannanKailasam, “Heptazine based organic framework as a chemiresistive sensor for ammonia detection at room temperature”, Journal of Material Chemistry A 6 304 (2018) 18389–18395. (IF: 12.732) DOI:10.1039/C8TA06937A
+      Publisher : Journal of Material Chemistry A
+      URL       : https://www.amrita.edu/publication/heptazine-based-organic-framework-as-a-chemiresistive-sensor-for-ammonia-detection-at-room-temperature/
+
+  [29] Room temperature ammonia sensing properties of ZnO thin films grown by spray pyrolysis: Effect of Mg doping
+      Citation  : ArockiyaJeyalathaKulandaisamy, Jonnala Rakesh Reddy, Parthasarathy Srinivasan, K. JayanthBabu, Ganesh Kumar Mani, Prabhakaran Shankar, John Bosco BalaguruRayappan, “Room temperature ammonia sensing properties of ZnO thin films grown by spray pyrolysis: Effect of Mg doping”, Journal of Alloys and Compounds 688 (2016) 422-429 (IF: 5.316). DOI: 10.1016/j.jallcom.2016.07.050
+      Publisher : Journal of Alloys and Compounds
+      URL       : https://www.amrita.edu/publication/room-temperature-ammonia-sensing-properties-of-zno-thin-films-grown-by-spray-pyrolysis-effect-of-mg-doping/
+
+  [30] Improved sensing response of photo activated ZnO thin film for hydrogen peroxide detection
+      Citation  : Parthasarathy Srinivasan, V. Nandhini, B.G. Jeyaprakash, “Improved sensing response of photo activated ZnO thin film for hydrogen peroxide detection”, Journal of Colloid and Interface Science 482 (2016) 81–88. (IF: 8.128). DOI: 10.1016/j.jcis.2016.07.066
+      Publisher : Journal of Colloid and Interface Science
+      URL       : https://www.amrita.edu/publication/improved-sensing-response-of-photo-activated-zno-thin-film-for-hydrogen-peroxide-detection/
+
+  [31] Light-assisted ethanol sensor at ambient temperature using spray deposited ZnO thin films
+      Citation  : Parthasarathy Srinivasan, V. Nandhini, D. Prakalya, B.G. Jeyaprakash, “Light-assisted ethanol sensor at ambient temperature using spray deposited ZnO thin films”, International Journal of ChemTech Research 7(2)884-891. EID:2-s2.0-84922529823
+      Publisher : International Journal of ChemTech Research
+      URL       : https://www.amrita.edu/publication/light-assisted-ethanol-sensor-at-ambient-temperature-using-spray-deposited-zno-thin-films/
+
+──────────────────────────────────────────────────────────────────────
+  CONFERENCE PROCEEDINGS  (8 total)
+──────────────────────────────────────────────────────────────────────
+
+  [1] Array of Nanosensors for Quality Discrimination of Seafood
+      Citation  : Parthasarathy Srinivasan and John Bosco BalaguruRayappan, “Array of Nanosensors for Quality Discrimination of Seafood”, International Conference on Nano Science and Technology (2020), S. N. Bose National Centre for Basic Sciences, Kolkata
+      Publisher : International Conference on Nano Science and Technology
+      URL       : https://www.amrita.edu/publication/array-of-nanosensors-for-quality-discrimination-of-seafood/
+
+  [2] Room Temperature n-butanol Sensing Characteristics of Hydrothermal Synthesized Molybdenum Oxide Nanobelts
+      Citation  : Parthasarathy Srinivasan and John Bosco BalaguruRayappan, “Room Temperature n-butanol Sensing Characteristics of Hydrothermal Synthesized Molybdenum Oxide Nanobelts”, NANO INDIA (2019), Mahatma Gandhi University, Kottayam, Kerala (Best Poster Award).
+      Publisher : NANO INDIA (2019), Mahatma Gandhi University
+      URL       : https://www.amrita.edu/publication/room-temperature-n-butanol-sensing-characteristics-of-hydrothermal-synthesized-molybdenum-oxide-nanobelts/
+
+  [3] Self-Aggregated and Self-Assembled ZnO Nanostructures – A Dual Gas Sensor
+      Citation  : Parthasarathy Srinivasan, ArockiaJayalathaKulandaisamy, K. JayanthBabu and John Bosco BalaguruRayappan, “Self-Aggregated and Self-Assembled ZnO Nanostructures – A Dual Gas Sensor”, International Conference on Nano Science and Technology (2018), IISC, Bangalore
+      Publisher : International Conference on Nano Science and Technology
+      URL       : https://www.amrita.edu/publication/self-aggregated-and-self-assembled-zno-nanostructures-a-dual-gas-sensor/
+
+  [4] Fabrication of Room Temperature Ammonia Sensor Using Boron Doped ZnO Thin film
+      Citation  : Parthasarathy Srinivasan, ArockiaJayalathaKulandaisamy, K. JayanthBabu and John Bosco BalaguruRayappan, “Fabrication of Room Temperature Ammonia Sensor Using Boron Doped ZnO Thin film”, International conference on Frontiers in Nanoscience and Nanotechnology (ICFNN) (2017), SASTRA Deemed university, Thanjavur (Best Poster Award).
+      Publisher : International conference on Frontiers in Nanoscience and Nanotechnology
+      URL       : https://www.amrita.edu/publication/fabrication-of-room-temperature-ammonia-sensor-using-boron-doped-zno-thin-film/
+
+  [5] SILAR Grown Twisted ZnO Nanowires as Ammonia Sensors
+      Citation  : Parthasarathy Srinivasan, ArockiaJayalathaKulandaisamy, K. JayanthBabu and John Bosco BalaguruRayappan, “SILAR Grown Twisted ZnO Nanowires as Ammonia Sensors”, NANO INDIA (2017), IIT, Delhi (Best Poster Award received from Prof. C. N. R. Rao).
+      Publisher : NANO INDIA (2017), IIT
+      URL       : https://www.amrita.edu/publication/silar-grown-twisted-zno-nanowires-as-ammonia-sensors/
+
+  [6] Role of Substrate Temperature on the Structural and Optical Properties of Nanostructured Cobalt Oxide Thin films
+      Citation  : Parthasarathy Srinivasan, ArockiaJayalathaKulandaisamy, Prabakaran Shankar and John Bosco BalaguruRayappan, “Role of Substrate Temperature on the Structural and Optical Properties of Nanostructured Cobalt Oxide Thin films”, International conference on Frontiers in Nanoscience and Nanotechnology (ICFNN) (2016), SASTRA Deemed University, Thanjavur (Best Poster Award).
+      Publisher : ICFNN
+      URL       : https://www.amrita.edu/publication/role-of-substrate-temperature-on-the-structural-and-optical-properties-of-nanostructured-cobalt-oxide-thin-films/
+
+  [7] Light Assisted Formaldehyde Detection Using Spray Deposited ZnO/CdS Heterostructure
+      Citation  : Parthasarathy Srinivasan, V. Nandhini, D. Prakalya, B.G. Jeyaprakash, “Light Assisted Formaldehyde Detection Using Spray Deposited ZnO/CdSHeterostructure”, International Conference on Opto-Electronics and Photonic Materials (ICOPMA) (2015), SASTRA University, Thanjavur.
+      Publisher : ICOPMA
+      URL       : https://www.amrita.edu/publication/light-assisted-formaldehyde-detection-using-spray-deposited-zno-cds-heterostructure/
+
+  [8] Light-assisted ethanol sensor at ambient temperature using spray deposited ZnO thin films
+      Citation  : Parthasarathy Srinivasan, V. Nandhini, D. Prakalya, B.G. Jeyaprakash, “Light-assisted ethanol sensor at ambient temperature using spray deposited ZnO thin films”, International Conference on Nanoscience and Nanotechnology(ICONN) (2015), SRM University, Chennai
+      Publisher : International Conference on Nanoscience and Nanotechnology (ICONN)
+      URL       : https://www.amrita.edu/publication/light-assisted-ethanol-sensor-at-ambient-temperature-using-spray-deposited-zno-thin-films-2/
+
+──────────────────────────────────────────────────────────────────────
+  TEXT BOOKS AUTHORED
+──────────────────────────────────────────────────────────────────────
+Funded Projects
+S.No.
+Proposal Thematic Area
+Thematic Area
+Funding Agency
+Year
+Amount
+Role
+Status
+1.
+Exploration of Next Generation Functionalized 2-D Materials Towards Selective Probing of Seafood Quality Biomarkers: Development of IoT Integrated Electronic Snifng Device
+Food Quality
+DST-SERB-SRG
+2024-2026
+31,11,372
+PI
+Ongoing
+2.
+Design and Development of an Indigenous Smart Electronic Sniffer using 2-D materials for Exhaled Breath Analysis: A Non-Destructive and Portable Point of Care (PoC) Device for Early Disease Diagnosis
+Healthcare
+AMRITA-SEED Grant
+2023-2025
+40,70,000
+PI
+Ongoing
+3.
+Development of Smart Sensors Device Food Quality Applications
+Food Quality
+CSIR
+2017-2019
+7,00,000
+PI (SRF)
+Completed
+
+
+──────────────────────────────────────────────────────────────────────
+  ACHIEVEMENTS & AWARDS
+──────────────────────────────────────────────────────────────────────
+Awards and Achievements
+Received
+Vice Chancellor’s Research Excellence Award-2024 for Publication and External Funding Excellence
+Received
+Vice Chancellor’s Research Excellence Award-2024 for Research Excellence
+by AMRITA Amritapuri Campus
+Received
+Amrita Research Award-2023
+by AMRITA Chennai Campus
+Received IAAM Young Scientist Medal-2022 by Advanced Materials
+Mentoring and Supervising B.Tech. Students-
+Team won
+1st Prize in INAE- Youth Conclave 2021 Competition
+:
+Recognized as winners in this national-level competition for proposing a
+novel way of detecting the SARS-COV2 Virus by using functional nanomaterials and enzymes.
+INST-Post Doctoral Research Fellowship:
+Awarded this fellowship to work on functional nanomaterials, including microporous polymers and heptazine-based organic frameworks, towards the fabrication of human exhaled breath sensors.
+CSIR-Senior Research Fellowship:
+Awarded this fellowship towards the Development of a chemosensors array using nanostructures of metal oxide materials for food quality analysis
+DST-Junior Research Fellowship:
+Received this fellowship for carrying out the basic research on materials properties towards sensor fabrication for different applications.
+Best Poster Award received from Prof. C. N. R. Rao
+in
+NANO INDIA (2019)
+, Mahatma Gandhi University, Kottayam, Kerala, India.
+Best Poster Award received from Prof. C. N. R. Rao
+in
+NANO INDIA (2017)
+, IIT Delhi, India
+Best Poster Award
+in International Conference on Frontiers in Nanoscience and Nanotechnology (ICFNN)
+(2017)
+, SASTRA Deemed University, Thanjavur, India
+Best Poster Award
+in International Conference on Frontiers in Nanoscience and Nanotechnology (ICFNN)
+(2016)
+, SASTRA Deemed University, Thanjavur, India
+
+
+──────────────────────────────────────────────────────────────────────
+  CONFERENCES ORGANIZED
+──────────────────────────────────────────────────────────────────────
+Major Research Interest
+Development of electronic nose for premature disease diagnosis- Development of nanostructured chemical gas sensors towards the detection of exhaled breath biomarkers
+Development of photoluminescence biosensors for the detection of quorum sensing signals- A probe for disease diagnosis
+Development of electrochemical biosensors for the detection of biomarkers indicating cardiovascular diseases
+Development of wearable skin patch sensors for the determination of vital parameters from sweat- Indicator for various diseases
+Development of electrochemical/photoluminescence biosensors for the detection of biomarkers indicating cervical cancers
+Water Quality Analysis – Development of electrochemical sensors for the detection of heavy metal ions and chemical residues
+Pollution monitoring- Development of indoor and outdoor gas sensor array to identify the significant VOCs
+Pesticide-induced food items- Development of electrochemical/ photoluminescence biosensors for the pesticide/insecticide from the food items
+Perishable quality of food items- Development of chemical gas sensors to determine the quality of the perishable food items such as fruits, vegetables and seafood
+Determination of food adulteration- Development of photoluminescence biosensor for the determination of aflatoxin/ dominant adulterants
+Food packaging applications- Development of functionalized nanoclays for active packaging and nutraceutical delivery system
+
+
+══════════════════════════════════════════════════════════════════════

@@ -1,0 +1,250 @@
+══════════════════════════════════════════════════════════════════════
+  DR. P. JOTHILAKSHMI
+══════════════════════════════════════════════════════════════════════
+  Associate Professor, Department of Electronics and Communication Engineering, School of Engineering, Chennai
+
+  Email      : p_jothilakshmi@ch.amrita.edu
+  Profile    : https://www.amrita.edu/faculty/p-jothilakshmi/
+  Scopus     : https://www.scopus.com/authid/detail.uri?authorId=36809347100
+  Photo      : https://webfiles.amrita.edu/2024/09/NcXUoBW6-p-jothilakshmi.jpg
+
+  Qualification     : M.E., Ph.D.
+  Research Interests: Microwave  Antennas, Communication systems, RF and Microwave Engineering, Electromagnetic Interference and Compatibility
+
+
+──────────────────────────────────────────────────────────────────────
+  BIOGRAPHY
+──────────────────────────────────────────────────────────────────────
+Bio Dr. P. Jothilakshmi is currently working as an Associate Professor of Electronics and Communication Engineering at Amrita Vishwa Vidyapeetham, Chennai Campus. She holds a B.E. Degree in Electronics and Communication Engineering from University of Madras in the year 1996, M.E degree in Communication Systems from Madurai Kamaraj University in the year 2000 and Ph.D degree in Microwave Antennas from Anna University, Chennai in the year 2015. She is having more than 25 years of teaching and research experience in reputed institutions. She successfully completed two government funded projects. Three scholars have successfully completed their Ph.D. degree and seven scholars are now pursuing their Ph.D. degree under her guidance in Anna University Chennai. She has guided more than 80 UG an d PG student projects. She published several papers in reputed conferences and Journals. Her current focus is on Microwave Antennas, RF and Microwave Engineering, Wireless Communication and Electromagnetic Interference and Compatibility.
+
+
+──────────────────────────────────────────────────────────────────────
+  QUALIFICATIONS
+──────────────────────────────────────────────────────────────────────
+Academic Qualifications
+2015 : Ph.D., Anna University, Chennai, Thiagarajar College of Engineering, August 2015.
+Dissertation: Design and Analysis of a Class of Continuous Transverse Stub Array Antenna for Microwave Applications
+2000 : M.E., Communication Systems, Mepco Schlenk Engineering College, Madurai Kamaraj University
+1996 : B.E., Electronics and Communication Engineering, Thanthai Periyar Government Institute of Technology, University of Madras
+
+
+──────────────────────────────────────────────────────────────────────
+  EXPERIENCE
+──────────────────────────────────────────────────────────────────────
+Work Experience
+Associate Professor, Department of Electronics and Communication Engineering at Amrita Vishwa Vidyapeetham, Chennai from 12
+th
+July 2024 to Till Date
+Professor (Additional Responsibility: Assistant HoD), Department of Electronics and Communication Engineering, Sri Venkateswara College of Engineering, Sriperumbudur from 1
+st
+July 2016 to 09
+th
+July 2024.
+Associate Professor, Department of Electronics and Communication Engineering at Sri Venkateswara College of Engineering, Sriperumbudur from 1
+st
+October 2015 to 30
+th
+June 2016.
+Assistant Professor (SG), Department of Electronics and Communication Engineering at Sri Venkateswara College of Engineering, Sriperumbudur from 1
+st
+June 2012 to 30
+th
+September 2015.
+Assistant Professor, Velammal College of Engineering and Technology, Madurai, from 2
+nd
+May 2009  to 5
+th
+May 2012
+Senior Lecturer, Mepco Schlenk Engineering College, Sivakasi, from 1
+st
+July 2007 to 30
+th
+April 2009.
+Lecturer, Mepco Schlenk Engineering College, Sivakasi, from 17
+th
+June 2002 to 30
+th
+June 2007.
+Lecturer, Odiappa College of Engineering and Technology, Theni, from 3
+rd
+March 2002 to 4
+th
+June 2002.
+Lecturer, Sethu Institute of Technology, Madurai, from 4
+th
+July 2001 to 9
+th
+January 2002.
+Faculty, David Institute of Information Technology, Madurai, from 1
+st
+June 1996 to 30
+th
+June 1999.
+
+
+──────────────────────────────────────────────────────────────────────
+  JOURNAL ARTICLES  (28 total)
+──────────────────────────────────────────────────────────────────────
+
+  [1] Compact coradiator dual polarized MIMO antenna for future 5G, emerging 6G and IoT applications, Engineering Science and Technology
+      Citation  : Compact coradiator dual polarized MIMO antenna for future 5G, emerging 6G and IoT applications, Engineering Science and Technology, an International Journal 51 (2024) 101609, Elsevier, Impact factor 5.7
+      Publisher : Elsevier
+      URL       : https://www.amrita.edu/publication/compact-coradiator-dual-polarized-mimo-antenna-for-future-5g-emerging-6g-and-iot-applications-engineering-science-and-technology/
+
+  [2] Coaxial Pin-Fed Multiband Fractal Square Antenna for Satellite Application
+      Citation  : Coaxial Pin-Fed Multiband Fractal Square Antenna for Satellite Application, Progress in Electromagnetics Research C (PIER-C), Electromagnetics Academy, United States, Vol. 138, 247-259, 2023, Impact factor 1.69
+      Publisher : Electromagnetics Research C PIER-C
+      URL       : https://www.amrita.edu/publication/coaxial-pin-fed-multiband-fractal-square-antenna-for-satellite-application/
+
+  [3] Modified Minkowski Multiband Fractal Antenna for Satellite Applications
+      Citation  : Modified Minkowski Multiband Fractal Antenna for Satellite Applications, International Journal of Microwave and Optical Technology (IJMOT), USA, Vol. 18, No 4, July 2023  ISSN : 1553-0396 Impact factor 0.14.
+      Publisher : Journal of Microwave and Optical Technology (IJMOT)
+      URL       : https://www.amrita.edu/publication/modified-minkowski-multiband-fractal-antenna-for-satellite-applications/
+
+  [4] Prediction of Traffic Flow by Sequencing Spatial–Temporal Traffic Dependency on Highways
+      Citation  : Prediction of Traffic Flow by Sequencing Spatial–Temporal Traffic Dependency on Highways, IETE Journal of Research, 2023, Impact factor 2.33
+      Publisher : IETE
+      URL       : https://www.amrita.edu/publication/prediction-of-traffic-flow-by-sequencing-spatial-temporal-traffic-dependency-on-highways/
+
+  [5] Compact Coradiator MIMO Antenna for Super Wideband Applications
+      Citation  : Compact Coradiator MIMO Antenna for Super Wideband Applications, IEEE Canadian Journal of Electrical and Computer Engineering, 46, 4, 348-357, Fall 2023, Impact factor 1.8
+      URL       : https://www.amrita.edu/publication/compact-coradiator-mimo-antenna-for-super-wideband-applications/
+
+  [6] Design of a Wideband CPW Fed Fractal Antenna for Satellite Communication, published in theInternational Journal Applied Computational Electromagnetics Society (ACES)
+      Citation  : Design of a Wideband CPW Fed Fractal Antenna for Satellite Communication, published in theInternational Journal Applied Computational Electromagnetics Society (ACES), USA, ISSN 1054-4887, Vol. 37, No. 9,pp.959-969, September 2022, Impact factor 1.015
+      URL       : https://www.amrita.edu/publication/design-of-a-wideband-cpw-fed-fractal-antenna-for-satellite-communication-published-in-theinternational-journal-applied-computational-electromagnetics-society-aces/
+
+  [7] Traffic Time Series Forecasting on Highways – A Contemporary Survey of Models, Methods and Techniques
+      Citation  : Traffic Time Series Forecasting on Highways - A Contemporary Survey of Models, Methods and Techniques, International Journal of Logistics Systems and Management, Interscience publishers, England, Print ISSN 1742-7967, EISSN 1742-7975,Published Online:May 11, 2021, pp77-110 impact factor 1.2.
+      Publisher : Interscience publishers
+      URL       : https://www.amrita.edu/publication/traffic-time-series-forecasting-on-highways-a-contemporary-survey-of-models-methods-and-techniques/
+
+  [8] 2.4 GHz and 5.2 GHz Frequency Bands Reconfigurable Fractal Antenna for Wearable Devices using ANN
+      Citation  : 2.4 GHz and 5.2 GHz Frequency Bands Reconfigurable Fractal Antenna for Wearable Devices using ANN, published in the International Journal Applied Computational Electromagnetics Society (ACES), USA, ISSN 1054-4887, Vol. 36, No. 3,pp.354-362, March 2021, Impact factor 1.015
+      Publisher : International Journal Applied Computational Electromagnetics Society (ACES)
+      URL       : https://www.amrita.edu/publication/2-4-ghz-and-5-2-ghz-frequency-bands-reconfigurable-fractal-antenna-for-wearable-devices-using-ann/
+
+  [9] Multifold Bandwidth Improvement in ConformalPatch Antenna for AircraftApplication Using Corrugated Edge Coupling
+      Citation  : Multifold Bandwidth Improvement in ConformalPatch Antenna for AircraftApplication Using Corrugated Edge Coupling, published in the International Journal Applied Computational Electromagnetics Society (ACES), USA, ISSN 1054-4887, Vol. 36, No. 5, pp.577-588, May 2021, Impact factor 1.015
+      Publisher : International Journal Applied Computational Electromagnetics Society (ACES)
+      URL       : https://www.amrita.edu/publication/multifold-bandwidth-improvement-in-conformalpatch-antenna-for-aircraftapplication-using-corrugated-edge-coupling/
+
+  [10] Compact Elliptical Spiral Antenna, for C band Applications
+      Citation  : Compact Elliptical Spiral Antenna, for C band Applications, Journal of Chengdu University of Technology (Science and Technology Edition), Volume no:26, issue no:8, ISSN 1671-9727,2021
+      Publisher : Journal of Chengdu University of Technology
+      URL       : https://www.amrita.edu/publication/compact-elliptical-spiral-antenna-for-c-band-applications/
+
+  [11] A Design of Bandwidth Enhanced Conformal Antenna for Aircraft Applications
+      Citation  : A Design of Bandwidth Enhanced Conformal Antenna for Aircraft Applications”, published in the IETE Journal of research, Taylor and Francis Ltd, United Kingdom, ISSN 0974-780X, 0377-2063, Impact factor 1.125
+      Publisher : Taylor and Francis
+      URL       : https://www.amrita.edu/publication/a-design-of-bandwidth-enhanced-conformal-antenna-for-aircraft-applications/
+
+  [12] Prediction of Traffic Volume by Mining Traffic Sequences Using Travel Time based Prefix span
+      Citation  : Prediction of Traffic Volume by Mining Traffic Sequences Using Travel Time based Prefix span, IET Intelligent Transport Systems, , Print ISSN 1751-956X, Online ISSN 1751-9578, Volume13, Issue7, pp.1199 –1210, Available online from 1st April 2019 and Print ISSN from 1st July 2019, England, Impact factor 2.05.
+      Publisher : IET Intelligent Transport Systems
+      URL       : https://www.amrita.edu/publication/prediction-of-traffic-volume-by-mining-traffic-sequences-using-travel-time-based-prefix-span/
+
+  [13] A Novel Gain Enhanced Conformal Patch Antenna with Defected Ground for Aircraft Applications
+      Citation  : A Novel Gain Enhanced Conformal Patch Antenna with Defected Ground for Aircraft Applications, International Journal IET Communications, England, October 2019, Online ISSN 1751-8636 Print ISSN 1751-8628, Impact factor 1.779
+      Publisher : International Journal IET Communications
+      URL       : https://www.amrita.edu/publication/a-novel-gain-enhanced-conformal-patch-antenna-with-defected-ground-for-aircraft-applications/
+
+  [14] Design of Frequency Reconfigurable Array Antenna for Cognitive Radio Applications
+      Citation  : Design of Frequency Reconfigurable Array Antenna for Cognitive Radio Applications, Published in the International Journal of Advanced Research in Dynamical and Control Systems (JARDCS), ISSN: 1943023X, Vol.11, Special issue.3, pp.1405-1411, May 2019, Impact factor 0.11, USA
+      Publisher : the International Journal of Advanced Research in Dynamical and Control Systems (JARDCS)
+      URL       : https://www.amrita.edu/publication/design-of-frequency-reconfigurable-array-antenna-for-cognitive-radio-applications/
+
+  [15] Design and Implementation of Wideband Antenna Using Semi Elliptical Ground Plane for Ultra-Wideband Application
+      Citation  : Design and Implementation of Wideband Antenna Using Semi Elliptical Ground Plane for Ultra-Wideband Application, International Journal of Pure and Applied Mathematics, Volume 117, No. 16, 2017, pp.417-425, ISSN: 1311-8080 (Print) ISSN: 1314-3395 (on-line) Impact factor 0.25.
+      Publisher : International Journal of Pure and Applied Mathematics
+      URL       : https://www.amrita.edu/publication/design-and-implementation-of-wideband-antenna-using-semi-elliptical-ground-plane-for-ultra-wideband-application/
+
+  [16] Performance Enhancement of Modified Multiband Stacked Microstrip Patch Antenna for Wireless Communication
+      Citation  : Performance Enhancement of Modified Multiband Stacked Microstrip Patch Antenna for Wireless Communication, Middle East Journal of Scientific Research, ISSN1990-9233; 2016.24.IIECS.23149,pp.120-125, Scopus indexed
+      Publisher : Middle East Journal of Scientific Research
+      URL       : https://www.amrita.edu/publication/performance-enhancement-of-modified-multiband-stacked-microstrip-patch-antenna-for-wireless-communication/
+
+  [17] Design and analysis of Circular Patch Fractal Antenna for Radar Application
+      Citation  : Design and analysis of Circular Patch Fractal Antenna for Radar Application, Middle-East Journal of Scientific Research, ISSN 1990-9233, no:24(S1), pp.43-48, 2016.
+      Publisher : Middle-East Journal of Scientific Research
+      URL       : https://www.amrita.edu/publication/design-and-analysis-of-circular-patch-fractal-antenna-for-radar-application/
+
+  [18] Implementation of a Miniaturized Single Element Co-axial Continuous Transverse Stub Antenna for Microwave Application
+      Citation  : Implementation of a Miniaturized Single Element Co-axial Continuous Transverse Stub Antenna for Microwave Application, International Journal of Microwave and Optical Technology (IJMOT), USA for July 2015 issue, Vol.10, No.4, pp. 245-253,ISSN : 1553-0396 Impact factor 0.121
+      Publisher : International Journal of Microwave and Optical Technology
+      URL       : https://www.amrita.edu/publication/implementation-of-a-miniaturized-single-element-co-axial-continuous-transverse-stub-antenna-for-microwave-application/
+
+  [19] Design of Double Inclined Co-Axial Continuous Transverse Stub Antenna Array for Wireless Communication
+      Citation  : Design of Double Inclined Co-Axial Continuous Transverse Stub Antenna Array for Wireless Communication, International Journal of Microwave and Optical Technology (IJMOT), USA for May2015 issue, Vol.10, No3, pp.160-167,ISSN : 1553-0396, Impact factor 0.121
+      Publisher : International Journal of Microwave and Optical Technology
+      URL       : https://www.amrita.edu/publication/design-of-double-inclined-co-axial-continuous-transverse-stub-antenna-array-for-wireless-communication/
+
+  [20] Performance Enhancement and Implementation of Aperture Coupled Fractal Antenna for WIMAX and WLAN Application
+      Citation  : Vishnu Prakash, Dr.Jothilakshmi & Bharanitharan, J. & Ramkumar, V. & Shyam, C. & Reddy, V.. (2015). Performance enhancement and implementation of aperture coupled fractal antenna for WIMAX and WLAN application. International Journal of Applied Engineering Research. 10. 11113-11131.
+      Publisher : International Journal of Applied Engineering Research IJAER
+      URL       : https://www.amrita.edu/publication/performance-enhancement-and-implementation-of-aperture-coupled-fractal-antenna-for-wimax-and-wlan-application/
+
+  [21] Analysis of Different Wearable Textile Substrate Using Aperture Coupled Microstrip Patch Antenna for ISM Band
+      Citation  : Analysis of Different Wearable Textile Substrate Using Aperture Coupled Microstrip Patch Antenna for ISM Band, International Journal of Applied Engineering Research (IJAER) for Feb’2015, Vol.10, issue No.4, pp. 5257-5269, ISSN 0973-4562 Impact factor 0.125
+      Publisher : International Journal of Applied Engineering Research (IJAER)
+      URL       : https://www.amrita.edu/publication/analysis-of-different-wearable-textile-substrate-using-aperture-coupled-microstrip-patch-antenna-for-ism-band/
+
+  [22] Performance Enhancement of Continuous Transverse Stub Antenna Array with Monopole termination
+      Citation  : Performance Enhancement of Continuous Transverse Stub Antenna Array with Monopole termination, IEEE International Conference on Communication Control and Computing Technologies (ICCCT2010) at St.Xaviers Catholic College of Engineering, Kanyakumari from 07.10.2010 to 09.10.2010, pp.368–375, 978-4244-7768- 5/10/$26.00 2010 IEEE.
+      Publisher : IEEE
+      URL       : https://www.amrita.edu/publication/performance-enhancement-of-continuous-transverse-stub-antenna-array-with-monopole-termination/
+
+  [23] Design and Implementation of Reconfigurable Microstrip Patch Antenna for S-Band Applications
+      Citation  : Design and Implementation of Reconfigurable Microstrip Patch Antenna for S-Band Applications, WSEAS Transactions on Communications, Greece, volume 13, 2014, pp.178-185, E-ISSN: 2224-2864, Impact Factor 0.17
+      Publisher : WSEAS Transactions on Communications
+      URL       : https://www.amrita.edu/publication/design-and-implementation-of-reconfigurable-microstrip-patch-antenna-for-s-band-applications/
+
+  [24] A Novel Coaxial Continuous Transverse Stub Antenna Array for High-Frequency Satellite Applications
+      Citation  : A Novel Coaxial Continuous Transverse Stub Antenna Array for High-Frequency Satellite Applications, WSEAS Transactions on Communications, Greece, volume 13, 2014, pp:309-317, E-ISSN: 2224-2864, indexed by Scopus and  Elsevier (Impact Factor - 0.17).
+      Publisher : Elsevier
+      URL       : https://www.amrita.edu/publication/a-novel-coaxial-continuous-transverse-stub-antenna-array-for-high-frequency-satellite-applications/
+
+  [25] Miniaturised Multiband Two-Element Coaxial Transverse Stub Antenna for Satellite C-band Applications
+      Citation  : Miniaturised Multiband Two-Element Coaxial Transverse Stub Antenna for Satellite C-band Applications, IET Microwaves, Antennas and Propagation, England, Available online: 22 January 2014, Print ISSN 1751-8725, Online ISSN 1751-8733, vol. 8, no.7, pp.474-481, May 14, 2014, Impact factor 2.03
+      Publisher : IET Microwaves
+      URL       : https://www.amrita.edu/publication/miniaturised-multiband-two-element-coaxial-transverse-stub-antenna-for-satellite-c-band-applications/
+
+  [26] Design and Analysis of Miniaturized Multiband High Frequency Antenna for K and Ka Band Applications
+      Citation  : Design and Analysis of Miniaturized Multiband High Frequency Antenna for K and Ka Band Applications, WSEAS Transactions on Communications, Greece in the issue 12, volume 12, December 2013, pp: 670-681, E-ISSN: 2224-2864, Impact Factor 0.17
+      Publisher : WSEAS Transactions on Communications
+      URL       : https://www.amrita.edu/publication/design-and-analysis-of-miniaturized-multiband-high-frequency-antenna-for-k-and-ka-band-applications/
+
+  [27] Design and Development of Quad-Band H-Shaped Microstrip Patch Antenna for WiFi and LTE Applications
+      Citation  : Design and Development of Quad-Band H-Shaped Microstrip Patch Antenna for WiFi and LTE Applications, WSEAS Transactions on Communications, Greece, volume 13, 2014, pp:234-241, E-ISSN: 2224-2864, indexed by Scopus and  Elsevier Impact Factor - 0.17
+      Publisher : WSEAS Transactions on Communications
+      URL       : https://www.amrita.edu/publication/design-and-development-of-quad-band-h-shaped-microstrip-patch-antenna-for-wifi-and-lte-applications/
+
+  [28] Microstrip Wearable O-Shaped Reconfigurable antenna for Medical Applications
+      Citation  : Microstrip Wearable O-Shaped Reconfigurable antenna for Medical Applications, International Journal of Recent Technology and Engineering (IJRTE), Vol.8, issue1, May 2019, EISSN: 2277-3878, pp.318-324
+      Publisher : International Journal of Recent Technology and Engineering (IJRTE)
+      URL       : https://www.amrita.edu/publication/microstrip-wearable-o-shaped-reconfigurable-antenna-for-medical-applications/
+
+──────────────────────────────────────────────────────────────────────
+  TEXT BOOKS AUTHORED
+──────────────────────────────────────────────────────────────────────
+Teaching
+Major Courses Taught
+Antenna Theory and Design
+Antennas and Wave Propagation
+RF and Microwave Engineering
+MIC and RF System Design
+Advanced Radiation Systems
+Satellite Communication
+Advanced Satellite Based Systems
+Electromagnetic Interference and Compatibility in System Design
+Television and Video Engineering
+Ad-hoc Sensor Networks
+Electronic Circuits
+Modern Digital Communication
+Microprocessors and Microcontrollers
+Microcontroller and its Applications.
+
+
+
+
+══════════════════════════════════════════════════════════════════════

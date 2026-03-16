@@ -1,0 +1,206 @@
+══════════════════════════════════════════════════════════════════════
+  DR. KAVITHA P
+══════════════════════════════════════════════════════════════════════
+  Assistant Professor (Sl. Gd), Department of Mechanical Engineering, School of Engineering - Chennai
+
+  Email      : p_kavitha@ch.amrita.edu
+  Profile    : https://www.amrita.edu/faculty/kavitha-p/
+  Scopus     : https://www.scopus.com/authid/detail.uri?authorId=8266612100
+  Photo      : https://www.amrita.edu/wp-content/themes/amrita/images/avatar.jpg
+
+  Qualification     : B.E., M.E., Ph.D
+  Research Interests: Mathematical Control Theory and Real time applications of Control Systems , Stability Analysis of Linear and Non-linear Systems, Industrial Automation , Design of Electrical Equivalent circuits for Mechanical Processes
+
+
+──────────────────────────────────────────────────────────────────────
+  BIOGRAPHY
+──────────────────────────────────────────────────────────────────────
+Bio Dr. Kavitha P currently serves as Assistant Professor (Selection Grade) in the Department of Mechanical Engineering, Amrita School of Engineering, Amrita Vishwa Vidyapeetham, Chennai Campus. She has more than ten years of Teaching and Research Experience . He has published 20+Research Articles in Peer-reviewed International Journals (SCI, SCIE, and Scopus indexed journal) with the highest Impact Factor of 5.01 and 2 Book Chapters . In addition to that he has attended various International Conferences, Faculty Development programs, Workshops, and Training Programs . Qualification Ph.D. National Institute of Technology, Tiruchirappalli Dissertation Title:  A Study on the proofs and computational Complexity of Classical Stability Criteria in Control Engineering M. E (Power Electronics and Drives) Alagappa Chettiar College of Engineering and Technology, Anna University, Chennai B.E (Electronics and Instrumentation Engineering) Mookambigai College of Engineering, Anna University Chennai
+
+
+──────────────────────────────────────────────────────────────────────
+  QUALIFICATIONS
+──────────────────────────────────────────────────────────────────────
+Courses Taught
+Control Systems
+Advanced Control Theory
+System Identification and Adaptive Control
+Process Automation
+Process Control
+Digital Techniques
+Basic Electrical and Electronics Engineering
+Technical Skills
+MATLAB
+LABVIEW (2 years Experience
+OrCAD PSpice Designer Software
+KEYENCE Software- PLC
+
+
+──────────────────────────────────────────────────────────────────────
+  EXPERIENCE
+──────────────────────────────────────────────────────────────────────
+Workshops/Training Programs Attended
+Six Day online UHV II FDP,
+organized by All India Council for Technical Education (AICTE), August 2024.
+IEEE
+Signal Processing Society Sponsored 2024, IEEE SPS Seasonal School on Exploring Quantum Signal Processing: Core Principles to Applications, July 2024.
+ATAL Academy Faculty Development Program on “
+Semiconductor device design from RTL to GDS II”
+at Veltech Rangarajan Dr. Sagunthala R And D Institute Of Science And Technology, Chennai, December 2023.
+FDP on the theme “
+Inculcating Universal Human Values in Technical Education
+” organized by All India Council for Technical Education (AICTE) at Veltech Rangarajan Dr. Sagunthala R And D Institute Of Science And Technology, Chennai, July 2023.
+Online Short term Course on “
+Exploratory Data Analysis for Deep Learning Using Python and Microsoft Power BI
+”, CSE Department, NIT- Warangal, June 2023.
+IEEE Sponsored One Week, Faculty Development Programme on “
+Computational Intelligence-Algorithms and Implementation
+” VTU Chennai, December 2022.
+Seventh Annual Workshop on “
+Advances and Success Stories of Robust and Adaptive Control
+”, ACDOS, IISc Bangalore, September 2017.
+Three days Workshop on “Integrated Process Design and Control”, NIT Trichy, February 2017.
+
+
+──────────────────────────────────────────────────────────────────────
+  JOURNAL ARTICLES  (11 total)
+──────────────────────────────────────────────────────────────────────
+
+  [1] Design and Simulation of a Resonance-based MEMS Viscosity Sensor
+      Citation  : Vishnampet, Deeksha Shridhar, Sujan Yenuganti, Sankalp Paliwal, Mythili Peparthi, and Kavitha Panneerselvam. "Design and simulation of a resonance-based MEMS viscosity sensor." Journal of Computational Electronics 23, no. 1 (2024): 122-130.
+      Publisher : Springer
+      URL       : https://www.amrita.edu/publication/design-and-simulation-of-a-resonance-based-mems-viscosity-sensor/
+
+  [2] Enhanced Model Reference Adaptive Control Scheme for Tracking Control of Magnetic Levitation System
+      Citation  : Rahul Sanmugam Gopi , Soundarya Srinivasan  , Kavitha Panneerselvam, Yuvaraja Teekaraman  , Ramya Kuppusamy  and Shabana Urooj, “Enhanced Model Reference Adaptive Control Scheme for Tracking Control of Magnetic Levitation System”, Energies,  MDPI, vol.14, pp.1 -13, 2021
+      Publisher : Energies
+      URL       : https://www.amrita.edu/publication/enhanced-model-reference-adaptive-control-scheme-for-tracking-control-of-magnetic-levitation-system/
+
+  [3] Evolutionary Optimization based Fractional Order Controller Design for Web Transport Systems in Process Industries
+      Citation  : Hari Priya. N, P. Kavitha, Seshadhri Srinivasan, Juri Belikov, “Evolutionary Optimization based Fractional Order Controller Design for Web Transport Systems in Process Industries”, International Journal of Advanced Intelligence Paradigms, Inderscience, vol. 12, pp. 317–330, 2019
+      Publisher : Inderscience
+      URL       : https://www.amrita.edu/publication/evolutionary-optimization-based-fractional-order-controller-design-for-web-transport-systems-in-process-industries/
+
+  [4] Dynamic control of welding current and welding time to investigate ultimate tensile strength of miab welded T11 tubes
+      Citation  : Dhivyasri, G., S. G. Rahul, P. Kavitha, S. Arungalai Vendan, KA Ramesh Kumar, Liang Gao, and Akhil Garg. “Dynamic control of welding current and welding time to investigate ultimate tensile strength of miab welded T11 tubes”, Journal of Manufacturing Processes, 32 (2018) pp 564-581
+      Publisher : Journal of Manufacturing Processes
+      URL       : https://www.amrita.edu/publication/dynamic-control-of-welding-current-and-welding-time-to-investigate-ultimate-tensile-strength-of-miab-welded-t11-tubes/
+
+  [5] Model reference adaptive controller for enhancing depth of penetration and bead width during Cold Metal Transfer joining process
+      Citation  : Rahul, S. G., G. Dhivyasri, P. Kavitha, S. Arungalai Vendan, KA Ramesh Kumar, Akhil Garg, and Liang Gao, “Model reference adaptive controller for enhancing depth of penetration and bead width during Cold Metal Transfer joining process”,  Robotics and Computer-Integrated Manufacturing, 53 (2018), 122-134
+      Publisher : Robotics and Computer-Integrated Manufacturing
+      URL       : https://www.amrita.edu/publication/model-reference-adaptive-controller-for-enhancing-depth-of-penetration-and-bead-width-during-cold-metal-transfer-joining-process/
+
+  [6] Genetic algorithm optimization of process parameters for magnetic pulse welded copper–stainless steel tubular joints
+      Citation  : S. G. Rahul and P. Kavitha, “Genetic algorithm optimization of process parameters for magnetic pulse welded copper–stainless steel tubular joints”, Journal of Computational and Theoretical Nanoscience, vol. 15, no. 8, pp. 2438–2443, 2018
+      Publisher : Journal of Computational and Theoretical Nanoscience
+      URL       : https://www.amrita.edu/publication/genetic-algorithm-optimization-of-process-parameters-for-magnetic-pulse-welded-copper-stainless-steel-tubular-joints/
+
+  [7] Adaptive Controller to Minimize Position Disturbances of Tool Pin While Joining Aluminium Metal Matrix Composites by Friction Stir Welding
+      Citation  : Rahul S G, Kavitha P, Adaptive Controller to Minimize Position Disturbances of Tool Pin While Joining Aluminium Metal Matrix Composites by Friction Stir Welding, International Journal of Mechanical Engineering and Technology 9(10), 2018, pp. 399–416.
+      Publisher : International Journal of Mechanical Engineering and Technology
+      URL       : https://www.amrita.edu/publication/adaptive-controller-to-minimize-position-disturbances-of-tool-pin-while-joining-aluminium-metal-matrix-composites-by-friction-stir-welding/
+
+  [8] Supervisory GPC and Evolutionary PI Controller for Web Transport Systems
+      Citation  : Muthukumar, N. Seshadhri Srinivasan, K. Ramkumar, P. Kavitha, Valentina Emila Balas, “Supervisory GPC and Evolutionary PI Controller for Web Transport Systems”, ACTA Polytechnica Hungarica (vol.12, No.5, pp - 135-153), 2015
+      Publisher : ACTA Polytechnica Hungarica
+      URL       : https://www.amrita.edu/publication/supervisory-gpc-and-evolutionary-pi-controller-for-web-transport-systems/
+
+  [9] Simple and straight proofs of stability criteria for finite-dimensional linear time invariant systems
+      Citation  : Kavitha, P. and Ramakalyan, A. “Simple and straight proofs of stability criteria for finite-dimensional linear time invariant systems”, Transactions of the Institute of Measurement and Control (vol.36, No.4, pp. 523-528), 2014
+      Publisher : Transactions of the Institute of Measurement and Control
+      URL       : https://www.amrita.edu/publication/simple-and-straight-proofs-of-stability-criteria-for-finite-dimensional-linear-time-invariant-systems/
+
+  [10] Computational Complexity of Kharitonov’s Robust Stability Test
+      Citation  : Kavitha, P. and Ramakalyan, A. “Computational Complexity of Kharitonov’s Robust Stability Test”, International Journal of Control Science and Engineering (Vol. 3, No.2, pp.81-85), 2013
+      Publisher : International Journal of Control Science and Engineering
+      URL       : https://www.amrita.edu/publication/computational-complexity-of-kharitonovs-robust-stability-test/
+
+  [11] A computationally faster algorithm to test the stability of characteristic polynomials
+      Citation  : Kavitha, P. and Ramakalyan, A. “A computationally faster algorithm to test the stability of characteristic polynomials”, Int. J. Systems, Control and Communications ( Vol. 5, No. 2, pp.166 -176), 2013
+      Publisher : Int. J. Systems, Control and Communications
+      URL       : https://www.amrita.edu/publication/a-computationally-faster-algorithm-to-test-the-stability-of-characteristic-polynomials/
+
+──────────────────────────────────────────────────────────────────────
+  CONFERENCE PROCEEDINGS  (9 total)
+──────────────────────────────────────────────────────────────────────
+
+  [1] Monitoring Indoor Mint Crop Conditions for a Controlled Environment Using IoT
+      Citation  : S. G. Rahul, P. Kavitha, V. S. Hemakumar, P. D. Kumar, and P. M. K. Reddy, “Monitoring Indoor Mint Crop Conditions for a Controlled Environment Using IoT,” in Proceedings of the 2nd International Conference on Sustainable Computing and Smart Systems (ICSCSS 2024), pp. 357–362, 2024
+      Publisher : Proceedings of the 2nd International Conference on Sustainable Computing and Smart Systems
+      URL       : https://www.amrita.edu/publication/monitoring-indoor-mint-crop-conditions-for-a-controlled-environment-using-iot/
+
+  [2] IoT-Enhanced Automatic Child Detection System for Cars
+      Citation  : P. Kavitha, K. P. Teja, S. G. Rahul, D. Andra, and V. Tanakala, “IoT-Enhanced Automatic Child Detection System for Cars,” in Proceedings of the 5th International Conference on Electronics and Sustainable Communication Systems (ICESC 2024), pp. 503–508, 2024.
+      Publisher : Proceedings of the 5th International Conference on Electronics and Sustainable Communication Systems
+      URL       : https://www.amrita.edu/publication/iot-enhanced-automatic-child-detection-system-for-cars/
+
+  [3] IoT-Based Traffic Control System for Emergency Vehicles
+      Citation  : P. Kavitha, K. P. Teja, S. G. Rahul, K. R. K. Reddy, and V. S. C. Reddy, “IoT-Based Traffic Control System for Emergency Vehicles,” in Proceedings of the International Conference on Intelligent Algorithms for Computational Intelligence Systems (IACIS 2024), 2024.
+      Publisher : Proceedings of the International Conference on Intelligent Algorithms for Computational Intelligence Systems
+      URL       : https://www.amrita.edu/publication/iot-based-traffic-control-system-for-emergency-vehicles/
+
+  [4] System identification based Plant Model Estimation of Friction Stir Welding Process for joining Aluminium Metal Matrix Composites
+      Citation  : S. G. Rahul, A. Sharmila and P. Kavitha, “System identification based Plant Model Estimation of Friction Stir Welding Process for joining Aluminium Metal Matrix Composites”, 2019 Innovations in Power and Advanced Computing Technologies (i-PACT), Vellore, India, 2019, pp. 1-6
+      Publisher : Innovations in Power and Advanced Computing Technologies (i-PACT)
+      URL       : https://www.amrita.edu/publication/system-identification-based-plant-model-estimation-of-friction-stir-welding-process-for-joining-aluminium-metal-matrix-composites/
+
+  [5] Design and Development of Peristaltic Soft Robot Using Shape Memory Alloy Actuators with different control strategies
+      Citation  : Patil, R., Patra, N., Sharma, A., Kavitha, P., A. Palani, I. “Design and Development of Peristaltic Soft Robot Using Shape Memory Alloy Actuators with different control strategies”, IOP Conference Series : Materials Science and Engineering, 2018
+      Publisher : IOP Conference Series : Materials Science and Engineering
+      URL       : https://www.amrita.edu/publication/design-and-development-of-peristaltic-soft-robot-using-shape-memory-alloy-actuators-with-different-control-strategies/
+
+  [6] Model Reference Adaptive Controller for enhancing BeadWidth and Depth of Penetration during Cold Metal Transfer Process
+      Citation  : Rahul SG, Dhivyasri G, Kavitha P, Arungalai Vendan S, “Model Reference Adaptive Controller for enhancing BeadWidth and Depth of Penetration during Cold Metal Transfer Process”, IEEE International ((Biennial) Conference on Technological Advancements in Power and Energy”, TAP Energy-2017, AMIRTA  University, Kollam, 22-23 Dec 2017
+      Publisher : IEEE
+      URL       : https://www.amrita.edu/publication/model-reference-adaptive-controller-for-enhancing-beadwidth-and-depth-of-penetration-during-cold-metal-transfer-process/
+
+  [7] Design of PSO Based PI controller for Tension Control in Web Transport Systems
+      Citation  : Hari Priya. N, P. Kavitha, Muthukumar. N, Seshadhri Srinivasan, K. Ramkumar, “Design of PSO Based PI controller for Tension Control in Web Transport Systems", Advances in Intelligent Systems and Computing Vol. 398 , pp – 509 – 516, 2016
+      Publisher : Advances in Intelligent Systems and Computing
+      URL       : https://www.amrita.edu/publication/design-of-pso-based-pi-controller-for-tension-control-in-web-transport-systems/
+
+  [8] L1 – Adaptive Control Based Inner Control Loops of a Slybird MAV
+      Citation  : Chalikonda.Sai Vamsi, Kale. Alexander, Shanmugham. Viswanathan, P. Kavitha, “L1 - Adaptive Control Based Inner Control Loops of a Slybird MAV”, Indian Control Conference 2016 Hyderabad, India
+      Publisher : Indian Control Conference
+      URL       : https://www.amrita.edu/publication/l1-adaptive-control-based-inner-control-loops-of-a-slybird-mav/
+
+  [9] Camera Gimbal Stabilization Using Conventional PID Controller And Evolutionary Algorithms
+      Citation  : R J Rajesh and Kavitha P, “Camera Gimbal Stabilization Using Conventional PID Controller And Evolutionary Algorithms", IEEE Conference on Computer, Communication and Control, IC4 – 2015, India
+      Publisher : IEEE
+      URL       : https://www.amrita.edu/publication/camera-gimbal-stabilization-using-conventional-pid-controller-and-evolutionary-algorithms/
+
+──────────────────────────────────────────────────────────────────────
+  TEXT BOOKS AUTHORED
+──────────────────────────────────────────────────────────────────────
+Experience
+Assistant Professor (Selection Grade) :
+Amrita School of Engineering, Chennai Campus (Dec 2024 -Present )
+Associate  Professor :
+Vel Tech Rangarajan Dr. Sagunthala R&D Institute of Science and Technology  (Dec 2022 – Nov 2024 )
+Automation Trainer :
+Competition Team Technology ( India ) Private Limited, Oragadam, Kanchipuram (Jun 2020 – Nov 2022)
+Associate Professor :
+Vellore Institute of Technology, Vellore (Dec 2013 – Nov 2018)
+Temporary Faculty :
+National Institute of Technology, Tiruchirappalli (Aug 2012- May 2013)
+
+
+──────────────────────────────────────────────────────────────────────
+  ACHIEVEMENTS & AWARDS
+──────────────────────────────────────────────────────────────────────
+Awards & Recognitions
+Received “
+Certificate of Merit
+” under the
+Academic Proficiency Award
+during Under graduation.
+Major Research Interests
+Mathematical Control Theory and Real time applications of Control Systems
+Stability Analysis of Linear and Non-linear Systems
+Industrial Automation
+Design of Electrical Equivalent circuits for Mechanical Processes
+
+
+
+══════════════════════════════════════════════════════════════════════

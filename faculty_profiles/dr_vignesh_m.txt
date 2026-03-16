@@ -1,0 +1,365 @@
+══════════════════════════════════════════════════════════════════════
+  DR. VIGNESH M.
+══════════════════════════════════════════════════════════════════════
+  Assistant Professor (Sr. Gr.), Department of Mechanical Engineering, Amrita School of Engineering, Chennai
+
+  Email      : m_vignesh@ch.amrita.edu
+  Profile    : https://www.amrita.edu/faculty/m-vignesh/
+  Photo      : https://webfiles.amrita.edu/2024/10/vignesh-amrita-faculty.jpg
+
+  Qualification     : BE, M.Tech., Ph.D
+  Research Interests: Additive Manufacturing, Computer Aided Manufacturing (CAM), Laser Assisted Machining (LAM), Micro and Nano manufacturing, Wire Electrical Discharge Hybrid Turning (WEDHT).
+
+
+──────────────────────────────────────────────────────────────────────
+  BIOGRAPHY
+──────────────────────────────────────────────────────────────────────
+Bio Dr. Vignesh M currently serves as Assistant Professor (Sr. Gr.) in the Department of Mechanical Engineering, Amrita School of Engineering, Amrita Vishwa Vidyapeetham, Chennai Campus. He has more than 7 years of Teaching and Research Experience. He has published 25 Research Articles in Peer-reviewed International Journals (SCI and Scopus indexed journal) and 5 Book Chapters. In addition to that, he has attended various International Conferences, Faculty Development programs, Workshops, and Training Programs and acted as a resource person in one of the faculty development programme. Academic Qualification 2020 PhD Vellore Institute of Technology, Vellore Dissertation Title: Machining Analysis and Characterization of Wire Electrical Discharge Turning Ti-6Al-4V Alloy. 2015 M. Tech. (Manufacturing Engineering) Vellore Institute of Technology, Vellore. 2013 B.E. (Mechanical Engineering) Velammal Engineering College, Chennai
+
+
+──────────────────────────────────────────────────────────────────────
+  QUALIFICATIONS
+──────────────────────────────────────────────────────────────────────
+Experience
+March 2022 to Present
+Assistant Professor,
+Amrita School of Engineering, Chennai Campus
+July 2021 to March 2022
+Assistant Professor,
+Sri Venkateswara College of Engineering (SVCE), Sriperumbudur
+December 2020 to May 2021
+Assistant Professor,
+Saveetha School of Engineering, SIMATS, Chennai
+July 2017 to June 2020
+Assistant Professor Junior
+, Vellore Institute of Technology, Vellore
+October 2016 to June 2017
+Research Associate
+, Vellore Institute of Technology, Vellore
+June 2015 to May 2016
+Assistant Professor
+, KPR Institute of Engineering and Technology, Coimbatore
+
+
+──────────────────────────────────────────────────────────────────────
+  EXPERIENCE
+──────────────────────────────────────────────────────────────────────
+Project
+Consultancy Project Completed
+Completed a Consultancy project titled “Hi-Tech Containerized, Mobile Jaggery Making Unit from Sugar Cane Juice” along with my colleagues for the company M/s. Gulf Engineering, UAE.
+
+
+──────────────────────────────────────────────────────────────────────
+  JOURNAL ARTICLES  (32 total)
+──────────────────────────────────────────────────────────────────────
+
+  [1] Exploration of morphological and mechanical behaviour of Al2O3/Al-Mg-Cr-Zn alloy composites with Al6O13Si2 addition
+      Citation  : G. Anbuchezhiyan, Vignesh M, Vigneshwaran Shanmugam, Putta Nageswara rao, “Exploration of Morphological and Mechanical Behaviour of Al2O3/Al-Mg-Cr-Zn alloy composites with Al6O13Si2 addition”, Materials Letters, 357, 135696, 2024.
+      Publisher : Elsevier
+      URL       : https://www.amrita.edu/publication/exploration-of-morphological-and-mechanical-behaviour-of-al2o3-al-mg-cr-zn-alloy-composites-with-al6o13si2-addition/
+
+  [2] Enriching mechanical, wear, and corrosion behaviour of SiO2/TiO2 reinforced Al 5754 alloy hybrid composites
+      Citation  : M Vignesh, G Anbuchezhiyan, VK Mamidi, AV Anand, “Enriching mechanical, wear, and corrosion behaviour of SiO2/TiO2 reinforced Al 5754 alloy hybrid composites”, Materials Letters, 361, 136106, 2024.
+      Publisher : Elsevier
+      URL       : https://www.amrita.edu/publication/enriching-mechanical-wear-and-corrosion-behaviour-of-sio2-tio2-reinforced-al-5754-alloy-hybrid-composites/
+
+  [3] Effect of raster orientation on pure nylon, carbon fibre nylon, and glass fibre nylon using three-dimensional printing
+      Citation  : Kirubakaran G, Senthamaraikannan C, Vignesh M, “Effect of raster orientation on pure nylon, carbon fibre nylon, and glass fibre nylon using 3D printing”, Part E: Journal of Process Mechanical Engineering (Sage), 2024
+      URL       : https://www.amrita.edu/publication/effect-of-raster-orientation-on-pure-nylon-carbon-fibre-nylon-and-glass-fibre-nylon-using-three-dimensional-printing/
+
+  [4] Experimental investigation on the mechanical performance of the Al2O3 and ZrO2 added Al-Mg-Si alloy for structural applications
+      Citation  : Olusegun Adebayo Ogunsanya, Abayomi Adewale Akinwande, R Raj Mohan, Henry Talabi, M Saravana Kumar, Vignesh M, Abhijit Bhowmik, “Experimental investigation on the mechanical performance of the Al2O3 and ZrO2 added Al-Mg-Si alloy for structural applications”, Part E: Journal of Process Mechanical Engineering (Sage),2023.
+      URL       : https://www.amrita.edu/publication/experimental-investigation-on-the-mechanical-performance-of-the-al2o3-and-zro2-added-al-mg-si-alloy-for-structural-applications/
+
+  [5] Investigation on mechanical behaviour of Al–Mg-Si alloy hybridized with calcined eggshell and TiO2 particulates
+      Citation  : M Saravana Kumar, Abayomi Adewale Akinwande, Che-Hua Yang, M Vignesh, Valentin Romanovski, “Investigation on mechanical behaviour of Al–Mg-Si alloy hybridized with calcined eggshell and TiO2 particulates”, Biomass Conversion and Biorefinery,2023.
+      Publisher : Springer
+      URL       : https://www.amrita.edu/publication/investigation-on-mechanical-behaviour-of-al-mg-si-alloy-hybridized-with-calcined-eggshell-and-tio2-particulates/
+
+  [6] Effect of process parameter on wire cut EDM using RSM method
+      Citation  : R Selvam, M Vignesh, R Pugazhenthi, G Anbuchezhiyan, M Satyanarayana Gupta, “Effect of process parameter on wire cut EDM using RSM method”, International Journal on Interactive Design and Manufacturing (IJIDeM),2023.
+      Publisher : Springer
+      URL       : https://www.amrita.edu/publication/effect-of-process-parameter-on-wire-cut-edm-using-rsm-method/
+
+  [7] Experimental investigation to optimize machining parameters for super duplex stainless steel in spark EDM using die-sinking and MQL system
+      Citation  : T Sampath Kumar, M Vignesh, Ayush Bansi Mathur, Omkar Vinay Chunamari, “Experimental investigation to optimize machining parameters for super duplex stainless steel in spark EDM using die-sinking and MQL system”, Part E: Journal of Process Mechanical Engineering (Sage),2023.
+      URL       : https://www.amrita.edu/publication/experimental-investigation-to-optimize-machining-parameters-for-super-duplex-stainless-steel-in-spark-edm-using-die-sinking-and-mql-system/
+
+  [8] Implication of machining characteristics of PLA/BRONZE intermixture synthesized by additive manufacturing
+      Citation  : G Anbuchezhiyan, M Vignesh, “Implication of machining characteristics of PLA/BRONZE intermixture synthesized by additive manufacturing”, Materials Letters, 351, 135065, 2023.
+      Publisher : Elsevier
+      URL       : https://www.amrita.edu/publication/implication-of-machining-characteristics-of-pla-bronze-intermixture-synthesized-by-additive-manufacturing/
+
+  [9] Metallographic Characterization of Laser Peened Ti6Al4V Subjected to Hydrogen Charging
+      Citation  : Ranjith Kumar G, Rajyalakshmi G, Swaroop S, Vignesh M, Sathishkumar M, Jia Deng  “Metallographic Characterization of Laser Peened Ti6Al4V Subjected to Hydrogen Charging”, Journal of Materials Engineering Performance, March 2023.
+      Publisher : Springer
+      URL       : https://www.amrita.edu/publication/metallographic-characterization-of-laser-peened-ti6al4v-subjected-to-hydrogen-charging/
+
+  [10] Possibilities, performance and challenges of nitinol alloy fabricated by Directed Energy Deposition and Powder Bed Fusion for biomedical implants
+      Citation  : M. Sathishkumar, Challa Praneeth Kumar, Sannepalli Shanmukh Sagar Ganesh, Mohith Venkatesh, N. Radhika, M. Vignesh, Ashwath Pazhani, "Possibilities, performance and challenges of nitinol alloy fabricated by Directed Energy Deposition and Powder Bed Fusion for biomedical implants",Journal of Manufacturing Processes, Volume 102, 2023, Pages 885-909, ISSN 1526-6125
+      Publisher : Elsevier Ltd
+      URL       : https://www.amrita.edu/publication/possibilities-performance-and-challenges-of-nitinol-alloy-fabricated-by-directed-energy-deposition-and-powder-bed-fusion-for-biomedical-implants/
+
+  [11] Magnesium role in additive manufacturing of biomedical implants – Challenges and opportunities
+      Citation  : Kaushik V, Nithish Kumar B, Sakthi Kumar S, Vignesh M, “Magnesium role in additive manufacturing of biomedical implants – Challenges and opportunities”, Additive Manufacturing.
+      Publisher : Elsevier
+      URL       : https://www.amrita.edu/publication/magnesium-role-in-additive-manufacturing-of-biomedical-implants-challenges-and-opportunities/
+
+  [12] Metal additive manufacturing of commercial aerospace components – A comprehensive review
+      Citation  : Ranjith Kumar G, Sathishkumar M, Vignesh M, Manikandan M, Rajyalakshmi G, Ramanujam R, Arivazhagan N, “Metal Additive Manufacturing of Commercial Aerospace Components – A Comprehensive Review”, Proceedings of the Institution of Mechanical Engineers, Part E: Journal of Process Mechanical Engineering, Volume 237, 2022.
+      URL       : https://www.amrita.edu/publication/metal-additive-manufacturing-of-commercial-aerospace-components-a-comprehensive-review/
+
+  [13] Hot Corrosion Demeanour Comparison of Constant and Pulsed Current Welded Hastelloy X in Na2SO4, V2O5, and NaCl Salt Mixture at 900 °C
+      Citation  : M Sathishkumar, M Manikandan, N Arivazhagan, B Arulmurugan, Vignesh M, S Rajakumar, S Rajkumar, “Hot Corrosion Demeanour Comparison of Constant and Pulsed Current Welded Hastelloy X in Na2SO4, V2O5, and NaCl Salt Mixture at 900 °C” - Materials Research Express (IOP)
+      Publisher : IOP
+      URL       : https://www.amrita.edu/publication/hot-corrosion-demeanour-comparison-of-constant-and-pulsed-current-welded-hastelloy-x-in-na2so4-v2o5-and-nacl-salt-mixture-at-900-c/
+
+  [14] Machinability Analysis of Y2O3 Reinforced Magnesium Rare Earth Alloys Using WEDHT process
+      Citation  : Vignesh M, R Ramanujam, Gururaj Parande, Manoj Gupta, “Machinability Analysis of Y2O3 Reinforced Magnesium Rare Earth Alloys Using WEDHT process” - Machining Science and Technology (Taylor & Francis)
+      Publisher : Taylor & Francis
+      URL       : https://www.amrita.edu/publication/machinability-analysis-of-y2o3-reinforced-magnesium-rare-earth-alloys-using-wedht-process/
+
+  [15] Structural analysis of hybridized glass fiber hemp fiber reinforced composite wheel rim
+      Citation  : R. Pugazhenthi, G. Anbuchezhiyan, R.K. Muthuraman, Vignesh M, A. Ponshanmugakumar, “Optimization of fatigue life and fractography analysis of knuckle joint”,Materials Today:	Proceedings(Elsevier),
+      Publisher : Elsevier
+      URL       : https://www.amrita.edu/publication/structural-analysis-of-hybridized-glass-fiber-hemp-fiber-reinforced-composite-wheel-rim/
+
+  [16] Numerical Modelling and Experimental validation of crater formation in WEDM Hybrid Turning of Ti6Al4V Alloy
+      Citation  : Vignesh M, R Ramanujam, “Numerical Modelling and Experimental validation of crater formation in WEDM Hybrid Turning of Ti6Al4V Alloy”, Part E: Journal of Process Mechanical Engineering (Sage) Vol. 235:2 (2021) 392-404. (IF-1.620)
+      Publisher : Part E: Journal of Process Mechanical Engineering (Sage)
+      URL       : https://www.amrita.edu/publication/numerical-modelling-and-experimental-validation-of-crater-formation-in-wedm-hybrid-turning-of-ti6al4v-alloy/
+
+  [17] Development of Biomedical Implants through Additive Manufacturing (AM) – A Review
+      Citation  : Vignesh M, G. Ranjith Kumar, M. Sathishkumar, M. Manikandan, G. Rajyalakshmi, R. Ramanujam, N. Arivazhagan, “Development of Biomedical Implants through Additive Manufacturing (AM) – A Review”, Journal of Materials Engineering and Performance (Springer).Vol. 30 (2021)
+      Publisher : Springer
+      URL       : https://www.amrita.edu/publication/development-of-biomedical-implants-through-additive-manufacturing-am-a-review/
+
+  [18] Machinability Investigations on Aerospace Custom 450 Alloy Using TiAlN/TiCN, TiCN/TiAlN Coated and Uncoated Carbide Tools
+      Citation  : T Sampath Kumar, Vignesh M, R Ramanujam, A. John Rajan, “Machinability Investigations on Aerospace Custom 450 Alloy Using TiAlN/TiCN, TiCN/TiAlN Coated and Uncoated Carbide Tools” Journal Européen des Systèmes Automatisés Vol. 54:2 (2021) 325-334. (Scopus Indexed).
+      Publisher : Journal Européen des Systèmes Automatisés
+      URL       : https://www.amrita.edu/publication/machinability-investigations-on-aerospace-custom-450-alloy-using-tialn-ticn-ticn-tialn-coated-and-uncoated-carbide-tools/
+
+  [19] Multi objective study on machining characteristics of AISI H-11 Tool steel prepared by different processing techniques
+      Citation  : Vignesh M, R Ramanujam, “Multi objective study on machining characteristics of AISI H-11 Tool steel prepared by different processing techniques” Journal Européen des Systèmes Automatisés Vol. 54:2 (2021) 243-251.
+      Publisher : Journal Européen des Systèmes Automatisés
+      URL       : https://www.amrita.edu/publication/multi-objective-study-on-machining-characteristics-of-aisi-h-11-tool-steel-prepared-by-different-processing-techniques/
+
+  [20] Statistical modelling and analysis of material removal rate and surface roughness during Wire Electrical Discharge Hybrid Turning (WEDHT) process
+      Citation  : Vignesh M, R Ramanujam, “Statistical modelling and analysis of material removal rate and surface roughness during Wire Electrical Discharge Hybrid Turning (WEDHT) process”, Sadhana (Springer). Vol. 46:73 (2021) 1-9 (IF-1.188)
+      Publisher : Springer
+      URL       : https://www.amrita.edu/publication/statistical-modelling-and-analysis-of-material-removal-rate-and-surface-roughness-during-wire-electrical-discharge-hybrid-turning-wedht-process/
+
+  [21] A study on statistical analysis and modelling of MRR and surface roughness during WEDHT process
+      Citation  : Presented the paper titled “A study on statistical analysis and modelling of MRR and surface roughness during WEDHT process” in the International Conference on Materials and Manufacturing Methods (MMM’19) held at NIT, Trichy on July 5-7, 2019.
+      Publisher : MMM’19
+      URL       : https://www.amrita.edu/publication/a-study-on-statistical-analysis-and-modelling-of-mrr-and-surface-roughness-during-wedht-process/
+
+  [22] Comparative machining studies on Custom 450 alloy with TiCN, TiAlN coated and uncoated carbide tools using Taguchi-Fuzzy logic approach
+      Citation  : T Sampath Kumar, R Ramanujam, Vignesh M, D Rohith, V Manoj, PH Sankar, “Comparative machining studies on Custom 450 alloy with TiCN, TiAlN coated and uncoated carbide tools using Taguchi-Fuzzy logic approach” in Materials Research Express (IOP), Vol. 6 (2019) 066411. (IF – 1.620)
+      Publisher : Materials Research Express (IOP)
+      URL       : https://www.amrita.edu/publication/comparative-machining-studies-on-custom-450-alloy-with-ticn-tialn-coated-and-uncoated-carbide-tools-using-taguchi-fuzzy-logic-approach/
+
+  [23] Machining investigation on Ti-6Al-4V alloy using a wire electrical discharge hybrid turning (WEDHT) process
+      Citation  : Vignesh M, R Ramanujam, “Machining investigation on Ti-6Al-4V alloy using a wire electrical discharge hybrid turning (WEDHT) process” in Materials Research Express (IOP), Vol. 6 (2019)
+      Publisher : Materials Research Express (IOP)
+      URL       : https://www.amrita.edu/publication/machining-investigation-on-ti-6al-4v-alloy-using-a-wire-electrical-discharge-hybrid-turning-wedht-process/
+
+  [24] Machining of Ti–6Al–4V using diffusion annealed zinc‑coated brass wire in WEDHT
+      Citation  : Vignesh M, R Ramanujam, “Machining of Ti–6Al–4V using diffusion annealed zinc‑coated brass wire in WEDHT” in Journal of the Brazilian Society of Mechanical Sciences and Engineering (Springer)
+      Publisher : Springer
+      URL       : https://www.amrita.edu/publication/machining-of-ti-6al-4v-using-diffusion-annealed-zinccoated-brass-wire-in-wedht/
+
+  [25] Improvement of Machinability Using Eco-Friendly Cutting Oil in Turning Duplex Stainless Steel
+      Citation  : DA Ghatge, R Ramanujam, BS Reddy, Vignesh M, “Improvement of Machinability Using Eco-Friendly Cutting Oil in Turning Duplex Stainless Steel” in Materials Today: Proceedings (Elsevier), Vol. 5 (2018) 12303–12310. (Scopus Indexed)
+      Publisher : Elsevier
+      URL       : https://www.amrita.edu/publication/improvement-of-machinability-using-eco-friendly-cutting-oil-in-turning-duplex-stainless-steel/
+
+  [26] A Comprehensive Review on Wire Electrical Discharge Based Hybrid Turning (WEDHT)
+      Citation  : Vignesh M, R Ramanujam, P Kuppan, “A Comprehensive Review on Wire Electrical Discharge Based Hybrid Turning (WEDHT)” in Materials Today: Proceedings (Elsevier), Vol. 5 (2018) 12273–12284. (Scopus Indexed)
+      Publisher : Elsevier
+      URL       : https://www.amrita.edu/publication/a-comprehensive-review-on-wire-electrical-discharge-based-hybrid-turning-wedht/
+
+  [27] Comparative evaluation of performances of TiAlN, AlCrN, TiAlN/AlCrN coated carbide cutting tools and uncoated carbide cutting tools on turning Inconel 825 alloy using Grey Relational Analysis
+      Citation  : T Sampath Kumar, R Ramanujam, Vignesh M, N Tamiloli, Nishant Sharma, Shivam Srivastava, Akash Patel, “Comparative evaluation of performances of TiAlN, AlCrN, TiAlN/AlCrN coated carbide cutting tools and uncoated carbide cutting tools on turning Inconel 825 alloy using Grey Relational Analysis” in Sensors and Actuators A: Physical (Elsevier), Vol. 279 (2018)
+      Publisher : Elsevier
+      URL       : https://www.amrita.edu/publication/comparative-evaluation-of-performances-of-tialn-alcrn-tialn-alcrn-coated-carbide-cutting-tools-and-uncoated-carbide-cutting-tools-on-turning-inconel-825-alloy-using-grey-relational-analysis/
+
+  [28] Response optimisation in wire electrical discharge machining of AISI H11 tool steel using Taguchi – GRA approach
+      Citation  : Vignesh M, R Ramanujam, “Response optimisation in wire electrical discharge machining of AISI H11 tool steel using Taguchi – GRA approach” in International Journal of Machining and Machinability of Materials (Inderscience), Vol. 20(5) (2018) 474-495. (Scopus Indexed)
+      Publisher : International Journal of Machining and Machinability of Materials (Inderscience)
+      URL       : https://www.amrita.edu/publication/response-optimisation-in-wire-electrical-discharge-machining-of-aisi-h11-tool-steel-using-taguchi-gra-approach/
+
+  [29] Enhancement of Performance of Solar Parabolic Trough Collector Using Selective Absorption Coating
+      Citation  : AM Sukanta, Vignesh M, C Dhineshkumar, “Enhancement of Performance of Solar Parabolic Trough Collector Using Selective Absorption Coating” in Applied and Mechanics and Materials (Trans tech), Vol. 867 (2017) pp. 187-190.
+      Publisher : Applied and Mechanics and Materials (Trans tech)
+      URL       : https://www.amrita.edu/publication/enhancement-of-performance-of-solar-parabolic-trough-collector-using-selective-absorption-coating/
+
+  [30] A Parametric Optimization on Cutting Force during Laser Assisted Machining of Inconel 718 alloy
+      Citation  : Vignesh M, K Venkatesan, R Ramanujam, P Kuppan, “A Parametric Optimization on Cutting Force during Laser Assisted Machining of Inconel 718 alloy” in Applied Mechanics and Materials (Trans tech), Vol. No. 787 (2015) pp. 460-464.
+      Publisher : Applied Mechanics and Materials (Trans tech)
+      URL       : https://www.amrita.edu/publication/a-parametric-optimization-on-cutting-force-during-laser-assisted-machining-of-inconel-718-alloy/
+
+  [31] Tool Wear Analysis of Al 6061 reinforced with 10 wt% Al2O3 Using High Hardened Inserts
+      Citation  : Vignesh M, K Venkatesan, R Ramanujam, S Vijayan, “Tool Wear Analysis of Al 6061 reinforced with 10 wt% Al2O3 Using High Hardened Inserts” in Applied and Mechanics and Materials (Trans tech), Vol. 787 (2015) pp. 643-647.
+      Publisher : Applied and Mechanics and Materials (Trans tech)
+      URL       : https://www.amrita.edu/publication/tool-wear-analysis-of-al-6061-reinforced-with-10-wt-al2o3-using-high-hardened-inserts/
+
+  [32] Study of Cutting force and Surface Roughness in machining of Al alloy Hybrid Composite and Optimized using Response Surface Methodology
+      Citation  : K Venkatesan, R Ramanujam, J Joel, P Jeyapandiarajan, Vignesh M, Darsh Jiten Tolia, R Venkata Krishna, “Study of Cutting force and Surface Roughness in machining of Al alloy Hybrid Composite and Optimized using Response Surface Methodology”, in Procedia Engineering (Elsevier), Vol. No. 97 (2014) pp. 677-686.
+      Publisher : Elsevier
+      URL       : https://www.amrita.edu/publication/study-of-cutting-force-and-surface-roughness-in-machining-of-al-alloy-hybrid-composite-and-optimized-using-response-surface-methodology/
+
+──────────────────────────────────────────────────────────────────────
+  TEXT BOOKS AUTHORED
+──────────────────────────────────────────────────────────────────────
+Conferences
+Participation in Conferences
+Presented the paper titled “A study on statistical analysis and modelling of MRR and surface roughness during WEDHT process” in the International Conference on Materials and Manufacturing Methods (MMM’19) held at NIT, Trichy on July 5-7, 2019.
+Presented the paper titled “Study on machining characteristics of AISI H-11 Tool steel processed by different processing techniques” in the International Conference on Progress in Automotive Technologies (ICPAT 2019) held at VIT University, Vellore on March 7-9, 2019.
+Presented the paper titled “Improvement of Machinability Using Eco-FriendlyCutting Oil in Turning Duplex Stainless Steel” in the International Conference on Materials, Manufacturing and Modeling (ICMMM-2017) held at VIT University, Vellore on March 9-11, 2017.
+Presented the paper titled “A Comprehensive Review on Wire Electrical Discharge Based Hybrid Turning (WEDHT)” in ICMMM-2017 held at VIT University, Vellore on March 9-11, 2017.
+Presented the paper titled “Modeling and Optimization of Cutting Parameters on Dry Turning of Duplex Stainless Steel using Coated Carbide Inserts” in the International conference on TAMMIE 2016, at KPR Institute of Engineering and Technology, Coimbatore during March 04-05, 2016.
+Presented the paper titled “Content Enrichment – Needs of Industries” in 18
+th
+ISTE TN & P section Annual convention for Faculty members of Engineering Colleges, held at KPR Institute of Engineering and Technology, Coimbatore during December 10-11, 2015.
+Presented the paper titled “A Parametric Optimization on Cutting Force during Laser Assisted Machining of Inconel 718 alloy” in the International conference on Sustainable Energy Resources, Materials and Technologies (ISERMAT 2015) Conference held at SSN College of Engineering, Chennai during January 08-09, 2015.
+Presented the paper titled “Tool Wear Analysis of Al 6061 reinforced with 10 wt%
+Al
+2
+O
+3
+Using High Hardened Inserts
+” in
+ISERMAT 2015 Conference held at SSN
+College of Engineering, Chennai during January 08-09, 2015.
+Presented the paper titled “Multi response Optimization of machining parameters during turning of Al 6063 alloy reinforced with SiC particulates” in theInternational Mechanical Engineering Congress (IMEC 2014) Conference held at National Institute of Technology (NIT), Tiruchirapalli on June 2014.
+Presented the paper titled “
+Flank wear analysis of Al 6061 reinforced with Al
+2
+O
+3
+using
+High hardened inserts” in the 8
+th
+Science, Engineering and Technology (SET) Conference held at VIT University, Vellore on May 2014.
+Presented the paper titled “Fabrication and Machinability study of Al – 6063 Metal Matrix Composites reinforced with Silicon Carbide particles” in the 7
+th
+SET Conference held at VIT University, Vellore on November 2013.
+Bestpapers:
+Received the best paper award for the paper titled “Flank wear analysis of Al 6061
+reinforced with Al
+2
+O
+3
+using High hardened inserts
+” in the
+8
+th
+SET Conference
+held at
+VIT University, Vellore during May 2014.
+Received the best paper award for the paper titled “Aparametricoptimizationoncutting forceduringLaserassistedmachiningofInconel718alloy” in the 9
+th
+SETConference held at VIT University, Vellore during November 2014.
+Workshops attended:
+Attended a Five-day online workshop on “Metallurgy for Non-metallurgists”, organized by the Centre for Innovation and Product Development (CIPD), VIT Chennai during 14th to 18th of December, 2020.
+Attended Two-day Pre-conference workshop on “BioMaterials, BioEngineering & BioTheranostics [BioMET-2018]” held at VIT University, Vellore during 24
+th
+& 25
+th
+July, 2018.
+Attended a One-day workshop on “ANN approach for Predictive Modelling and Optimization” held at VIT University, Vellore on 28
+th
+October 2017.
+Attended a One-day national level workshop on “Advances in Design of Experiments (DOE)” held at VIT University, Vellore on 21
+st
+October 2016.
+Attended a One-day nationalworkshopon“AcademicwritingandPublicationEthics” held at VIT University, Vellore on 5
+th
+August 2016.
+Attended a One-day workshop on “Emerging Applications of Laser Technology in Manufacturing” held at VIT University, Vellore on 13
+th
+February 2015.
+FDPs attended:
+Attended a Five-day FDP on “Applications of Artificial Intelligence in Modern Manufacturing” organized by Karunya Institute of Technology and Sciences, August 2021.
+Attended a Five-day ATAL FDP on “Additive Manufacturing: Current Trends and Prospects towards Developing AM research” organized by IIT Kanpur, August 2021.
+Attended a Five-day ATAL FDP on “Advanced Materials Processing and Characterization” organized by VIT, Vellore, September 2021.
+Attended a Five-day ATAL FDP on “3D printing and design of metals andpolymers” organized by IIT Indore, December 2021.
+Trainings undertaken:
+Attended Three days Training on EDGECAM Milling and Turning at Kriatec Services Private Limited, Chennai, from 26
+th
+to 28
+th
+December, 2022.
+Attended Two days Training on AMS VMC Operator Cum Programming at Ace Micromatic Tech Centre, Chennai, on 29
+th
+August and 05
+th
+September, 2022.
+Attended a Five days GIAN Course on Fundamentals of Micromachining, at IIT Kanpur, from 14
+th
+to 21
+st
+August, 2017.
+Attended a Five days GIAN Course on Micro and Nano Manufacturing Processes, at IIT Madras, from 5
+th
+to 10
+th
+December, 2016.
+Attended a Three days training on Effective Communication conducted at KPR Institute of Engineering and Technology, Coimbatore from 28
+th
+to 30
+th
+October, 2015.
+Attended a Four days training on Programming & Operations on CNC VMC at LakshmiMachineWorks(LMW)Ltd.,MachineToolDivision,Coimbatore, from 11
+th
+to 14
+th
+August, 2015.
+AttendedaOne day FDP on Recent Trend in CAD/CAM/CAE Technology conducted at KPR Institute of Engineering and Technology, Coimbatore on 30
+th
+June, 2015.
+Attended a Three days training on Teaching for ‘Gen Z’ Learners – A Perspective conducted at KPR Institute of Engineering and Technology, Coimbatore from 08
+th
+to 10
+th
+June, 2015.
+Speaker in Webinars:
+One of the speakers in 4 Days online Webinar on “Advances in Machining and Metal Joining Process”, organized by Department of Mechanical Engineering, SVCET(A), Chittoor.
+
+
+──────────────────────────────────────────────────────────────────────
+  ACHIEVEMENTS & AWARDS
+──────────────────────────────────────────────────────────────────────
+Software Skills
+Solid works, CNC Programming, ANSYS, MINITAB, Pro-E, COMSOL.
+
+
+──────────────────────────────────────────────────────────────────────
+  CONFERENCES ORGANIZED
+──────────────────────────────────────────────────────────────────────
+Achievements
+Awards and Medals
+Secured 3rd Place in the Thiruvallur District Powerlifting Championship held at Thiruvallur in 04-12-2011.
+Secured 3rd Place in the Anna University Powerlifting Championship held at Velammal Engineering College, Chennai on 05-09-2010.
+Co-Curricular Achievements
+Successfully completed a course in “Basic Design in Creo Elements/Pro 5.0” at Sree Engineering Services, Chennai on 31
+st
+October, 2011.
+Got 13
+th
+position in National Gokart Championship held at Lovely Professional University (LPU), Punjab on March 28
+th
+, 2013.
+Was a part of organizing team of International Conference on “BioMaterials, BioEngineering & BioTheranostics [BioMET-2018]” held at VIT University, Vellore during 24
+th
+to 28
+th
+July, 2018.
+Extra-Curricular Achievements
+Was a Faculty Co-ordinator in organizing Riviera 2018 and 2019 – An International Sports and Cultural Fest.
+Represented Tamilnadu in the Unequipped Junior National Powerlifting Championship held at LUCKNOW during 01-02-2012 to 05-02-2012.
+Represented Thiruvallur District in the Tamilnadu Powerlifting Championship held at Kanchipuram District, during 17-12-2011 to 18-12-2011.
+
+
+══════════════════════════════════════════════════════════════════════

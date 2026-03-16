@@ -1,0 +1,129 @@
+══════════════════════════════════════════════════════════════════════
+  DR. DAMODARAN V.
+══════════════════════════════════════════════════════════════════════
+  Assistant Professor, Dept. of Electronics and Communication Engineering, School of Engineering, Chennai
+
+  Email      : v_damodaran@ch.amrita.edu
+  Profile    : https://www.amrita.edu/faculty/damodaran-v/
+  Photo      : https://webfiles.amrita.edu/2024/10/damodaran-v.jpg
+
+  Qualification     : B. Tech., M.Tech., Ph.D
+  Research Interests: Semiconductor Devices, Spintronic Devices
+
+
+──────────────────────────────────────────────────────────────────────
+  BIOGRAPHY
+──────────────────────────────────────────────────────────────────────
+Bio Dr. Damodaran V. currently serves as Assistant Professor (Sr.Gr.) in the Department of Electronics and Communication Engineering at the School of Engineering, Amrita Vishwa Vidyapeetham, Chennai Campus. “When the skies are clear, the ground is illuminated.” – Nichiren Damodaran V (Damu) holds a Ph.D. in Electronics from Vellore Institute of Technology (2024), an M.E in VLSI Design from Anna University (2013), and a B.Tech in Electronics and Communication from SRM Institute of Science and Technology (2008). Before Joiningasan Assistant Professor at the Department of Electronics and Communicationin Amrita Vishwa Vidyapeetham, Chennai in September 2021, Damu worked as an Assistant Professor (Jr) at Vellore Institute of Technology, Chennai Campus. Earlier he had worked as a Project Associate in a DRDO projectunder Dr. V.Kamakoti in RISE Lab at IIT Madras, Chennai. Damu’s work focuses on studying the carrier dynamics of charge carriers in different semiconducting materials and thereby exploring the possibilities of modeling high-performance and longer retention memory devices. In collaboration with Dr.Kaustab Ghosh (his PhD supervisor), Vellore Institute of Technology, Chennai, he and his team (Ms. Greeshma &Mr.Pranav) are exploring the electronic properties and electrical characteristics of graphenenanoribbons. Along with Dr.Sarathchandran, Amrita Vishwa Vidyapeetham, Chennai, he and his team (Mr. Sai Pavan & Mr. Tharunkarthik) are involved in developing a graphene-silver hybrid nanocomposite sensor for detecting bio-contaminants in wastewater along with a few other exciting research works.
+
+
+──────────────────────────────────────────────────────────────────────
+  QUALIFICATIONS
+──────────────────────────────────────────────────────────────────────
+Academic Qualification
+Ph.D.
+Faculty: School of Electronics Engineering (Full-time)
+Thesis Title: Bandstructure modeling of quantum dots for memory device application
+University: Vellore Institute of Technology, Chennai.
+Viva Voce date: 05
+th
+February 2024
+Master of Technology
+Specialization: VLSI Design
+University: Anna University, Chennai.
+Year of passing: 2013
+Bachelor of Technology
+Specialization: Electronics and Communication Engineering
+University: SRM Institute of Science and Technology, Chennai.
+Year of passing: 2008
+Higher Secondary
+Board: Higher Secondary, Tamilnadu
+Specialization: Maths, Physics, Chemistry, Computer Science
+Institution: Don Bosco Matriculation Higher Secondary School, Egmore, Chennai.
+Year of passing: 2004
+High School
+Board: Matriculation, Tamilnadu Institution:Don Bosco Matriculation Higher Secondary School, Egmore, Chennai.
+Year of passing: 2002
+
+
+──────────────────────────────────────────────────────────────────────
+  EXPERIENCE
+──────────────────────────────────────────────────────────────────────
+Academic Experience
+Assistant Professor (Sr. Gr.)
+Department of Electronics and Communication Engineering, Amrita School of Engineering, Amrita Vishwa Vidyapeetham, Chennai – 601103 Tamilnadu, India
+01.03.24
+Present
+­Assistant Professor
+Department of Electronics and Communication Engineering, Amrita School of Engineering, Amrita Vishwa Vidyapeetham, Chennai – 601103 Tamilnadu, India
+25.09.21
+29.02.24
+Assistant Professor (Jr)
+School of Electronics (SENSE), Vellore Institute of Technology, Chennai – 600048 Tamilnadu, India
+10.01.19
+28.02.21
+Experience
+December 2012 – December 2013 : Laboratory Instructor (VLSI Design Laboratory), Easwari Engineering College, Chennai.
+October 2008 to November 2009 : Project Associate, DRDO Project, IIT Madras.
+
+
+──────────────────────────────────────────────────────────────────────
+  JOURNAL ARTICLES  (6 total)
+──────────────────────────────────────────────────────────────────────
+
+  [1] Modelling and Simulation of carrier transport in quantum dot memory device for longer retention and minimized power consumption
+      Citation  : V.Damodaran, Kaustav Choudhury and Kaustab Ghosh,. “Modelling and Simulation of carrier transport in quantum dot memory device for longer retention and minimized power consumption”. Journal of Computational Electronics, Volume 20, Pages 178 – 194, 2021
+      Publisher : Journal of Computational Electronics
+      URL       : https://www.amrita.edu/publication/modelling-and-simulation-of-carrier-transport-in-quantum-dot-memory-device-for-longer-retention-and-minimized-power-consumption/
+
+  [2] Modelling and simulation of carrier transport in quantum dot memory device for longer rentention of data and minimized power consumption
+      Citation  : V. Damodaran, kaustav Choudhury and Kaustab Ghosh, “Modelling and simulation of carrier transport in quantum dot memory device for longer rentention of data and minimized power consumption”, Journal of Computational Electronics, 1-17, February 2021.
+      Publisher : Journal of Computational Electronics
+      URL       : https://www.amrita.edu/publication/modelling-and-simulation-of-carrier-transport-in-quantum-dot-memory-device-for-longer-rentention-of-data-and-minimized-power-consumption/
+
+  [3] A theoretical analysis of dark current in quantum dot infrared photodetector using non-equilibrium Green’s function model
+      Citation  : Rahul Kumar Gujaral, V.Damodaran and Kaustab Ghosh. “A theoretical analysis of dark current in quantum dot infrared photodetector using non-equilibrium Green’s function model”, Indian Journal of Science and Technology, Volume 9, Issue 36, 2016
+      Publisher : Indian Journal of Science and Technology
+      URL       : https://www.amrita.edu/publication/a-theoretical-analysis-of-dark-current-in-quantum-dot-infrared-photodetector-using-non-equilibrium-greens-function-model/
+
+  [4] Choice of quantum dot materials for fabricating memory device with longer storage and faster writing of information
+      Citation  : V.Damodaran and Kaustab Ghosh,. “Choice of quantum dot materials for fabricating memory device with longer storage and faster writing of information”. Superlattices and Microstructures, Volume 100, Pages 1042 – 1056, 2016
+      URL       : https://www.amrita.edu/publication/choice-of-quantum-dot-materials-for-fabricating-memory-device-with-longer-storage-and-faster-writing-of-information/
+
+  [5] A theoretical analysis of the dark current in quantum dot infrared photodetector using non-equilibrium Green’s function model
+      Citation  : Rahul Kumar Gujaral, V.Damodaran, Kaustab Ghosh. "A theoretical analysis of the dark current in quantum dot infrared photodetector using non-equilibrium Green's function model", Indian Journal of Science and Technology. Volume 9, Issue 36, September 2016.
+      Publisher : Indian Journal of Science and Technology
+      URL       : https://www.amrita.edu/publication/a-theoretical-analysis-of-the-dark-current-in-quantum-dot-infrared-photodetector-using-non-equilibrium-greens-function-model/
+
+  [6] Choice of quantum dot materials for fabricating memory devices with longer storage and faster writing of information
+      Citation  : V.Damodaran, Kaustab Ghosh, "Choice of quantum dot materials for fabricating memory devices with longer storage and faster writing of information", Superlattices and Microstructures. Volume 100 (20016), 1042-1056, October 2016.
+      Publisher : Superlattices and Microstructures
+      URL       : https://www.amrita.edu/publication/choice-of-quantum-dot-materials-for-fabricating-memory-devices-with-longer-storage-and-faster-writing-of-information/
+
+──────────────────────────────────────────────────────────────────────
+  TEXT BOOKS AUTHORED
+──────────────────────────────────────────────────────────────────────
+Skills
+Software Skills
+Band structure modelling -TiberCAD, Comsol Multiphysics
+Mathematical modelling – Matlab, Scilab
+Hardware descriptive language – Bluespec, Verilog
+Physical layout editor – Cadence, Tanner, Microwind
+PCB Design and Schematic – Eagle
+Hardware Skills
+FPGA Implementation – Xilinx and Altera platforms
+Developed Wireless sensor mote for WSN application
+Hands On experience on embedded development boards
+
+
+──────────────────────────────────────────────────────────────────────
+  ACHIEVEMENTS & AWARDS
+──────────────────────────────────────────────────────────────────────
+Subjects Handled
+Data Structures
+Cyber-Physical Systems: Design, Modelling and Simulation
+Computer Programming
+
+
+
+══════════════════════════════════════════════════════════════════════

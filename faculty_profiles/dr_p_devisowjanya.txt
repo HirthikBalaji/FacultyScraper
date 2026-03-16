@@ -1,0 +1,155 @@
+══════════════════════════════════════════════════════════════════════
+  DR. P. DEVISOWJANYA
+══════════════════════════════════════════════════════════════════════
+  Assistant Professor, Electronics and Communication Engineering, School of Engineering, Chennai
+
+  Email      : p_devisowjanya@ch.amrita.edu
+  Profile    : https://www.amrita.edu/faculty/p-devisowjanya/
+  Scopus     : https://www.scopus.com/authid/detail.uri?authorId=59730741600
+  Photo      : https://webfiles.amrita.edu/2024/08/p-devisowjanya.jpg
+
+  Qualification     : B.Tech., M.Tech., Ph.D
+  Research Interests: RF and microwave, material engineering, Flexible MIMO antennas, chipless RFID tags, circularly polarized antennas, Antennas in biomedical applications, cognitive antennas, reconfigurable antennas.
+
+
+──────────────────────────────────────────────────────────────────────
+  BIOGRAPHY
+──────────────────────────────────────────────────────────────────────
+Bio Dr. P. Devisowjanya, is currently serving as an Assistant Professor (Senior Grade) in the Department of Electronics and Communication Engineering, Amrita School of Engineering, Amrita Vishwa Vidyapeetham, Chennai, India. She has 3 years of research and 6 years of academic experience. She completed her PhD from Anna University, Chennai, India, in Optically transparent antennas and M.Techin Radar and MicrowaveEngineering from Andhra University. She received her B.Tech. in Electronics and Communication Engineering from Raghu engineering college affiliated to JNTU Kakinada. She has 2 patents and published 17 papers in Scopus indexed journals and conferences. She is the recipient of Amrita seed grant for the project paper based chipless RFID tags. She is expertise in MATLAB, Simulink, CST and ADS software for designing antennas, sensors and RF circuits. She is interested in combining material technology into designing antennas for various applications.
+
+
+──────────────────────────────────────────────────────────────────────
+  QUALIFICATIONS
+──────────────────────────────────────────────────────────────────────
+Academic Qualification
+Ph.D.
+Faculty: Faculty of Information and Communication Engineering (Full-time)
+Thesis Title: Certain Investigations On The Design Of Novel Optically Transparent Antennas For Automotive Communications
+Institution: SSN College of Engineering/ Anna University, Chennai, Tamilnadu, India
+Viva Voce date: 09
+th
+August 2021
+Master of Technology
+Specialization: Radar and Microwave Engineering
+Institution: Andhra University
+Year of passing: 2013
+Score: 9.14 CGPA, First Class with Distinction
+Bachelor of Technology
+Specialization: Electronics and Communication Engineering
+Institution: Raghu engineering college/JNTU Kakinada
+Year of passing: 2009
+Score: 71.5%,First Class with Distinction
+Higher Secondary
+Board: Intermediate Education, Andhra Pradesh
+Specialization: Maths, Physics, Chemistry Institution: Nalanda Girls junior college, Vijayawada, Andhra pradesh
+Year of passing: 2005
+Score: 91.5%,First Class with Distinction
+High School
+Board: Secondary school
+Institution: SFS school, Kasibugga, Andhra pradesh
+Year of passing: 2003
+Score: 92.6%,First Class with Distinction
+
+
+──────────────────────────────────────────────────────────────────────
+  EXPERIENCE
+──────────────────────────────────────────────────────────────────────
+Academic Experience
+Assistant Professor (Sr. Gr.)
+Department of Electronics and Communication Engineering, Amrita School of Engineering, Amrita Vishwa Vidyapeetham, Chennai – 601103 Tamilnadu, India
+01.07.21
+Present
+Assistant Professor
+Department of Electronics and Communication Engineering, Veltech Dr. RR and Dr. SR University, Avadi, Chennai
+08.6.17
+08.5.18
+Assistant Professor
+Department of Electronics and Communication Engineering, Gayathri Vidya Parishad college of Engineering (A), Madhurwada, Andhra Pradesh
+30.7.2014
+15.2.2016
+Assistant Professor
+Department of Electronics and Communication Engineering,Vignan Institute of Information Technology, Duvvada, Andhra Pradesh
+27.12.2013
+28.7.2014
+
+
+──────────────────────────────────────────────────────────────────────
+  JOURNAL ARTICLES  (11 total)
+──────────────────────────────────────────────────────────────────────
+
+  [1] Optically Transparent MIMO Antenna with Polarization Diversity for Vehicular Communications
+      Citation  : Mohammed Gulam Nabi Alsath, Potti Devi Sowjanya, Savarimuthu Kirubaveni & Indu V, Optically Transparent MIMO Antenna with Polarization Diversity for Vehicular Communications, International Journal of Electronics june 2023
+      Publisher : International Journal of Electronics
+      URL       : https://www.amrita.edu/publication/optically-transparent-mimo-antenna-with-polarization-diversity-for-vehicular-communications/
+
+  [2] Design and development of optically transparent rectenna for RF energy harvesting applications
+      Citation  : Devisowjanya, P., Gulam Nabi Alsath, M., Kirubaveni, S., & Sudhilaya, G., “Design and development of optically transparent rectenna for RF energy harvesting applications. International Journal of Microwave and Wireless Technologies, jan 2022, 14(8), 1081-1085. Impact factor: 1.09.
+      Publisher : International Journal of Microwave and Wireless Technologies
+      URL       : https://www.amrita.edu/publication/design-and-development-of-optically-transparent-rectenna-for-rf-energy-harvesting-applications/
+
+  [3] On the design and performance analysis of flexible planar monopole ultra wideband antennas for wearable wireless applications
+      Citation  : Deepa T, Rama Rao T, Sandeep kumar P, Malathi K, Gulam Nabi Alsath M, Devisowjanya P, Sachin kumar, “On the design and performance analysis of flexible planar monopole ultra wideband antennas for wearable wireless applications”, International Journal of Antennas and Propagation, Vol 2022, article ID 5049173, 14 pages, september 2022
+      Publisher : International Journal of Antennas and Propagation
+      URL       : https://www.amrita.edu/publication/on-the-design-and-performance-analysis-of-flexible-planar-monopole-ultra-wideband-antennas-for-wearable-wireless-applications/
+
+  [4] An optically transparent circularly polarized ultrahigh-frequency radio frequency identification reader antenna
+      Citation  : Devisowjanya, P., Gulam Nabi Alsath, M., Kirubaveni, S, Malathi Kanagasabai,Venkata Ramana Rao Yeragudipati, Jeevani W. Jayasinghe, Disala N. Udwawala, “An optically transparent circularly polarized ultrahigh-frequency radio frequency identification reader antenna, International Journal of RF and Microwave Computer-Aided Engineering, 2022, 32(8): e23225. Impact factor: 1.987
+      URL       : https://www.amrita.edu/publication/an-optically-transparent-circularly-polarized-ultrahigh-frequency-radio-frequency-identification-reader-antenna/
+
+  [5] Multilayer thin film based optically transparent dual‐band automotive windshield antenna
+      Citation  : P. Devi Sowjanya, M. Gulam Nabi Alsath, S. Kirubaveni, P. Balaji Barghav, “Multilayer thin film based optically transparent dual‐band automotive windshield antenna” International Journal of RF and Microwave Computer-Aided Engineering, December 2021, 32(4): e23038. Impact factor: 1.987.
+      URL       : https://www.amrita.edu/publication/multilayer-thin-film-based-optically-transparent-dualband-automotive-windshield-antenna/
+
+  [6] An Ultra-wideband Rectenna using Transparent Vivaldi Antenna for Radio Frequency Energy Harvesting
+      Citation  : P. Devi Sowjanya, M. Gulam Nabi Alsath, S. Kirubaveni, N. Santhosh, R. Govindaraj, “An Ultra-wideband Rectenna using Transparent Vivaldi Antenna for Radio Frequency Energy Harvesting” International Journal of RF and Microwave Computer aided Engineering, Vol 30, Issue 10, Oct 2020.
+      Publisher : International Journal of RF and Microwave Computer aided Engineering
+      URL       : https://www.amrita.edu/publication/an-ultra-wideband-rectenna-using-transparent-vivaldi-antenna-for-radio-frequency-energy-harvesting/
+
+  [7] A Novel Optically Transparent UWB Antenna for Automotive MIMO Communications
+      Citation  : D. Potti et al., "A Novel Optically Transparent UWB Antenna for Automotive MIMO Communications," in IEEE Transactions on Antennas and Propagation, vol. 69, no. 7, pp. 3821-3828, July 2021.
+      Publisher : IEEE Transactions on Antennas and Propagation
+      URL       : https://www.amrita.edu/publication/a-novel-optically-transparent-uwb-antenna-for-automotive-mimo-communications/
+
+  [8] Dual-Layer Conductive Oxide Based Optically Transparent Dual-Band Antenna for Automotive Windshields
+      Citation  : P. Devi Sowjanya, M. Gulam Nabi Alsath, S. Kirubaveni, P. Balaji Barghav, “Dual-Layer Conductive Oxide Based Optically Transparent Dual-Band Antenna for Automotive Windshields” International Journal of RF and Microwave Computer Aided Engineering, 2021, e23038. doi:10.1002/mmce.23038
+      Publisher : International Journal of RF and Microwave Computer Aided Engineering
+      URL       : https://www.amrita.edu/publication/dual-layer-conductive-oxide-based-optically-transparent-dual-band-antenna-for-automotive-windshields/
+
+  [9] Thin film based optically transparent  circular   monopole   antenna   for   wideband applications
+      Citation  : Potti, D., Kirubaveni, S., Sudhilaya, G. et al., “Thin film based optically transparent  circular   monopole   antenna   for   wideband applications” Analog Integrated Circuits Signal Processing (2021). https://doi.org/10.1007/s10470-021-01962-4
+      Publisher : Analog Integrated Circuits Signal Processing (2021).
+      URL       : https://www.amrita.edu/publication/thin-film-based-optically-transparent-circular-monopole-antenna-for-wideband-applications/
+
+  [10] Reconfigurable Bow-Tie Based Filtering Antenna for Cognitive Radio Applications
+      Citation  : Devi Sowjanya P, Pranamika B, Gulam Nabi Alsath M, Kirubaveni S, Udayaezhil S, Nilavathani V, “Reconfigurable Bow-Tie Based Filtering Antenna for Cognitive Radio Applications”, International Journal of RF & Microwave Computer Aided Engineering, Vol 30, Issue 7, March2020.
+      Publisher : International Journal of RF & Microwave Computer Aided Engineering
+      URL       : https://www.amrita.edu/publication/reconfigurable-bow-tie-based-filtering-antenna-for-cognitive-radio-applications/
+
+  [11] Design and Experimental Evaluation of a Proximity Coupled Transparent Patch Antenna for WLAN
+      Citation  : P. Devi Sowjanya, M. Gulam Nabi Alsath, S. Kirubaveni, R. Govindaraj, N. Santhosh, “Design and Experimental Evaluation of a Proximity Coupled Transparent Patch Antenna for WLAN” in IETE
+      Publisher : IETE Journal of Research
+      URL       : https://www.amrita.edu/publication/design-and-experimental-evaluation-of-a-proximity-coupled-transparent-patch-antenna-for-wlan/
+
+──────────────────────────────────────────────────────────────────────
+  TEXT BOOKS AUTHORED
+──────────────────────────────────────────────────────────────────────
+Other Achievements
+Serving as Doctoral Committee member for 4 research scholars of Anna university.
+Guiding a part-time scholar in Amrita School of engineering, Chennai.
+Delivered a “Hands-on training on the design of Optically Transparent Antennas” as part of the international workshop conducted by Anna university on Antenna Design Technologies for Intelligent Transport System (25 to 27 September 2023)
+
+
+──────────────────────────────────────────────────────────────────────
+  ACHIEVEMENTS & AWARDS
+──────────────────────────────────────────────────────────────────────
+Subjects Handled
+Analog Communication
+Digital Communication
+Transmission lines and radiating systems
+Computational Electromagnetics
+Radar signal processing
+RF system design
+
+
+
+══════════════════════════════════════════════════════════════════════

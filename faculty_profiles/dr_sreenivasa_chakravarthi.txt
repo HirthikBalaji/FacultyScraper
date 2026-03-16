@@ -1,0 +1,145 @@
+══════════════════════════════════════════════════════════════════════
+  DR. SREENIVASA CHAKRAVARTHI
+══════════════════════════════════════════════════════════════════════
+  Associate Professor, Department of Computer Science and Engineering, School of Computing, Chennai
+
+  Email      : ss_chakravarthi@ch.amrita.edu
+  Profile    : https://www.amrita.edu/faculty/sreenivasa-chakravarthi/
+  Photo      : https://webfiles.amrita.edu/2023/05/s-s-chakravarthi.jpg
+
+  Qualification     : BE, M.Tech., Ph.D
+  Research Interests: IoT-Cloud Computing real-time applications, Machine Learning & Computational Intelligence, Network Security, Systems Resiliency
+
+
+──────────────────────────────────────────────────────────────────────
+  BIOGRAPHY
+──────────────────────────────────────────────────────────────────────
+Bio Dr. Sreenivasa Chakravarthi Sangapu is Associate Professor in the Department of Computer Science and Engineering, Amrita School of Computing, Amrita Vishwa Vidyapeetham, Chennai. Over 18 years of experience, he had held several positions in the software product development industry and academia. He was a Technical Lead (Non-Functional Attributes) in India Software Labs of IBM India Pvt. Ltd, and ShipNet Software Solutions India Pvt. Ltd. He was a Subject Matter Expert in Test-Driven Development which he piloted and pioneered it inhighly volatile teams and successfully delivered the deliverables in time. He pursued Bachelors of Engineering (CSE) from Visweswaraiah Technological University in 2004 and M.Tech (CSE) in 2012 from JNTUA College of Engineering, Anantapuram. He received PhD from VIT University, Chennai in 2021 for developing Intelligent & Resilient framework for Anomalies Detection in Cloud Services. He received Visiting Post-Doctoral Fellowshipfrom City, University of London, and primarily works on developing intelligent models to detect anomalies in applications &distinct environments. His other research interest includes Computational Intelligence, Systems Resiliency, IoT-Cloud Computing real-time applications. He delivered guest/expert lectures addressing the industry-institution gap and in his domain expertise. Also, he is an active member of IEEE, IEEE Computational Intelligence Society and CSI chapters.
+
+
+──────────────────────────────────────────────────────────────────────
+  QUALIFICATIONS
+──────────────────────────────────────────────────────────────────────
+Education
+2021 : Ph.D.
+Computer Science and Engineering
+VIT University, Chennai, Tamilnadu, India
+2012 : M. Tech.
+, Computer Science and Engineering
+JNTUA College of Engineering, JNTUA, Anantapuram, Andhra Pradesh, India
+2004 : B.E.
+, Computer Science and Engineering
+VTU University, Belgaum, Karnataka, India
+
+
+──────────────────────────────────────────────────────────────────────
+  EXPERIENCE
+──────────────────────────────────────────────────────────────────────
+Certificates
+IUCEE (Indo Universal Collaboration for Engineering Education) certified Online Education Professional.
+IIT-B certified Professional to use ICT in Engineering Education and Blended Learning.
+
+
+──────────────────────────────────────────────────────────────────────
+  JOURNAL ARTICLES  (9 total)
+──────────────────────────────────────────────────────────────────────
+
+  [1] Cloud Services Anomalies Detection Using Network Flowdata Analysis
+      Citation  : Cloud Services Anomalies Detection Using Network Flowdata Analysis, published in Journal of Algebraic Statistics
+      Publisher : Journal of Algebraic Statistics
+      URL       : https://www.amrita.edu/publication/cloud-services-anomalies-detection-using-network-flowdata-analysis/
+
+  [2] Extreme Learning based Gesture Recognition for enhancing Human Computer Interaction
+      Citation  : Extreme Learning based Gesture Recognition for enhancing Human Computer Interaction, Accepted in Journal of Scientific & Industrial Research (JSIR), 2022
+      Publisher : Accepted in Journal of Scientific & Industrial Research (JSIR)
+      URL       : https://www.amrita.edu/publication/extreme-learning-based-gesture-recognition-for-enhancing-human-computer-interaction/
+
+  [3] Deep Learning Based Intrusion Detection in Cloud Services for Resilience Management
+      Citation  : Sangapu, Sreenivasa Chakravarthi & Kannan, Raju & Natarajan, V. & Gao, Xiao-Zhi. (2022). Deep Learning Based Intrusion Detection in Cloud Services for Resilience Management. Computers, Materials & Continua. 71. 5117-5133. 10.32604/cmc.2022.022351.
+      Publisher : Computers, Materials and Continua
+      URL       : https://www.amrita.edu/publication/deep-learning-based-intrusion-detection-in-cloud-services-for-resilience-management/
+
+  [4] Optimization of Network Coverage and Lifetime of the Wireless Sensor Network Based on Pareto Optimization using Non-Dominated Sorting Genetic Approach
+      Citation  : S. Sreenivasa Chakravarthi, G. Hemanth Kumar, Optimization of Network Coverage and Lifetime of the Wireless Sensor Network based on Pareto Optimization using Non-dominated Sorting Genetic Approach, Procedia Computer Science, Volume 172,2020
+      Publisher : Procedia Computer Science
+      URL       : https://www.amrita.edu/publication/optimization-of-network-coverage-and-lifetime-of-the-wireless-sensor-network-based-on-pareto-optimization-using-non-dominated-sorting-genetic-approach/
+
+  [5] Non-linear dimensionality reduction-based intrusion detection using deep autoencoder
+      Citation  : S Sreenivasa Chakravarthi and R. Jagadeesh Kannan, “Non-linear Dimensionality Reduction-based Intrusion Detection using Deep Autoencoder” International Journal of Advanced Computer Science and Applications(IJACSA), 10(8), 2019
+      Publisher : International Journal of Advanced Computer Science and Applications
+      URL       : https://www.amrita.edu/publication/non-linear-dimensionality-reduction-based-intrusion-detection-using-deep-autoencoder/
+
+  [6] Monitoring Cloud Services Exploitation using Heterogeneous Network Flowdata Analysis
+      Citation  : Sangapu, Sreenivasa Chakravarthi & Ramanathan, Sakkaravarthi. (2016). Monitoring Cloud Services Exploitation using Heterogeneous Network Flowdata AnalysisMonitoring Cloud Services Exploitation using Heterogeneous Network Flowdata Analysis. International Journal of Control Theory and Applications. 9. 299-309.
+      Publisher : International Journal of Control Theory and Applications
+      URL       : https://www.amrita.edu/publication/monitoring-cloud-services-exploitation-using-heterogeneous-network-flowdata-analysis/
+
+  [7] A Graph based Employee Talent Assessment and Allocation of Projects
+      Citation  : A Graph based Employee Talent Assessment and Allocation of Projects, published in International Journal of Innovative Research in Computer and Communication Engineering, 2015
+      Publisher : International Journal of Innovative Research in Computer and Communication Engineering
+      URL       : https://www.amrita.edu/publication/a-graph-based-employee-talent-assessment-and-allocation-of-projects/
+
+  [8] A review on intrusion detection techniques and intrusion detection systems in MANETs
+      Citation  : S. S. Chakravarthi and S. Veluru, "A Review on Intrusion Detection Techniques and Intrusion Detection Systems in MANETs," 2014 International Conference on Computational Intelligence and Communication Networks, 2014, pp. 730-737, doi: 10.1109/CICN.2014.159.
+      Publisher : IEEE Xplore
+      URL       : https://www.amrita.edu/publication/a-review-on-intrusion-detection-techniques-and-intrusion-detection-systems-in-manets/
+
+  [9] Congestion Detection and Control with Control Plane Functionality (CDC-CPF) in Cross Layer Designing of Multihop Networks
+      Citation  : Sangapu, Sreenivasa Chakravarthi & Madhavi, Dr. (2013). Congestion Detection and Control with Control Plane Functionality (CDC-CPF) in Cross Layer Designing of Multihop Networks. Lecture Notes on Software Engineering. 1-6. 10.7763/LNSE.2013.V1.1.
+      Publisher : Lecture Notes on Software Engineering
+      URL       : https://www.amrita.edu/publication/congestion-detection-and-control-with-control-plane-functionality-cdc-cpf-in-cross-layer-designing-of-multihop-networks/
+
+──────────────────────────────────────────────────────────────────────
+  TEXT BOOKS AUTHORED
+──────────────────────────────────────────────────────────────────────
+Professional Appointments
+Organization
+Designation
+Duration
+Amrita School of Engineering, Amrita Viswa Vidyapeetham, Chennai, Tamilnadu, India
+Associate Professor
+Jul 2022 – As on Date
+Sree Vidyanikethan Engineering College, Tirupati, Andhra Pradesh, India
+Associate Professor
+Jun 2021 – Jun 2022
+Sree Vidyanikethan Engineering College, Tirupati, Andhra Pradesh, India.
+Assistant Professor
+Jul 2013 – May 2021
+ShipNet Software Solutions India Pvt. Ltd., Chennai, Tamilnadu, India.
+Technical Lead
+Jan 2012 – Jun 2013
+IBM (Rational) India Pvt. Ltd. Bangalore, Karnataka, India.
+System Software Engineer
+Apr 2007 – Jan 2012
+Chirra Electronics Pvt. Ltd. Bangalore, India.
+Test Engineer
+Feb 2005 – Apr 2007
+
+
+──────────────────────────────────────────────────────────────────────
+  ACHIEVEMENTS & AWARDS
+──────────────────────────────────────────────────────────────────────
+Consultancy Works
+IoT based User Registration & Logistics for Science & Technology Expo.
+Recall Portal: Interactive Website for Alumni Interaction.
+Web Portal Design for “All-in-all Homes” – A Student Start-up.
+Lead & Project Consultant, the team of students, to compete in WIPRO competition 2014 for developing Cloud-based Internal Learning Portal.
+
+
+──────────────────────────────────────────────────────────────────────
+  CONFERENCES ORGANIZED
+──────────────────────────────────────────────────────────────────────
+Courses Handled
+Cloud Computing
+Data Structures
+Design and Analysis of Algorithms
+Human-Computer Interaction
+Internet of Things
+Machine Learning
+Middleware Technologies
+Network Security & Cryptography
+Professional Ethics
+Software Testing
+
+
+══════════════════════════════════════════════════════════════════════

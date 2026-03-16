@@ -1,0 +1,86 @@
+══════════════════════════════════════════════════════════════════════
+  SIMHADRI RAVISHANKAR
+══════════════════════════════════════════════════════════════════════
+  Assistant Professor (Sr.Gr), School of Engineering, Department of Electronics and Communication Engineering, Chennai
+
+  Email      : r_simhadri@ch.amrita.edu
+  Profile    : https://www.amrita.edu/faculty/r-simhadri/
+  Scopus     : https://www.scopus.com/authid/detail.uri?authorId=58706958200
+  Photo      : https://www.amrita.edu/wp-content/themes/amrita/images/avatar.jpg
+
+  Qualification     : M.Tech
+  Research Interests: Wireless Communications, Green Cellular Networks, Cooperative Diversity Systems, Non-Orthogonal Multiple Access, and Intelligent Reflecting Surfaces, and Signal Processing
+
+
+──────────────────────────────────────────────────────────────────────
+  BIOGRAPHY
+──────────────────────────────────────────────────────────────────────
+Bio Simhadri Ravishankar currently serves as Assistant Professor ( Sr.Gr ) in Department of Electronics and Communication Engineering, Chennai Campus. He received the B.E. degree in Electronics and Communication Engineering from Andhra University, Andhra Pradesh, India, and the M.Tech degree in Telecommunications from the National Institute of Technology Calicut in 2008 and 2010, respectively. He received doctoral degree from Indian Institute of Information Technology, Design and Manufacturing, Kancheepuram, India in 2025. Before joining the PhD program, he was a Faculty Member with the MIT, Madanapalle, India from July 2010 to June 2011 and Vignan University, Guntur, India, from July 2011 to July 2017.
+
+
+──────────────────────────────────────────────────────────────────────
+  QUALIFICATIONS
+──────────────────────────────────────────────────────────────────────
+Academic Qualifications
+2025
+Ph.D Wireless Communications – Indian Institute of Information Technology, Design and Manufacturing, Kancheepuram, Chennai
+2010
+M. Tech Telecommunications – First Class National Institute of Technology Calicut, Kerala
+2008
+B. E. Electronics and Communication Engineering – First Class SIR CRR College of Engineering, Andhra University, Andhra Pradesh
+
+
+──────────────────────────────────────────────────────────────────────
+  EXPERIENCE
+──────────────────────────────────────────────────────────────────────
+Academic Experience
+June 2025 to Present
+Assistant Professor (Sr.Gr),
+Department of Electronics and Communication Engineering, Amrita School of Engineering, Chennai Campus
+June 2024 to April 2025
+Faculty Associate,
+Department of Electronics and Communication Engineering, Amrita School of Engineering, Chennai Campus
+June 2011 to July 2017
+Assistant Professor,
+Department of Electronics and Communication Engineering, VFSTR University, Guntur, Andhra Pradesh
+July 2010 to June 2011
+Assistant Professor,
+Department of Electronics and Communication Engineering, Madanapalle Institute of Technology, Madanapalle, Andhra Pradesh
+
+
+──────────────────────────────────────────────────────────────────────
+  JOURNAL ARTICLES  (3 total)
+──────────────────────────────────────────────────────────────────────
+
+  [1] Intelligent Reflecting Surface-aided D2D-enabled Coordinated Multipoint NOMA systems over Nakagami-m fading channels
+      Citation  : S. Ravishankar and M. D. Selvaraj, “Intelligent Reflecting Surface-aided D2D-enabled Coordinated Multipoint NOMA systems over Nakagami-m fading channels,” International Journal of Communication Systems (Wiley) (Accepted).
+      Publisher : International Journal of Communication Systems
+      URL       : https://www.amrita.edu/publication/intelligent-reflecting-surface-aided-d2d-enabled-coordinated-multipoint-noma-systems-over-nakagami-m-fading-channels/
+
+  [2] Performance Analysis of Coordinated Multipoint NOMA Cellular Networks
+      Citation  : S. Ravishankar, B. Kokkalla and M. D. Selvaraj, “Performance Analysis of Coordinated Multipoint NOMA Cellular Networks,” 2023 IEEE Wireless Antenna and Microwave Symposium (WAMS), Ahmedabad, India, 2023, pp. 1-5
+      Publisher : IEEE
+      URL       : https://www.amrita.edu/publication/performance-analysis-of-coordinated-multipoint-noma-cellular-networks/
+
+  [3] Sparse NMF based speech enhancement with bases update
+      Citation  : V. Sunnydayal, N. Siva Prasad, S. Ravishankar, S. Surendran and N. K. Ragesh, “Sparse NMF based speech enhancement with bases update,” International Journal of Speech Technology, vol. 20, pp.443-454, May 2017
+      Publisher : Springer
+      URL       : https://www.amrita.edu/publication/sparse-nmf-based-speech-enhancement-with-bases-update/
+
+──────────────────────────────────────────────────────────────────────
+  TEXT BOOKS AUTHORED
+──────────────────────────────────────────────────────────────────────
+Teaching
+Wireless Communications
+Communication Networks
+Analog and Digital Communications
+Digital Signal Processing
+Signals and Systems
+Electro Magnetic Field Theory
+Digital Logic Design
+Probability Theory and Stochastic Processes
+
+
+
+
+══════════════════════════════════════════════════════════════════════

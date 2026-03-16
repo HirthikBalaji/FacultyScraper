@@ -1,0 +1,100 @@
+══════════════════════════════════════════════════════════════════════
+  DR. C. GANESH KUMAR
+══════════════════════════════════════════════════════════════════════
+  Chairperson, Department of Electronics and Communication Engineering, School of Computing, Chennai | Assistant Professor (Sl. Gd.), Department of Electronics and Communication Engineering, School of Computing, Chennai
+
+  Email      : c_ganeshkumar@ch.amrita.edu
+  Profile    : https://www.amrita.edu/faculty/c-ganeshkumar/
+  Scopus     : https://www.scopus.com/authid/detail.uri?authorId=57140321100
+  Photo      : https://webfiles.amrita.edu/2026/03/dr-ganesh-kumar-asst-professor-ece-chennai.webp
+
+  Qualification     : M.E, Ph.D.
+  Research Interests: Edge AI, ADAS, Deep Learning, Smart Grid
+
+
+──────────────────────────────────────────────────────────────────────
+  BIOGRAPHY
+──────────────────────────────────────────────────────────────────────
+Bio Dr. Ganesh Kumar C, is the Chairperson In-Charge of Electronics and Communication Engineering and an Assistant Professor (Selection Grade) in the Department of Electronics and Communication Engineering, School of Engineering, Amrita Vishwa Vidyapeetham, Chennai Campus. Dr. Ganesh earned his B.E. in Electronics and Communication Engineering from Arulmigu Kalasalingam College of Engineering, Anna University, Chennai, and M.E. in Embedded System Technologies from Anna University, Coimbatore. He received his doctoral degree from Anna University, Chennai. He has more than 14 years of teaching and research experience in his career. He has published more than 20 research articles in referred International Journals and Conferences. His current research interests include Underwater Pollution Monitoring, Blind Spot Detection, Crop Health Management, Home Energy Management System. He has been serving as a reviewer for peer-reviewed Journals like Springer and IOS Press. In addition, he has completed several certification courses from NPTEL and Udemy, focusing on multidisciplinary research.
+
+
+──────────────────────────────────────────────────────────────────────
+  QUALIFICATIONS
+──────────────────────────────────────────────────────────────────────
+Academic Qualifications
+March 2021 : Ph.D.
+Anna University, Chennai, Dissertation: Energy Management in Residential Communities Through AutomatedDemand Response (DR)
+2011 : M.E.
+Embedded System Technologies, Anna University, Coimbatore
+2009 : B.E.,
+Electronics and Communication Engineering, Arulmigu Kalasalingam College of Engineering, Anna University, Chennai
+
+
+──────────────────────────────────────────────────────────────────────
+  EXPERIENCE
+──────────────────────────────────────────────────────────────────────
+Academic Experience
+Assistant Professor (Selection Grade) at Amrita Vishwa Vidyapeetham, Chennai July 2023 –TillDate
+Assistant Professor (Senior Grade)at Amrita Vishwa Vidyapeetham, Chennai July 2021 – June 2023
+Senior Research Fellow at Hindustan Institute of Technology and Science, Chennai October 2020 – June 2021
+Research Scholar at Sri Sivasubramaniya Nadar College of Engineering, Chennai July 2017 – September 2020
+Assistant Professor-I at Kalasalingam University, Krishnankoil July 2016 – June 2017
+Assistant Professor at Mohamed Sathak A.J College of Engineering, Chennai June 2011 – December 2015
+
+
+──────────────────────────────────────────────────────────────────────
+  JOURNAL ARTICLES  (7 total)
+──────────────────────────────────────────────────────────────────────
+
+  [1] Deep Learning Model for Diagnosing the Severity of Diabetic Retinopathy
+      Citation  : Nikitha Reddy Nalla and Ganesh Kumar Chellamani, “Deep Learning Model for Diagnosing the Severity of Diabetic Retinopathy,” Fourth Congress on Intelligent Systems. CIS 2023. Lecture Notes in Networks and Systems (SPRINGER), vol 868, 2024, (SCOPUS Indexed)
+      Publisher : SPRINGER
+      URL       : https://www.amrita.edu/publication/deep-learning-model-for-diagnosing-the-severity-of-diabetic-retinopathy/
+
+  [2] Naïve Bayes Classifier Enabled Home Energy Management Scheme for Cost-effective End-user Comfort
+      Citation  : M. Firdouse Ali Khan, Ganesh Kumar Chellamani, and Premanand Venkatesh Chandramani, “Naïve Bayes Classifier Enabled Home Energy Management Scheme for Cost-effective End-user Comfort”, Journal of Intelligent & Fuzzy Systems (IOS Press), vol. 40, no. 1, pp. 403-413, 2021.
+      Publisher : IOS Press
+      URL       : https://www.amrita.edu/publication/naive-bayes-classifier-enabled-home-energy-management-scheme-for-cost-effective-end-user-comfort/
+
+  [3] Supervised Electricity Tariff Prediction using Random Forest validated through User Comfort and Constraint for a Home Energy Management Scheme
+      Citation  : Ganesh Kumar Chellamani, M. Firdouse Ali Khan, and Premanand Venkatesh Chandramani, “Supervised Electricity Tariff Prediction using Random Forest validated through User Comfort and Constraint for a Home Energy Management Scheme”, Journal of Intelligent & Fuzzy Systems (IOS Press), vol. 40, no. 1, pp. 745-757, 2021.
+      Publisher : IOS Press
+      URL       : https://www.amrita.edu/publication/supervised-electricity-tariff-prediction-using-random-forest-validated-through-user-comfort-and-constraint-for-a-home-energy-management-scheme/
+
+  [4] An Optimized Methodical Energy Management System for Residential Consumers Considering Price-Driven Demand Response Using Satin Bowerbird Optimization
+      Citation  : Ganesh Kumar Chellamani and Premanand Venkatesh Chandramani, “An Optimized Methodical Energy Management System for Residential Consumers Considering Price-Driven Demand Response Using Satin Bowerbird Optimization”, Journal of Electrical Engineering & Technology (SPRINGER), vol. 15, pp. 955–967, 2020.
+      Publisher : SPRINGER
+      URL       : https://www.amrita.edu/publication/an-optimized-methodical-energy-management-system-for-residential-consumers-considering-price-driven-demand-response-using-satin-bowerbird-optimization/
+
+  [5] Demand response management system with discrete time window using supervised learning algorithm
+      Citation  : Ganesh Kumar Chellamani and Premanand Venkatesh Chandramani, “Demand response management system with discrete time window using supervised learning algorithm”, Cognitive Systems Research (ELSEVIER), vol. 57, pp. 131-138, 2019.
+      Publisher : Cognitive Systems Research (ELSEVIER), vol. 57, pp. 131-138, 2019.
+      URL       : https://www.amrita.edu/publication/demand-response-management-system-with-discrete-time-window-using-supervised-learning-algorithm/
+
+  [6] Mining Based Device Control for Home Automation
+      Citation  : C Ganesh Kumar, S Januja Josephine, and Premanand V Chandramani, “Mining Based Device Control for Home Automation”, Advances in Intelligent Systems and Computing (SPRINGER), vol. 394, pp. 1049-1058, 2016.
+      Publisher : SPRINGER
+      URL       : https://www.amrita.edu/publication/mining-based-device-control-for-home-automation/
+
+  [7] A Multi-Threshold CMOS Technique in Built-In High-Speed Sensors for Digital Interconnect Signals
+      Citation  : C Ganesh Kumar, “A Multi-Threshold CMOS Technique in Built-In High-Speed Sensors for Digital Interconnect Signals”, International Journal of Programmable Device Circuits and Systems (CiiT), vol. 3, no. 9, pp. 520-525, 2011.
+      Publisher : International Journal of Programmable Device Circuits and Systems
+      URL       : https://www.amrita.edu/publication/a-multi-threshold-cmos-technique-in-built-in-high-speed-sensors-for-digital-interconnect-signals/
+
+──────────────────────────────────────────────────────────────────────
+  TEXT BOOKS AUTHORED
+──────────────────────────────────────────────────────────────────────
+Teaching
+Major Courses Taught
+Embedded Computing
+Microcontrollers and Interfacing
+Bio Inspired Algorithms
+Digital Electronics
+Computer Systems Architecture
+Electronics Engineering
+Control System
+
+
+
+
+══════════════════════════════════════════════════════════════════════

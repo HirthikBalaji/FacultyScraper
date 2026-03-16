@@ -1,0 +1,82 @@
+══════════════════════════════════════════════════════════════════════
+  B. DEVANATHAN
+══════════════════════════════════════════════════════════════════════
+  Assistant Professor, Electrical and Electronics Engineering, School of Engineering, Chennai
+
+  Email      : @amrita.edu
+  Profile    : https://www.amrita.edu/faculty/b-devanathan/
+  Photo      : https://www.amrita.edu/wp-content/themes/amrita/images/avatar.jpg
+
+  Qualification     : BE, M.E, Ph.D
+  Research Interests: Deep Learning, Electric Vehicles, Renewable Energy, Smart Grid
+
+
+──────────────────────────────────────────────────────────────────────
+  BIOGRAPHY
+──────────────────────────────────────────────────────────────────────
+Bio B. Devanathan currently serves as Assistant Professor in the Department of Electrical and Electronics Engineering, School of Engineering, Amrita Vishwa Vidyapeetham, Chennai Campus. He has 10 years of teaching experience. His teaching interest includes Electrical Drives, FPGA, Control System, Instrumentation and Robotics. His current areas of research are Electric Vehicle Charging Station with Renewable Energy, Smart Home, FPGA based Controller Development.
+
+
+──────────────────────────────────────────────────────────────────────
+  QUALIFICATIONS
+──────────────────────────────────────────────────────────────────────
+Educational Details
+Doing Ph. D.(Electrical Vehicle) in ASE, Coimbatore. Amrita Vishwa Vidyapeetham
+M. E. (Industrial Engineering) College Of Engineering, Guindy, Anna University, May 2010 (6.5 CGPA)
+B. E. (Electrical and Electronics Engineering), Dr. Pauls Enggineering College, Anna University, April 2007 (66.00)
+Academic Details
+Gate Qualification Year : 2008 Score : 297
+The Institution of Engineers : AM153720-5
+
+
+──────────────────────────────────────────────────────────────────────
+  EXPERIENCE
+──────────────────────────────────────────────────────────────────────
+Teaching Experience
+Department
+Electrical & Electronics Engineering
+Subject Handled
+Basic of Electrical Engineering.
+Electrical Machines I
+Electrical Machines II
+Power Electronics.
+Electric Drives and control.
+Digital Design
+Control System
+Electrical Machines Lab I & II
+Power Electronics Lab
+Institute (Years)
+Sri Aravindar Engineering College at Pondicherry, 3 Years (July 2010 to May 2013)
+Siva Institute of Frontier Technology, Vengal, 3year (July 2013 to June 2016)
+Amrita Vishwa Vidyapeetham, July 2016 to Till date
+
+
+──────────────────────────────────────────────────────────────────────
+  TEXT BOOKS AUTHORED
+──────────────────────────────────────────────────────────────────────
+Skills Explosure
+Optimization Tool: Matlab
+Programming Language: C, C++
+
+
+──────────────────────────────────────────────────────────────────────
+  ACHIEVEMENTS & AWARDS
+──────────────────────────────────────────────────────────────────────
+Projects
+PG Project
+Title
+: Productivity Measurements of office Worker Considering Ergonomics Factors
+UG Project
+Title
+: Power Sharing of Transformer With Auto Protection by using Embedded System
+
+
+──────────────────────────────────────────────────────────────────────
+  CONFERENCES ORGANIZED
+──────────────────────────────────────────────────────────────────────
+Conferences
+Participated in International Conference on Advances in Industrial Engineering Applications (ICAIEA 2010), Anna University, Chennai
+Presented “Productivity Measurements of Office Worker Considering Ergonomics Factors”, at Sethu Institute of Technology, Madurai
+
+
+══════════════════════════════════════════════════════════════════════

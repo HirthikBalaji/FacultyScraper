@@ -1,0 +1,70 @@
+══════════════════════════════════════════════════════════════════════
+  M. RITHANI
+══════════════════════════════════════════════════════════════════════
+  Assistant Professor (OC), Department of Computer Science and Engineering, School of Computing, Chennai
+
+  Email      : m_rithani@ch.amrita.edu
+  Profile    : https://www.amrita.edu/faculty/m-rithani/
+  Photo      : https://webfiles.amrita.edu/2026/02/m-rithani-avv-chennai.jpg
+
+  Qualification     : B. Tech., M.E, Ph.D
+  Research Interests: Big Data, Cloud Computing, Security Practices, Information Storage & Management, Information Forensics & Security
+
+
+──────────────────────────────────────────────────────────────────────
+  BIOGRAPHY
+──────────────────────────────────────────────────────────────────────
+Bio M. Rithani currently serves as the Assistant Professor on Contract in the Department of Computer Science and Engineering, School of Computing, Amrita Viswa Vidyapeetham, Chennai. She has 1year of experience in teaching. Her area of interest includes Big Data, Cloud Computing, Security Practices, Information Storage and Management and Information Forensics and Security. Professional Appointment : 1 year
+
+
+──────────────────────────────────────────────────────────────────────
+  QUALIFICATIONS
+──────────────────────────────────────────────────────────────────────
+Qualification
+Education
+Degree
+Specialization
+Year of Graduation
+Institution
+Ph. D.
+Big Data
+Pursuing
+Amrita Vishwa Vidyapeetham
+M. E.
+Computer Science and Engineering
+2021
+Arunachala College of Engineering for Women
+B. Tech.
+Information Technology
+2019
+Rajas International Institute of Technology for Women
+
+
+──────────────────────────────────────────────────────────────────────
+  EXPERIENCE
+──────────────────────────────────────────────────────────────────────
+Courses Taught
+Software Project Management
+User Interface Design
+Problem Solving using C programming
+Big Data Analytics
+Operating System
+
+
+──────────────────────────────────────────────────────────────────────
+  JOURNAL ARTICLES  (2 total)
+──────────────────────────────────────────────────────────────────────
+
+  [1] A Review on Big data based Deep Neural Network Reinforcement Learning Algorithms
+      Citation  : R. Prasanna Kumar, Rithani M., "A Review on Big data based Deep Neural Network Reinforcement Learning Algorithms", IAES International Journal of Artificial Intelligence, 2023. (Accepted)
+      Publisher : IAES International Journal of Artificial Intelligence
+      URL       : https://www.amrita.edu/publication/a-review-on-big-data-based-deep-neural-network-reinforcement-learning-algorithms/
+
+  [2] A review on big data based on deep neural network approaches
+      Citation  : Rithani M., R. Prasanna Kumar & Srinath Doss, "A review on big data based on deep neural network approaches," Artificial Intelligence Review (2023). DOI: https://doi.org/10.1007/s10462-023-10512-5
+      URL       : https://www.amrita.edu/publication/a-review-on-big-data-based-on-deep-neural-network-approaches/
+
+
+
+
+══════════════════════════════════════════════════════════════════════

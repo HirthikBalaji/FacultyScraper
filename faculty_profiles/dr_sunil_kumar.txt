@@ -1,0 +1,368 @@
+══════════════════════════════════════════════════════════════════════
+  DR. SUNIL KUMAR
+══════════════════════════════════════════════════════════════════════
+  Assistant Professor (Senior Grade), Department of Mechanical Engineering, Amrita School of Engineering, Chennai Campus.
+
+  Profile    : https://www.amrita.edu/faculty/sunil-kumar/
+  Scopus     : https://www.scopus.com/authid/detail.uri?authorId=57201873428
+  Photo      : https://webfiles.amrita.edu/2024/12/sunil-kumar-amrita-faculty-image.jpg
+
+  Qualification     : Diploma, B.Tech, ME and Ph.D
+  Research Interests: Surface modification,Thin film,Tribology, Additive Manufacturing (tool steels), Machining of hard material, Multi-criteria decision-making, Optimization, Fuzzy system
+
+
+──────────────────────────────────────────────────────────────────────
+  BIOGRAPHY
+──────────────────────────────────────────────────────────────────────
+Bio Dr. Sunil Kumar is an Assistant Professor (Senior Grade) in the Department of Mechanical Engineering at Amrita School of Engineering, Amrita Vishwa Vidyapeetham, Chennai Campus. He has more than eight years of Teaching and Industrial Experience. He has published 52+ Research Articles in Peer-reviewed International Journals (SCIE, ESCI, and Scopus-indexed journals) with the highest Impact Factor of 5.1 and 6 Book Chapters. In addition to that, he has thirteen granted Indian Patents and has submitted FER for four Indian Patents. He has attended various International Conferences, Faculty Development programs, Workshops, and Training Programs. Presently, he is an Active Reviewer for many journals.
+
+
+──────────────────────────────────────────────────────────────────────
+  QUALIFICATIONS
+──────────────────────────────────────────────────────────────────────
+Qualifications
+2018 – 2022
+Ph.D. (Mechanical Engineering)
+National Institute of Technology Silchar, Assam.
+Dissertation Title:
+Experimental investigation on surface modification of hot work and cold work tool steel using plasma nitriding and thin film deposition
+2013 – 2015
+M.E. Tool Design (Mechanical Engineering)
+University College of Engineering, Osmania University, Hyderabad.
+2010 – 2013
+B. Tech (Mechanical Engineering)
+Uttar Pradesh Technical University, Lucknow.
+2005 – 2009
+Diploma in Tool, Die and Mould Making (Mechanical Engineering)
+Central Institute of Tool Design, Hyderabad.
+
+
+──────────────────────────────────────────────────────────────────────
+  EXPERIENCE
+──────────────────────────────────────────────────────────────────────
+Experience
+May 2022 to Present
+Assistant Professor (Senior Grade),
+Amrita School of Engineering, Chennai Campus
+January 2016 – February 2018
+Assistant Professor,
+CVR College of Engineering, Ibrahimpatnam, Telangana
+July 2015 – January 2016
+Management Trainee II
+, Steel Strips Wheels Limited, Chennai
+July 2014 – June 2015
+Design Intern
+, Ingenious Tools and Design Solution, Ghaziabad
+August 2008 – July 2010
+Technical Trainee Engineer
+, Godrej & Boyce Mfg. Co. Ltd. Mumbai
+
+
+──────────────────────────────────────────────────────────────────────
+  JOURNAL ARTICLES  (34 total)
+──────────────────────────────────────────────────────────────────────
+
+  [1] Investigating tool wear rate and surface quality of hardened tool steel: a fuzzy-MARCOS analysis and response surface methodology study
+      Citation  : Kumar A. P. V., Patnaik, L., Bharati, K., Venkatesh, V. S. S., & Sunil Kumar, Investigating tool wear rate and surface quality of hardened tool steel: a fuzzy-MARCOS analysis and response surface methodology study. International Journal on Interactive Design and Manufacturing (IJIDeM),2024.
+      Publisher : Springer
+      URL       : https://www.amrita.edu/publication/investigating-tool-wear-rate-and-surface-quality-of-hardened-tool-steel-a-fuzzy-marcos-analysis-and-response-surface-methodology-study/
+
+  [2] Coating material selection for bulk metal forming dies: A MEREC-integrated approach with multiple MCDM methods
+      Citation  : Kumar S., Kumar A. P V, Bharati K., Patnaik L., Maity S. R, & Łepicka M, Coating material selection for bulk metal forming dies: A MEREC-integrated approach with multiple MCDM methods.International Journal on Interactive Design and Manufacturing (IJIDeM),2024.
+      Publisher : Springer
+      URL       : https://www.amrita.edu/publication/coating-material-selection-for-bulk-metal-forming-dies-a-merec-integrated-approach-with-multiple-mcdm-methods/
+
+  [3] Wear Parameter Optimization of Ceramic Coating Using the Fuzzy Integrated PSI-CODAS Decision-Making Framework
+      Citation  : Kumar S., Maity, S. R.,Patnaik, L, Wear parameter optimization of ceramic coating using the fuzzy integrated PSI-CODAS decision-making framework”, Arabian Journal for Science and Engineering, 2023.
+      Publisher : Springer
+      URL       : https://www.amrita.edu/publication/wear-parameter-optimization-of-ceramic-coating-using-the-fuzzy-integrated-psi-codas-decision-making-framework/
+
+  [4] Processing and evaluation of nano SiC reinforced aluminium composite synthesized through ultrasonically assisted stir casting process
+      Citation  : Venkatesh VSS, Rao G. P., Patnaik N., Gupta N., Kumar S., Saxena K. K., Sunil B.D.Y., Eldin S. M., Al-kafaji F. H. K.,Processing and Evaluation of nano SiC reinforced aluminium composite synthesized through ultrasonically assisted stir casting process. Journal of Materials Research and Technology,2023.
+      Publisher : Elsevier
+      URL       : https://www.amrita.edu/publication/processing-and-evaluation-of-nano-sic-reinforced-aluminium-composite-synthesized-through-ultrasonically-assisted-stir-casting-process/
+
+  [5] Hydroxyapatite/Si-doped TiN interlayer coatings as potential candidates for surface modification of Medical Grade 316 LVM stainless steel for bioimplant applications
+      Citation  : Shafi S. M., Patnaik L., Maity S. R., Kumar S., Saxena S. K., Prakash C., & Buddhi D,Hydroxyapatite/Si-doped TiN interlayer coatings as potential candidates for surface modification of Medical Grade 316 LVM stainless steel for bioimplant applications. Surface Review and Letters,2023.
+      URL       : https://www.amrita.edu/publication/hydroxyapatite-si-doped-tin-interlayer-coatings-as-potential-candidates-for-surface-modification-of-medical-grade-316-lvm-stainless-steel-for-bioimplant-applications/
+
+  [6] Carbon-fibre-reinforced-PEEK and silicon doped amorphous carbon as a potential tribopair for implant application
+      Citation  : Patnaik L., Kumar S., Gajjar J., Deepak A., Naidana J., Venkatesh V. S. S., Lepicka M., Maity S. R., Shafi S. M., & Chetri S, Carbon-fibre-reinforced-PEEK and silicon doped amorphous carbon as a potential tribopair for implant application. Advances in Materials and Processing Technologies,2023.
+      URL       : https://www.amrita.edu/publication/carbon-fibre-reinforced-peek-and-silicon-doped-amorphous-carbon-as-a-potential-tribopair-for-implant-application/
+
+  [7] Susceptor-Assisted Rapid Microwave Sintering of Al-Kaolin Composite in a Single-Mode Cavity
+      Citation  : Venkatesh VSS, Kumar S., & Patnaik L, Susceptor-Assisted Rapid Microwave Sintering of Al-Kaolin Composite in a Single-Mode Cavity. Archives of Metallurgy and Materials,2023.
+      URL       : https://www.amrita.edu/publication/susceptor-assisted-rapid-microwave-sintering-of-al-kaolin-composite-in-a-single-mode-cavity/
+
+  [8] Effect and optimization of tribological parameters upon wear responses of TiAlN coating
+      Citation  : Kumar S., Maity S. R., & Patnaik L. (2023) Effect and optimization of tribological parameters upon wear responses of TiAlN coating, Emerging material Research- ICE Virtual Library
+      URL       : https://www.amrita.edu/publication/effect-and-optimization-of-tribological-parameters-upon-wear-responses-of-tialn-coating/
+
+  [9] Optimization of Wear Parameters for Duplex-TiAlN Coated MDC-K Tool Steel Using Fuzzy MCDM Techniques
+      Citation  : Kumar S, Maity SR, and Patnaik L, Optimization of Wear Parameters for Duplex-TiAlN Coated MDC-K Tool Steel Using Fuzzy MCDM Techniques, Operational Research in Engineering Sciences: Theory and Applications, 2022.
+      URL       : https://www.amrita.edu/publication/optimization-of-wear-parameters-for-duplex-tialn-coated-mdc-k-tool-steel-using-fuzzy-mcdm-techniques/
+
+  [10] Effect of Mean Stress on Ratcheting of Austenitic Stainless Steel (AISI 304) at Room Temperature
+      Citation  : Maity S. R., Kumar S., & Patnaik L, Effect of Mean Stress on Ratcheting of Austenitic Stainless Steel (AISI 304) at Room Temperature. Physics of Metals and Metallography,2022.
+      Publisher : Springer
+      URL       : https://www.amrita.edu/publication/effect-of-mean-stress-on-ratcheting-of-austenitic-stainless-steel-aisi-304-at-room-temperature/
+
+  [11] Box–Behnken based investigation of surface quality and tool wear rate and FEM analysis of tool wear in TiAlN/CrN coated carbide tool
+      Citation  : Patnaik, L., Kumar, S., Gajjar, J., Dash, P., Maity, S. R., Łępicka, M., & Devi, P. B,Box–Behnken based investigation of surface quality and tool wear rate and FEM analysis of tool wear in TiAlN/CrN coated carbide tool. International Journal on Interactive Design and Manufacturing (IJIDeM),2022.
+      Publisher : Springer
+      URL       : https://www.amrita.edu/publication/box-behnken-based-investigation-of-surface-quality-and-tool-wear-rate-and-fem-analysis-of-tool-wear-in-tialn-crn-coated-carbide-tool/
+
+  [12] Vibration Analysis of Cracked Cantilever Beam Using Response Surface Methodology
+      Citation  : Pathak D. D., Kushari S., Maity S. R., Patnaik L., Kumar S., & Dey S, Vibration Analysis of Cracked Cantilever Beam Using Response Surface Methodology, Journal of Vibration Engineering & Technologies,2022.
+      Publisher : Springer
+      URL       : https://www.amrita.edu/publication/vibration-analysis-of-cracked-cantilever-beam-using-response-surface-methodology/
+
+  [13] Fuzzy CODAS Based Analysis of Wear and Temperature Induced Responses of Si Doped a-C film and CFRPEEK Tribopair
+      Citation  : Patnaik L., Kumar S., Maity S. R., Łępicka M. & Anderson A,Fuzzy CODAS Based Analysis of Wear and Temperature Induced Responses of Si Doped a‑C film and CFRPEEK Tribopair,Silicon,2022.
+      Publisher : Springer
+      URL       : https://www.amrita.edu/publication/fuzzy-codas-based-analysis-of-wear-and-temperature-induced-responses-of-si-doped-a-c-film-and-cfrpeek-tribopair/
+
+  [14] Enhancement of microstructure and mechanical performance of spray formed Al-6Si-18Pb Alloy by warm rolling.
+      Citation  : Reddy BVR, Patnaik L, Maity SR, Kumar S and KM. “Enhancement of microstructure and mechanical performance of spray formed Al-6Si-18Pb Alloy by warm rolling.” Advances in Materials and Processing Technologies- Taylor & Francis (2022).
+      Publisher : Taylor & Francis
+      URL       : https://www.amrita.edu/publication/enhancement-of-microstructure-and-mechanical-performance-of-spray-formed-al-6si-18pb-alloy-by-warm-rolling/
+
+  [15] Comparative study on the structural make-up and mechanical behavior of silicon and silver doped amorphous carbon films
+      Citation  : Patnaik L, Maity SR, and Kumar S. “Comparative study on the structural make-up and mechanical behavior of silicon and silver doped amorphous carbon films.” Silicon (2022), 1-18.
+      Publisher : Silicon
+      URL       : https://www.amrita.edu/publication/comparative-study-on-the-structural-make-up-and-mechanical-behavior-of-silicon-and-silver-doped-amorphous-carbon-films/
+
+  [16] Relative effect of wear parameter on wear behavior of TiAlN coated tool steel and parametric optimization using MCDM method
+      Citation  : Kumar S, Maity SR, and Patnaik L. “Relative effect of wear parameter on wear behavior of TiAlN coated tool steel and parametric optimization using MCDM method.” Advances in Materials and Processing Technologies- Taylor & Francis (2022).
+      Publisher : Taylor & Francis
+      URL       : https://www.amrita.edu/publication/relative-effect-of-wear-parameter-on-wear-behavior-of-tialn-coated-tool-steel-and-parametric-optimization-using-mcdm-method/
+
+  [17] Morphology and wear behavior of monolayer TiAlN and composite AlCrN/TiAlN coated plasma nitrided DAC-10 tool steel
+      Citation  : Kumar S, Maity SR, and Patnaik L. “Morphology and wear behavior of monolayer TiAlN and composite AlCrN/TiAlN coated plasma nitrided DAC-10 tool steel.” Arabian Journal for Science and Engineering (2022): 1-20.
+      Publisher : Arabian Journal for Science and Engineering
+      URL       : https://www.amrita.edu/publication/morphology-and-wear-behavior-of-monolayer-tialn-and-composite-alcrn-tialn-coated-plasma-nitrided-dac-10-tool-steel/
+
+  [18] Wear parameter optimization for CrN/TiAlSiN coating using novel BWM integrated TODIM decision-making approach.
+      Citation  : Kumar S, Maity SR, and Patnaik L. “Wear parameter optimization for CrN/TiAlSiN coating using novel BWM integrated TODIM decision-making approach.” International Journal on Interactive Design and Manufacturing- Springer. (Accepted)
+      Publisher : Springer
+      URL       : https://www.amrita.edu/publication/wear-parameter-optimization-for-crn-tialsin-coating-using-novel-bwm-integrated-todim-decision-making-approach/
+
+  [19] A novel BWM integrated MABAC decision-making approach to optimize the wear parameter of CrN/TiAlSiN coating
+      Citation  : Kumar S, Maity SR, and Patnaik L. “A novel BWM integrated MABAC decision-making approach to optimize the wear parameter of CrN/TiAlSiN coating”, Journal of Industrial and Management Optimization- American Institute of Mathematical Sciences (2022)
+      Publisher : Journal of Industrial and Management Optimization- American Institute of Mathematical Sciences
+      URL       : https://www.amrita.edu/publication/a-novel-bwm-integrated-mabac-decision-making-approach-to-optimize-the-wear-parameter-of-crn-tialsin-coating/
+
+  [20] Evaluation of Gamma irradiated Ti6Al4V and Silver alloyed a-C coatings as friction pairs via Response Surface Methodology
+      Citation  : Patnaik L, Maity SR, and Kumar S. “Evaluation of Gamma irradiated Ti6Al4V and Silver alloyed a-C coatings as friction pairs via Response Surface Methodology.” Advances in Materials and Processing Technologies- Taylor & Francis (2021).
+      Publisher : Taylor & Francis
+      URL       : https://www.amrita.edu/publication/evaluation-of-gamma-irradiated-ti6al4v-and-silver-alloyed-a-c-coatings-as-friction-pairs-via-response-surface-methodology/
+
+  [21] Scratch Resistance and Adhesive Energy of AlCrN and Ag doped a-C Films Deposited on Chrome Nitrided 316 LVM Stainless Steel.
+      Citation  : Patnaik L, Maity SR, and Kumar S. “Scratch Resistance and Adhesive Energy of AlCrN and Ag doped a-C Films Deposited on Chrome Nitrided 316 LVM Stainless Steel.” Advances in Materials and Processing Technologies- Taylor & Francis (2021)
+      Publisher : Taylor & Francis
+      URL       : https://www.amrita.edu/publication/scratch-resistance-and-adhesive-energy-of-alcrn-and-ag-doped-a-c-films-deposited-on-chrome-nitrided-316-lvm-stainless-steel/
+
+  [22] Mechanical and Tribological Assessment of Composite AlCrN or a-C: Ag-based Thin Films for Implant Applications.
+      Citation  : Patnaik L, Maity SR, and Kumar S. "Mechanical and Tribological Assessment of Composite AlCrN or a-C: Ag-based Thin Films for Implant Applications." Ceramics International (2021), 47 (5), 6736-6752.
+      Publisher : Ceramics International
+      URL       : https://www.amrita.edu/publication/mechanical-and-tribological-assessment-of-composite-alcrn-or-a-c-ag-based-thin-films-for-implant-applications/
+
+  [23] Modeling of wear parameters and multi-criteria optimization by box-Behnken design of AlCrN thin film against gamma-irradiated Ti6Al4V Counterbody.
+      Citation  : Patnaik L, Maity SR, and Kumar S. "Modeling of wear parameters and multi-criteria optimization by box-Behnken design of AlCrN thin film against gamma-irradiated Ti6Al4V Counterbody." Ceramics International 47, no.14 (2021): 20494-20511
+      Publisher : Ceramics International
+      URL       : https://www.amrita.edu/publication/modeling-of-wear-parameters-and-multi-criteria-optimization-by-box-behnken-design-of-alcrn-thin-film-against-gamma-irradiated-ti6al4v-counterbody/
+
+  [24] Effect of lubricated sliding wear against CFRPEEK on the nanomechanical properties of Ag alloyed Cr/DLC thin film
+      Citation  : Patnaik L, Maity SR, and Kumar S. "Effect of lubricated sliding wear against CFRPEEK on the nanomechanical properties of Ag alloyed Cr/DLC thin film." Journal of the Mechanical Behavior of Biomedical Materials 118 (2021): 104478.
+      Publisher : Journal of the Mechanical Behavior of Biomedical Materials
+      URL       : https://www.amrita.edu/publication/effect-of-lubricated-sliding-wear-against-cfrpeek-on-the-nanomechanical-properties-of-ag-alloyed-cr-dlc-thin-film/
+
+  [25] Lubricated sliding of CFRPEEK/AlCrN film tribo-pair and its effect on the mechanical properties and structural integrity of the AlCrN film
+      Citation  : Patnaik L, Maity SR, and Kumar S. “Lubricated sliding of CFRPEEK/AlCrN film tribo-pair and its effect on the mechanical properties and structural integrity of the AlCrN film.” Materials Chemistry and Physics (2021):124980.
+      Publisher : Materials Chemistry and Physics
+      URL       : https://www.amrita.edu/publication/lubricated-sliding-of-cfrpeek-alcrn-film-tribo-pair-and-its-effect-on-the-mechanical-properties-and-structural-integrity-of-the-alcrn-film/
+
+  [26] Effect of tribological process parameter on the wear and frictional behaviour of Cr-(CrN/TiN) composite coating: An experimental and analytical study
+      Citation  : Kumar S, Maity SR, and Patnaik L. "Effect of tribological process parameter on the wear and frictional behaviour of Cr-(CrN/TiN) composite coating: An experimental and analytical study." Ceramics International 47, no. 11 (2021): 16018-16028.
+      Publisher : Ceramics International
+      URL       : https://www.amrita.edu/publication/effect-of-tribological-process-parameter-on-the-wear-and-frictional-behaviour-of-cr-crn-tin-composite-coating-an-experimental-and-analytical-study/
+
+  [27] Effect of Annealing on Structural, Mechanical and Tribological Properties of Cr-(CrN/TiAlN) coating
+      Citation  : Kumar S, Maity SR, and Patnaik L. “Effect of Annealing on Structural, Mechanical and Tribological Properties of Cr-(CrN/TiAlN) coating.” Advances in Materials and Processing Technologies- Taylor & Francis (2021)
+      Publisher : Taylor & Francis
+      URL       : https://www.amrita.edu/publication/effect-of-annealing-on-structural-mechanical-and-tribological-properties-of-cr-crn-tialn-coating/
+
+  [28] Mechanical and Scratch Behavior of TiAlN Coated and 3D Printed H13 Tool Steel
+      Citation  : Kumar S, Maity SR, and Patnaik L. “Mechanical and Scratch Behavior of TiAlN Coated and 3D Printed H13 Tool Steel.” Advances in Materials and Processing Technologies- Taylor & Francis (2021)
+      Publisher : Taylor & Francis
+      URL       : https://www.amrita.edu/publication/mechanical-and-scratch-behavior-of-tialn-coated-and-3d-printed-h13-tool-steel/
+
+  [29] Wear assessment of Cr2O3/TiAlN coated DAC-10 tool steel against steel and Al2O3 counterbodies
+      Citation  : Kumar S, Maity SR, and Patnaik L. “Wear assessment of Cr2O3/TiAlN coated DAC-10 tool steel against steel and Al2O3 counterbodies.” International Journal of Applied Ceramic Technology-Wiley
+      Publisher : International Journal of Applied Ceramic Technology-Wiley
+      URL       : https://www.amrita.edu/publication/wear-assessment-of-cr2o3-tialn-coated-dac-10-tool-steel-against-steel-and-al2o3-counterbodies/
+
+  [30] Comprehensive structural, nanomechanical and tribological evaluation of silver doped DLC thin film coating with chromium interlayer (Ag-DLC/Cr) for biomedical application
+      Citation  : Patnaik L, Maity SR, and Kumar S. "Comprehensive structural, nanomechanical and tribological evaluation of silver doped DLC thin film coating with chromium interlayer (Ag-DLC/Cr) for biomedical application." Ceramics International (2020), 46 (14), 22805-22818.
+      Publisher : Ceramics International
+      URL       : https://www.amrita.edu/publication/comprehensive-structural-nanomechanical-and-tribological-evaluation-of-silver-doped-dlc-thin-film-coating-with-chromium-interlayer-ag-dlc-cr-for-biomedical-application/
+
+  [31] Friction and tribological behavior of bare nitrided, TiAlN and AlCrN coated MDC-K hot work tool steel
+      Citation  : Kumar S, Maity SR, and Patnaik L. "Friction and tribological behavior of bare nitrided, TiAlN and AlCrN coated MDC-K hot work tool steel." Ceramics International (2020), 46 (11), 17280-17294.
+      Publisher : Ceramics International
+      URL       : https://www.amrita.edu/publication/friction-and-tribological-behavior-of-bare-nitrided-tialn-and-alcrn-coated-mdc-k-hot-work-tool-steel/
+
+  [32] Design and Analysis of Seven Stage Progressive Tool for Automobile Engine Starter Key
+      Citation  : Kumar S and Patnaik L. "Design and Analysis of Seven Stage Progressive Tool for Automobile Engine Starter Key." CVR Journal of Science and Technology 12 (2017): 48-52
+      Publisher : CVR Journal of Science and Technology
+      URL       : https://www.amrita.edu/publication/design-and-analysis-of-seven-stage-progressive-tool-for-automobile-engine-starter-key/
+
+  [33] Design and Analysis of Four Stage Progressive Tool for House-wiring Wire Clip
+      Citation  : Kumar S and Patnaik L. "Design and Analysis of Four Stage Progressive Tool for House-wiring Wire Clip." CVR Journal of Science and Technology 13 (2017): 88-95.
+      Publisher : Journal of Science and Technology
+      URL       : https://www.amrita.edu/publication/design-and-analysis-of-four-stage-progressive-tool-for-house-wiring-wire-clip/
+
+  [34] Analysis and Design of Plastic Mold for Male Insulator of Solar Connector using Plastic Advisor 7.0
+      Citation  : Patnaik L and Kumar S. "Analysis and Design of Plastic Mold for Male Insulator of Solar Connector using Plastic Advisor 7.0." CVR Journal of Science and Technology 11 (2016): 51-56
+      Publisher : CVR Journal of Science and Technology
+      URL       : https://www.amrita.edu/publication/analysis-and-design-of-plastic-mold-for-male-insulator-of-solar-connector-using-plastic-advisor-7-0/
+
+──────────────────────────────────────────────────────────────────────
+  CONFERENCE PROCEEDINGS  (16 total)
+──────────────────────────────────────────────────────────────────────
+
+  [1] Comparative study on surface modification of heat-treated hot work tool steel using plasma nitriding and thin film deposition technique
+      Citation  : Ashvita A.J., Patnaik L., Maity S. R., & Kumar S, Comparative study on surface modification of heat-treated hot work tool steel using plasma nitriding and thin film deposition technique, Materials Today: Proceedings,2024.
+      URL       : https://www.amrita.edu/publication/comparative-study-on-surface-modification-of-heat-treated-hot-work-tool-steel-using-plasma-nitriding-and-thin-film-deposition-technique/
+
+  [2] Effect of wear parameters and their optimization for wear characteristics of TiCrN thin film using novel MCDM method
+      Citation  : Gurram H., Patnaik L., Bhaumik S., Maity S. R. & Kumar S,Effect of wear parameters and their optimization for wear characteristics of TiCrN thin film using novel MCDM method”. Materials Today: Proceedings,2023.
+      URL       : https://www.amrita.edu/publication/effect-of-wear-parameters-and-their-optimization-for-wear-characteristics-of-ticrn-thin-film-using-novel-mcdm-method/
+
+  [3] Structural and Corrosion Study of a-C film with Ti, Cr and Ni Interlayers
+      Citation  : Patnaik L, Maity SR, and Kumar S. “Structural and Corrosion Study of a-C film with Ti, Cr and Ni Interlayers” AIP Conference Proceedings 2369, 020073 (2021)
+      Publisher : AIP Conference Proceedings
+      URL       : https://www.amrita.edu/publication/structural-and-corrosion-study-of-a-c-film-with-ti-cr-and-ni-interlayers/
+
+  [4] Relation between mechanical and tribological properties of plasma nitrided and TiCrN coated YXR-7 tool steel
+      Citation  : Kumar S, Maity SR, and Patnaik L. “Relation between mechanical and tribological properties of plasma nitrided and TiCrN coated YXR-7 tool steel” AIP Conference Proceedings 2369, 020033 (2021).
+      Publisher : AIP Conference Proceedings
+      URL       : https://www.amrita.edu/publication/relation-between-mechanical-and-tribological-properties-of-plasma-nitrided-and-ticrn-coated-yxr-7-tool-steel/
+
+  [5] DLC/CrN or AlCrN/CrN Composite Films: The Better Candidate in Terms of Anti-Wear Performance and Lesser Ion Release in Hip Implant
+      Citation  : Patnaik L, Maity SR, and Kumar S. “DLC/CrN or AlCrN/CrN Composite Films: The Better Candidate in Terms of Anti-Wear Performance and Lesser Ion Release in Hip Implant” Materials Today: Proceedings (2021): 1214-1220
+      Publisher : Materials Today: Proceedings
+      URL       : https://www.amrita.edu/publication/dlc-crn-or-alcrn-crn-composite-films-the-better-candidate-in-terms-of-anti-wear-performance-and-lesser-ion-release-in-hip-implant/
+
+  [6] A Comparative Study on Wear Behaviors of Hot Work and Cold Work Tool Steel with Same Hardness under Dry Sliding Tribological Test
+      Citation  : Kumar S, Maity SR, and Patnaik L. “A Comparative Study on Wear Behaviors of Hot Work and Cold Work Tool Steel with Same Hardness under Dry Sliding Tribological Test” Materials Today: Proceedings (2021): 949-954
+      Publisher : Materials Today: Proceedings
+      URL       : https://www.amrita.edu/publication/a-comparative-study-on-wear-behaviors-of-hot-work-and-cold-work-tool-steel-with-same-hardness-under-dry-sliding-tribological-test/
+
+  [7] Die casting parameters and simulations for crankcase of automobile using MAGMA soft
+      Citation  : Patnaik L, Saravanan I, and Kumar S. "Die casting parameters and simulations for crankcase of automobile using MAGMA soft." Materials Today: Proceedings 22 (2020): 563-571.
+      Publisher : Materials Today: Proceedings
+      URL       : https://www.amrita.edu/publication/die-casting-parameters-and-simulations-for-crankcase-of-automobile-using-magma-soft/
+
+  [8] Status of nickel free stainless steel in biomedical field: A review of last 10 years and what else can be done
+      Citation  : Patnaik L, Maity SR, and Kumar S. "Status of nickel free stainless steel in biomedical field: A review of last 10 years and what else can be done." Materials Today: Proceedings (2020): 638-644.
+      Publisher : Materials Today: Proceedings
+      URL       : https://www.amrita.edu/publication/status-of-nickel-free-stainless-steel-in-biomedical-field-a-review-of-last-10-years-and-what-else-can-be-done/
+
+  [9] Optimization of surface roughness and material removal rate in milling of AISI 1005 carbon steel using Taguchi approach
+      Citation  : Kumar S, Saravanan I, and Patnaik L. "Optimization of surface roughness and material removal rate in milling of AISI 1005 carbon steel using Taguchi approach." Materials Today: Proceedings 22 (2020)
+      Publisher : Materials Today: Proceedings
+      URL       : https://www.amrita.edu/publication/optimization-of-surface-roughness-and-material-removal-rate-in-milling-of-aisi-1005-carbon-steel-using-taguchi-approach/
+
+  [10] Effect of heat treatment and TiN coating on AISI O1 cold work tool steel
+      Citation  : Kumar S, Maity SR, and Patnaik L. "Effect of heat treatment and TiN coating on AISI O1 cold work tool steel." Materials Today: Proceedings (2020): 685-688
+      Publisher : Materials Today: Proceedings
+      URL       : https://www.amrita.edu/publication/effect-of-heat-treatment-and-tin-coating-on-aisi-o1-cold-work-tool-steel/
+
+  [11] Box-Behnken Analysis of Surface Modification of Aluminium Alloy AA6061 Using Roller Burnishing.
+      Citation  : Kumar S, Maity SR, and Patnaik L. "Box-Behnken Analysis of Surface Modification of Aluminium Alloy AA6061 Using Roller Burnishing." Materials Today: Proceedings 18 (2019): 4613-4621.
+      Publisher : Materials Today: Proceedings
+      URL       : https://www.amrita.edu/publication/box-behnken-analysis-of-surface-modification-of-aluminium-alloy-aa6061-using-roller-burnishing/
+
+  [12] A Review on Slug Reversal During Punching and Blanking
+      Citation  : Kumar S, Maity SR, and Patnaik L. "A Review on Slug Reversal During Punching and Blanking." Materials Today: Proceedings 18 (2019): 2745-2752.
+      URL       : https://www.amrita.edu/publication/a-review-on-slug-reversal-during-punching-and-blanking/
+
+  [13] Analysis and Design of Multi Impression Split Core, Finger Cam Operated Mold Brass Insert Connector Plug
+      Citation  : Patnaik L and Kumar S. “Analysis and Design of Multi Impression Split Core, Finger Cam Operated Mold Brass Insert Connector Plug.” FEAST 2017, National Institute of Technology Tiruchirappalli, during 05-08 April 2017.
+      Publisher : National Institute of Technology Tiruchirappalli
+      URL       : https://www.amrita.edu/publication/analysis-and-design-of-multi-impression-split-core-finger-cam-operated-mold-brass-insert-connector-plug/
+
+  [14] Switching from Three Simple Tool to Single Progressive Tool for Web-Brake Shoe Production: A Feasibility Study
+      Citation  : Kumar S and Patnaik L. “Switching from Three Simple Tool to Single Progressive Tool for Web-Brake Shoe Production: A Feasibility Study.” FEAST 2017, National Institute of Technology Tiruchirappalli, during 05-08 April 2017.
+      Publisher : National Institute of Technology Tiruchirappall
+      URL       : https://www.amrita.edu/publication/switching-from-three-simple-tool-to-single-progressive-tool-for-web-brake-shoe-production-a-feasibility-study/
+
+  [15] Design and development of a special purpose machine for glass insertion in plastic frame for spill guard glass shelf assembly of commercial refrigerators
+      Citation  : Patnaik L, Maity SR, and Kumar S. "Design and development of a special purpose machine for glass insertion in plastic frame for spill guard glass shelf assembly of commercial refrigerators." 2017 IEEE AMIAMS at National Institute of Technology Allahabad
+      Publisher : IEEE
+      URL       : https://www.amrita.edu/publication/design-and-development-of-a-special-purpose-machine-for-glass-insertion-in-plastic-frame-for-spill-guard-glass-shelf-assembly-of-commercial-refrigerators/
+
+  [16] A comparative study of chain clamping fixture with other clamping methods for gate valve body: cycle time and rigidity study.
+      Citation  : Patnaik L, Kumar S, and Prasad SD. "A comparative study of chain clamping fixture with other clamping methods for gate valve body: cycle time and rigidity study." MATEC Web of Conferences. Vol. 77. EDP Sciences, 2016 in Kuala Lumpur, Malaysia
+      Publisher : MATEC Web of Conferences
+      URL       : https://www.amrita.edu/publication/a-comparative-study-of-chain-clamping-fixture-with-other-clamping-methods-for-gate-valve-body-cycle-time-and-rigidity-study/
+
+──────────────────────────────────────────────────────────────────────
+  TEXT BOOKS AUTHORED
+──────────────────────────────────────────────────────────────────────
+Awards
+Awards & Recognitions
+Received Amrita Innovation & Research Awards (AIRA 2024)
+Honour for
+Outstanding Faculty
+.
+Received ‘
+Best Paper Award
+’ at the 12
+th
+International Conference on Materials Processing and Characterization held at the National Institute of Technical Teachers Training & Research, Chandigarh, 2021.
+Received ‘
+Best Paper Award
+’ at the 11
+th
+International Conference on Materials Processing and Characterization held at the Indian Institute of Technology Indore, Madhya Pradesh, 2020.
+Received
+MHRD scholarship
+for pursuing PhD degree at National Institute of Technology Silchar, Assam, from March 2018 to April 2022.
+
+
+──────────────────────────────────────────────────────────────────────
+  ACHIEVEMENTS & AWARDS
+──────────────────────────────────────────────────────────────────────
+Technical Skills
+AutoCAD
+Creo
+Solid Works
+Unigraphics
+CATIA
+ANSYS
+ADSTFEAN Simulation System
+Origin Pro
+MINITAB
+
+
+──────────────────────────────────────────────────────────────────────
+  CONFERENCES ORGANIZED
+──────────────────────────────────────────────────────────────────────
+Courses Taught
+Engineering Drawing
+Computer Aided Drafting
+Metallurgy and Material science
+Manufacturing Process I
+Manufacturing Process II
+Kinematics of Machines
+Machine Drawing
+Tool Design
+Nano Technology and Surface Engineering
+Additive Manufacturing
+Advanced Casting Technology
+Advanced Manufacturing Processes
+
+
+══════════════════════════════════════════════════════════════════════
